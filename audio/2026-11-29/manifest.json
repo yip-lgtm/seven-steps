@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-29",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "biz-chart-01",
+      "topic_en": "Trading Tools Rant",
+      "topic_zh": "圖表平台求投訴",
+      "category": "trading",
+      "files": {
+        "b1": "clip-biz-chart-01-b1.mp3",
+        "b2": "clip-biz-chart-01-b2.mp3",
+        "c1": "clip-biz-chart-01-c1.mp3",
+        "c2": "clip-biz-chart-01-c2.mp3"
+      }
+    },
+    {
+      "id": "biz-robot-02",
+      "topic_en": "Robot Economy Warning",
+      "topic_zh": "機器人經濟論",
+      "category": "trading",
+      "files": {
+        "b1": "clip-biz-robot-02-b1.mp3",
+        "b2": "clip-biz-robot-02-b2.mp3",
+        "c1": "clip-biz-robot-02-c1.mp3",
+        "c2": "clip-biz-robot-02-c2.mp3"
+      }
+    },
+    {
+      "id": "tech-ai-03",
+      "topic_en": "AI Kills the Demoscene",
+      "topic_zh": "AI殺死驚喜",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-tech-ai-03-b1.mp3",
+        "b2": "clip-tech-ai-03-b2.mp3",
+        "c1": "clip-tech-ai-03-c1.mp3",
+        "c2": "clip-tech-ai-03-c2.mp3"
+      }
+    },
+    {
+      "id": "hk-news-04",
+      "topic_en": "Starlink and Drones",
+      "topic_zh": "Starlink與無人機",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-hk-news-04-b1.mp3",
+        "b2": "clip-hk-news-04-b2.mp3",
+        "c1": "clip-hk-news-04-c1.mp3",
+        "c2": "clip-hk-news-04-c2.mp3"
+      }
+    },
+    {
+      "id": "fitness-05",
+      "topic_en": "Starting Strength Progress",
+      "topic_zh": "三週開始SS",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-fitness-05-b1.mp3",
+        "b2": "clip-fitness-05-b2.mp3",
+        "c1": "clip-fitness-05-c1.mp3",
+        "c2": "clip-fitness-05-c2.mp3"
+      }
+    },
+    {
+      "id": "anime-06",
+      "topic_en": "Death Games for Food",
+      "topic_zh": "死亡遊戲食飯",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-anime-06-b1.mp3",
+        "b2": "clip-anime-06-b2.mp3",
+        "c1": "clip-anime-06-c1.mp3",
+        "c2": "clip-anime-06-c2.mp3"
+      }
+    },
+    {
+      "id": "lol-07",
+      "topic_en": "Crimson Desert AI Claims",
+      "topic_zh": "Crimson Desert爭議",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-lol-07-b1.mp3",
+        "b2": "clip-lol-07-b2.mp3",
+        "c1": "clip-lol-07-c1.mp3",
+        "c2": "clip-lol-07-c2.mp3"
+      }
+    }
+  ]
+}

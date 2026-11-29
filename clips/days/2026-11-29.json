@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-29",
+  "source": "ai",
+  "clips": [
+    {
+      "id": "biz-chart-01",
+      "category": "trading",
+      "topic_zh": "圖表平台求投訴",
+      "topic_en": "Trading Tools Rant",
+      "text_zh": "TradingView free 咁廢？我要無15分鐘delay、有US02Y、US10Y、DXY、FED funds rate、ICE BofA，同埋BTC、SPX、NDX、gold、stocks。點解冇一個平台全部有？好，總要畀錢。",
+      "text_en_b1": "What do you use now that TradingView Free is useless? I need charts without the 15-minute delay. I also want bonds, US02Y, US10Y, DXY, Federal Funds rates, and ICE BofA data. BTC, SPX, NDX, gold, and stocks are also essential. No platform has everything, so paying for something seems inevitable.",
+      "text_en_b2": "Now that TradingView Free has become practically useless, what are you using instead? I need charts without the 15-minute delay, along with data for US02Y, US10Y, DXY, the Federal Funds rate, and ICE BofA. BTC, SPX, NDX, gold, and individual stocks are also essential. Unfortunately, no single platform offers everything, so paying for a comprehensive service seems inevitable.",
+      "text_en_c1": "TradingView's free tier has become essentially useless, so I am now looking for alternatives. What I need is real-time charting without the fifteen-minute delay, plus access to a rather specific set of instruments: US02Y and US10Y Treasuries, DXY, the Federal Funds rate, and ICE BofA data. On top of that, I want BTC, SPX, NDX, gold and equities in the same place. Since no single platform covers all of that, paying for a subscription seems more or less inevitable. Which service do you actually use now?",
+      "text_en_c2": "TradingView Free is practically unusable for serious market analysis, so what are people using instead? I require charts with no 15-minute delay, alongside a comprehensive spread of instruments: US02Y and US10Y bonds, DXY, Federal Funds rates, ICE BofA data, Bitcoin, SPX, NDX, gold, and ordinary equities. The frustrating reality is that no single platform appears to offer the entire suite. Fine, I can accept subscriptions; I am simply not prepared to pay while essential data remain fragmented across several services. Which platform has made this compromise worthwhile?",
+      "source_url": "https://boards.4chan.org/biz/thread/62985705",
+      "source_hint": "A /biz/ thread asking which charting platform now replaces TradingView Free."
+    },
+    {
+      "id": "biz-robot-02",
+      "category": "trading",
+      "topic_zh": "機器人經濟論",
+      "topic_en": "Robot Economy Warning",
+      "text_zh": "有 investor letter 話，未來12個月 Nvidia、Microsoft、Tesla，甚至好多 S&P 公司都會跌到剩冇乜。Gold 都可能冇值，因為 robot 會去asteroid mining。Human labour更加只會整錯。靠AI續命呢？",
+      "text_en_b1": "Leopold's investor letter leaked. He says Nvidia, Microsoft, Tesla, and hundreds of other S&P companies may lose almost all their value over the next 12 months. Gold could become worthless if robots start mining asteroids. Human labor may become worse than worthless because people only add mistakes to most processes.",
+      "text_en_b2": "Leopold’s investor letter has allegedly leaked, and it predicts that Nvidia, Microsoft, Tesla, and hundreds of other S&P companies could lose almost all their value within the next 12 months. Gold might become worthless as well if robots begin mining asteroids. Meanwhile, human labour could prove even less valuable, because people mostly introduce mistakes into processes that robots could handle more reliably. Is relying on AI just delaying the inevitable?",
+      "text_en_c1": "Leopold's investor letter has leaked, and it makes fairly grim reading. He argues that over the next twelve months Nvidia, Microsoft, Tesla and hundreds of other S&P 500 companies could lose almost all of their value. Gold, he suggests, might end up worthless too, since robots that are capable enough could go and mine asteroids. Human labour fares even worse, because people mostly contribute mistakes to processes that would otherwise run perfectly well. So what is keeping the AI bubble alive?",
+      "text_en_c2": "Leopold’s investor letter has apparently leaked, and it paints a thoroughly bleak picture. He argues that Nvidia, Microsoft, Tesla, and hundreds of other S&P 500 companies could shed nearly all their value within the next twelve months. Gold, too, may become worthless if robots eventually undertake asteroid mining on an economically viable scale. Human labour fares scarcely better: rather than making processes more efficient, people may simply introduce errors into work that automated systems would otherwise execute flawlessly. It is, in essence, an argument for treating AI as a means of prolonging the existing system rather than assuming it will democratise prosperity.",
+      "source_url": "https://boards.4chan.org/biz/thread/62986938",
+      "source_hint": "A leaked investor letter reportedly predicts losses across major technology companies and gold."
+    },
+    {
+      "id": "tech-ai-03",
+      "category": "tech/ai",
+      "topic_zh": "AI殺死驚喜",
+      "topic_en": "AI Kills the Demoscene",
+      "text_zh": "AI真係搞死demoscene。以前見到一個impressive demo，我會估可能做咗幾日。依家我直接假設全部都係vibecode，好多時真係咁。大部分時間，個驚喜只剩低「原來AI做得到」。",
+      "text_en_b1": "AI ruined the demoscene community for me. Nothing impresses me anymore. I assume anything impressive was thrown together in a few hours. I just assume everything is vibecoded, and often that is exactly the case. I have been working on game-engine development without AI tools, but now even genuine technical work feels less impressive.",
+      "text_en_b2": "AI has completely ruined the demoscene community for me. Whenever I encounter an impressive demo these days, I assume it was put together in a few hours using vibe coding—and unfortunately, that assumption is often correct. The sense of surprise has dwindled down to little more than, “Oh, AI can do that too.” Although I have been developing with game engines without AI tools, even genuinely impressive technical work no longer feels remarkable.",
+      "text_en_c1": "AI has quietly gutted the demoscene for me. Once, seeing an impressive demo meant assuming somebody had spent days, or weeks, building it properly. Now I simply assume the whole thing was vibecoded in an afternoon, and frustratingly often that assumption turns out to be correct. What makes it worse is that I have been working on game-engine code without any AI assistance whatsoever, and even genuine, laborious technical work no longer lands the way it once did. The surprise has drained out of it.",
+      "text_en_c2": "AI has done considerable damage to the demoscene community, at least as far as my own sense of wonder is concerned. Whenever I encounter an impressive demonstration now, I instinctively assume it was cobbled together in a few hours, largely through “vibe coding”; more often than not, that suspicion proves correct. I have worked on game-engine development without AI tools, yet even genuine technical achievements now feel less remarkable. The underlying effort has not necessarily disappeared, but the perceived barrier to producing spectacular results has collapsed, which makes the old hierarchy of technical ingenuity almost impossible to maintain.",
+      "source_url": "https://boards.4chan.org/g/thread/110452781",
+      "source_hint": "A /g/ poster says AI-generated work has removed the demoscene community's sense of wonder."
+    },
+    {
+      "id": "hk-news-04",
+      "category": "hk/news",
+      "topic_zh": "Starlink與無人機",
+      "topic_en": "Starlink and Drones",
+      "text_zh": "新聞講 Iran 用 Starlink guide drones。若果係咁，Elon Musk 呢單 business 隨時有 geopolitical risk。太空基建可以民用，但同一批 tech 好容易變成 military target。靠AI續命都唔知邊個 first。",
+      "text_en_b1": "Iran used Starlink to guide their drones, according to this thread's headline. Elon Musk is reportedly fucked if that is true. Starlink is civilian infrastructure, but its technology can still become part of military operations. The claim creates a serious geopolitical risk for Musk and SpaceX.",
+      "text_en_b2": "According to the headline in this thread, Iran used Starlink to guide its drones. If that is true, Elon Musk and his business may be in serious trouble, because civilian infrastructure can easily become entangled in military operations. Although Starlink is intended for civilian use, its technology can still make SpaceX a geopolitical target and expose Musk to risks that could threaten the company. Which side will move first, AI or humanity?",
+      "text_en_c1": "The headline claims that Iran has been using Starlink to guide its drones, and if that holds up, Elon Musk's business is in serious trouble. Starlink is civilian infrastructure, which is precisely the problem: the same underlying technology can be folded into military operations with little warning, making it a far more attractive target than a conventional communications network. Space infrastructure built for consumers can end up serving armies instead. Whether anyone can predict who moves first in that scenario is another matter entirely.",
+      "text_en_c2": "According to the headline quoted in this thread, Iran used Starlink to guide its drones. If that claim is accurate, Elon Musk and SpaceX could be dragged into a geopolitical conflict of their own making. Starlink was conceived as civilian infrastructure, but communications technology rarely remains confined to civilian use once it proves operationally indispensable; the same satellites and services can readily become instruments of military strategy. Such dual-use infrastructure inevitably carries reputational and regulatory exposure. The central question is therefore not whether private space companies can support armed forces, but who bears the risk when a controversial operation damages them.",
+      "source_url": "https://boards.4chan.org/pol/thread/546959424",
+      "source_hint": "A political thread claims Iran used Starlink to guide drones."
+    },
+    {
+      "id": "fitness-05",
+      "category": "mma/fitness",
+      "topic_zh": "三週開始SS",
+      "topic_en": "Starting Strength Progress",
+      "text_zh": "做SS三週，現時70 x 5 x 3 squat、82.5 x 5 deadlift、40 x 5 x 3 bench、22.5 x 5 x 3 press。頭兩次連空槓都掙扎，但work sets未fail。到底幾時應該慢啲加？",
+      "text_en_b1": "I have been doing Starting Strength for three weeks. My squat is 70 kilos for 5 reps, three times. My deadlift is 82.5 kilos for 5 reps. I also bench 40 kilos for 5 reps, three times, and do 22.5-kilo presses for 5 reps, three times. I struggled with the empty bar during my first two workouts. When should I slow down the jumps?",
+      "text_en_b2": "I have been following Starting Strength for three weeks, and my current working sets are 70 kilograms for five reps, three times, on squats; 82.5 kilograms for five reps on deadlifts; 40 kilograms for five reps, three times, on bench press; and 22.5 kilograms for five reps, three times, on overhead presses. Although I struggled even with the empty bar during my first two workouts, I have not failed a working set yet. When should I start increasing the weight more slowly?",
+      "text_en_c1": "I have been running Starting Strength for three weeks now, and the numbers are coming along. I squat 70 kilos for five reps, three times; I deadlift 82.5 kilos for five reps; I bench 40 kilos for five reps, three times; and I press 22.5 kilos for five reps, three times. During my first two sessions I could barely manage the empty bar, though I have yet to fail a proper working set. Given that, at what point should I start adding weight more conservatively rather than jumping the standard increments?",
+      "text_en_c2": "I have been following Starting Strength for three weeks, with encouragingly steady progress. My current working sets are 70 kilograms for five repetitions on the squat, three times per session; 82.5 kilograms for five repetitions on the deadlift; 40 kilograms for five repetitions on the bench press, three times; and 22.5 kilograms for five repetitions on the overhead press, likewise three times. During the first two workouts, I even struggled to control an empty bar, although I did not fail any working sets. Given that trajectory, when should I begin increasing the jumps more cautiously rather than pushing the increments?",
+      "source_url": "https://boards.4chan.org/fit/thread/77633645",
+      "source_hint": "A beginner asks when to reduce weight jumps after three weeks of Starting Strength."
+    },
+    {
+      "id": "anime-06",
+      "category": "anime/culture",
+      "topic_zh": "死亡遊戲食飯",
+      "topic_en": "Death Games for Food",
+      "text_zh": "《Death Game Devourer》番外番，season 2 announced，volume 7 translation scheduled for May 2027。條thread問：Are we back? Is it still burning? 用死亡遊戲搵food，個設定本身就幾燃。",
+      "text_en_b1": "The new anime season for Shibou Yuugi de Meshi wo Kuu is out. Season 2 has been announced, and volume 7 is scheduled for translation in May 2027. The thread asks whether the series is back and whether it is still burning. Its concept is simple: people play deadly games to put food on the table.",
+      "text_en_b2": "A new anime season of Shibou Yuugi de Meshi wo Kuu is now out, and season 2 has also been announced. Volume 7 is scheduled for translation in May 2027. The discussion thread asks the obvious questions: are we back, and is it still burning? Although the premise sounds straightforward—people enter deadly games in order to put food on the table—it is exactly that combination of survival, competition, and desperate hunger that makes the concept so compelling.",
+      "text_en_c1": "The new anime season of Shibou Yuugi de Meshi wo Kuu is out, and season two has already been announced, with volume seven scheduled for translation in May 2027. The thread itself poses the question everyone is asking: are we back, and is it still burning? The premise, at least, is as combustible as they come, since the characters play lethally dangerous games in order to put food on the table. It is a wonderfully absurd hook, and it has clearly aged well.",
+      "text_en_c2": "The new anime season of Shibou Yuugi de Meshi wo Kuu is now out, and season two has already been announced. Fans may have to wait rather longer for the next instalment in English, since volume seven is scheduled for translation in May 2027. The thread’s questions—whether the series is truly back, and whether it still “burns”—capture its peculiar appeal succinctly. The premise is deliberately lethal and relentlessly practical: people enter death games because they need food. That combination of brutal competition and domestic necessity gives the series its fire, making ordinary survival stakes feel unusually immediate.",
+      "source_url": "https://boards.4chan.org/a/thread/292480593",
+      "source_hint": "An anime thread discusses a new season and a May 2027 volume-seven translation."
+    },
+    {
+      "id": "lol-07",
+      "category": "anime/culture",
+      "topic_zh": "Crimson Desert爭議",
+      "topic_en": "Crimson Desert AI Claims",
+      "text_zh": "點解大家突然咁恨Crimson Desert？有anon話佢由2017年開發到2021年先有generative AI，唔應該成個development cycle都靠AI。有人又話自己根本未玩過Black Desert，連rock climbing同flying blimp都唔知。",
+      "text_en_b1": "Can someone explain the sudden resurgence of hate for Crimson Desert? People say it used generative AI throughout development, even though generative AI did not exist until 2021. The game entered development in 2017. Some critics also seem unfamiliar with Black Desert and features such as rock climbing and the flying blimp.",
+      "text_en_b2": "Can someone explain the sudden resurgence of hatred for Crimson Desert? One anonymous poster claims that the game relied on generative AI throughout its development cycle, although generative AI did not exist until 2021, whereas development reportedly began in 2017. Other critics seem unfamiliar with Black Desert and its features, such as rock climbing and the flying blimp. Therefore, the controversy may be less informed than people assume.",
+      "text_en_c1": "Could someone explain the sudden resurgence of hatred for Crimson Desert? One anonymous poster claims that the entire development cycle, which began back in 2017, was propped up by generative AI, even though generative AI did not exist until 2021. That would be a fairly remarkable inconsistency. Others, meanwhile, admit they have never actually played Black Desert and appear to be unaware of features such as rock climbing and the flying blimp. It is difficult to take the criticism seriously when the critics seem to have skipped the games entirely.",
+      "text_en_c2": "Can someone account for the sudden resurgence of animosity towards Crimson Desert? One anonymous poster claims that the game relied on generative AI throughout its development cycle, even though such technology did not exist until 2021, whereas development reportedly began in 2017. That is a serious allegation if accurate, but the backlash also appears to contain a less credible component: several critics seemingly have not played Black Desert and appear unfamiliar with foundational features such as rock climbing and the flying blimp. Consequently, it is difficult to distinguish informed concern about AI-assisted production from reflexive grievance directed at an unfamiliar game.",
+      "source_url": "https://boards.4chan.org/v/thread/752694804",
+      "source_hint": "A /v/ thread disputes claims that Crimson Desert was developed with generative AI."
+    }
+  ]
+}
