@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-30",
+  "source": "ai",
+  "clips": [
+    {
+      "id": "biz-daytrade",
+      "category": "trading",
+      "topic_zh": "日交易係咪賭博",
+      "topic_en": "Day Trading Edge",
+      "text_zh": "Benn 最近同 Claude 同 ChatGPT 傾 trading。兩個都話，day trading 用咩 strategy 都唔賺，仲要計埋 fees。可能仲差過 casino gambling。反而 long-term investment 同 option selling 有統計支持。點解你哋仲留喺呢行？靠AI續命啦，lol。",
+      "text_en_b1": "Benn has been talking about trading with Claude and ChatGPT lately. Both strongly say that day trading is not profitable, even with different strategies and studies. After fees, it may be worse than gambling in a casino. They say long-term investing and option selling can be profitable. So why are you still doing this?",
+      "text_en_b2": "Benn has recently been discussing trading with both Claude and ChatGPT, and they strongly agree that day trading is unlikely to be profitable, regardless of the strategy or supporting studies. Once fees are deducted, the results may be even worse than casino gambling. However, they believe that long-term investing and option selling can be profitable. So why do you remain in this industry, unless you are relying on AI to keep it alive?",
+      "text_en_c1": "Benn has recently been discussing trading with both Claude and ChatGPT, and their conclusions were remarkably similar: day trading is unlikely to be profitable, regardless of the strategy or supporting studies pursued. Once commissions and other fees are factored in, the returns may be worse than gambling in a casino, although long-term investing and option selling have a much stronger statistical foundation. If that is the consensus, why do you remain in the industry? Presumably, you are keeping it alive with AI, lol.",
+      "text_en_c2": "Benn has been conferring with Claude and ChatGPT about his trading habits of late, and both arrived at the same verdict with almost unseemly unanimity: day trading does not work. No matter which strategy or which backtested study you consult, the returns evaporate once commissions, spreads and slippage are subtracted, and the whole enterprise can wind up performing worse than a night at the casino. What does hold up, statistically speaking, is patient long-term investing and disciplined option selling. So the obvious question, which neither chatbot has the courage to ask, is why you are still in this game at all? Still propping up the account with AI, presumably?",
+      "source_url": "https://boards.4chan.org/biz/thread/62989228",
+      "source_hint": "A post asking why day traders continue despite studies showing weak profitability."
+    },
+    {
+      "id": "biz-btc-dump",
+      "category": "trading",
+      "topic_zh": "P=NP後沽BTC",
+      "topic_en": "Crypto AI Selloff",
+      "text_zh": "BTC 升到 57k 之後，成班 P=NP 仔先同 retail 講 AI 會整死 crypto。之前一路同 institutional investors 傾，唔係應該已經 dump 咗？靠AI續命，lol。咁我個 prop firm account 又係咪 tuition？",
+      "text_en_b1": "All the P=NP people should be checked for insider trading. They talked to institutional investors for weeks, while giving retail vague claims that AI will kill crypto. Now BTC has reached 57k, and they suddenly speak to retail again. Could this be one of the biggest crypto dump scams in years?",
+      "text_en_b2": "All the P=NP people should be checked for insider trading, because they spent weeks talking to institutional investors while giving retail investors vague claims that AI would destroy crypto. Now that BTC has reached 57k, they have suddenly started addressing retail investors again. Could this be one of the biggest crypto dump scams in years, or are they simply hoping that somebody else will sell before they do?",
+      "text_en_c1": "All the P=NP people should be investigated for insider trading. For weeks, they were busy talking to institutional investors, while retail investors received vague assurances that AI would eventually kill crypto. Now that BTC has reached 57k, they have suddenly found time to address the public again. Could this be one of the largest crypto pump-and-dump schemes in years? If so, my prop-firm account might as well be tuition, because what exactly am I paying for?",
+      "text_en_c2": "Every single one of the P=NP lot ought to be investigated for insider trading. For weeks they were having perfectly cordial conversations with institutional investors, and the retail crowd heard nothing beyond vague boilerplate about artificial intelligence going to kill crypto outright. Then BTC climbed to 57k, and suddenly they remembered we exist and started talking again. Could this be one of the largest crypto pump-and-dump operations of the past few years, complete with a narrative designed to persuade the laggards to hand over their coins at the top? And if so, what exactly is my prop firm account worth?",
+      "source_url": "https://boards.4chan.org/biz/thread/62988615",
+      "source_hint": "An accusation that AI-linked investors used institutional information before promoting crypto to retail."
+    },
+    {
+      "id": "ai-pnp-musk",
+      "category": "tech/ai",
+      "topic_zh": "Musk確認P=NP",
+      "topic_en": "Musk Confirms P=NP",
+      "text_zh": "Elon confirms P=NP。到底個世界係咪要瘋？靠AI續命啦，lol。如果真係咁，之後邊個仲需要靠 exam、考牌、寫 report 過生活？我個 civil engineering brain 都要失業啦，wtf。",
+      "text_en_b1": "Elon confirms P=NP. Is the world about to get crazy? If this is real, every serious problem may suddenly become much easier to solve. AI and engineering work could change very quickly. The post contains the claim, but no evidence or further details.",
+      "text_en_b2": "Elon confirms P=NP. Is the world about to go completely crazy? If this claim is genuinely true, every serious problem could suddenly become much easier to solve. AI and engineering work might change extremely quickly, which raises an obvious question: who will still need exams, professional qualifications, and endless reports to make a living? My civil engineering brain may soon be obsolete. The post includes the claim, although it provides no evidence or further details.",
+      "text_en_c1": "Elon confirms P=NP. Is the world about to go completely mad? If the claim is true, problems that have resisted serious intellectual effort for decades could suddenly become far easier to solve. AI and engineering work would then change at an unprecedented pace, rendering examinations, professional qualifications, and countless routine reports largely obsolete. My civil-engineering brain might be unemployed almost immediately. Wtf. The post presents the claim, however, without evidence, context, or any details that would allow it to be assessed.",
+      "text_en_c2": "Elon has confirmed P=NP, which raises the rather pressing question of whether the world has finally tipped over into absurdity. Taken at face value, the consequences would be staggering: every hard problem that has ever resisted us might suddenly become tractable, and the entire architecture of exams, licensing examinations, quarterly reports and professional certification could be dismantled overnight. Engineering and research work, not least, would be reshaped almost immediately, and my thoroughly overqualified civil engineering brain would have nothing whatsoever left to justify itself. The post simply states the claim, offering no evidence, no working paper and no further particulars to examine.",
+      "source_url": "https://boards.4chan.org/g/thread/110467126",
+      "source_hint": "A brief /g/ post reporting Elon’s claim that P=NP is confirmed."
+    },
+    {
+      "id": "hk-family-decline",
+      "category": "hk/news",
+      "topic_zh": "西方人口焦慮",
+      "topic_en": "West Population Decline",
+      "text_zh": "有個 post 話，白人男性有 0 個細路，叫大家會消失、畀其他族群繼承地球。成個 post 都好極端，冇乜數據支持。香港都一樣，人口同生育率先係真問題，靠AI續命啦，lol。",
+      "text_en_b1": "This post argues that white men are disappearing because they have fewer children. It says other groups will inherit the Earth and claims society has become broken. The writing is harsh and provides no useful data, but it reflects a wider demographic-anxiety theme.",
+      "text_en_b2": "A post claims that white men are disappearing because they are having fewer children, and predicts that other groups will eventually inherit the Earth. Its writing is extremely harsh, while the argument that society has become broken is not supported by useful data. Nevertheless, it reflects a wider anxiety about demographic decline. Hong Kong faces the same issue: although its population and fertility rates are genuine concerns, this particular post offers little constructive analysis.",
+      "text_en_c1": "A post claims that white men are vanishing because they are having fewer children, predicts that other groups will inherit the Earth, and portrays society as comprehensively broken. Its rhetoric is exceptionally harsh, yet it offers no meaningful data to support such sweeping conclusions. Hong Kong is not immune from the genuine issues of population decline and low fertility, which deserve serious discussion rather than apocalyptic rhetoric. If demographic anxiety is going to shape public conversation, people had better distinguish evidence from fear; otherwise, AI will keep everyone occupied, lol.",
+      "text_en_c2": "The post in question argues that white men are quietly vanishing because they are no longer producing children, and from that premise it extrapolates that other groups will simply inherit the Earth once the remainder of us quietly fade from the ledger. It insists that society has already broken down beyond repair, which is a bold claim given the complete absence of supporting data or usable statistics. The writing is needlessly harsh and its reasoning threadbare, yet it plainly belongs to that wider current of demographic anxiety sweeping through Western commentary. Hong Kong's own shrinking population and falling birth rate are, by contrast, rather more firmly documented.",
+      "source_url": "https://boards.4chan.org/pol/thread/546991766",
+      "source_hint": "An extreme demographic rant about declining Western birth rates."
+    },
+    {
+      "id": "fit-ss-program",
+      "category": "mma/fitness",
+      "topic_zh": "SS三星期進度",
+      "topic_en": "Three Weeks of SS",
+      "text_zh": "做咗三星期 SS。Squat 70 kg × 5 × 3，deadlift 82.5 kg × 5，bench press 40 kg × 5 × 3，press 22.5 kg × 5 × 3。壓槓真係好難做，但依家 work sets 未試過 failure。到底幾時先要減 jump？靠AI續命啦，lol。",
+      "text_en_b1": "I have been doing Starting Strength for three weeks. My squat is 70 kg for 5 reps, 3 times, and my deadlift is 82.5 kg for 5 reps. My bench press is 40 kg for 5 reps, 3 times. My press is 22.5 kg for 5 reps, 3 times. Should I slow down the jumps, or continue until failure?",
+      "text_en_b2": "I have been following Starting Strength for three weeks. My squat is currently 70 kg for 5 reps across 3 sets, while my deadlift is 82.5 kg for 5 reps. I can also manage 40 kg for 5 reps across 3 sets on the bench press and 22.5 kg for 5 reps across 3 sets on the overhead press. Barbell compression is particularly difficult, although I have not yet tested failure in my working sets. When should I reduce the weight jumps?",
+      "text_en_c1": "I have now been following Starting Strength for three weeks. My squat stands at 70 kg for 5 reps across 3 sets, while my deadlift is 82.5 kg for 5 reps. I can bench press 40 kg for 5 reps across 3 sets and press 22.5 kg for the same. The barbell is getting noticeably harder to control, although I have not yet tested failure in any working set. Should I reduce the size of my jumps, or continue progressing until I actually reach failure, assuming my technique remains sound?",
+      "text_en_c2": "Three weeks into Starting Strength, and I am recording the following: squat at 70 kilograms for five repetitions, three times through; deadlift at 82.5 kilograms for five repetitions; bench press at 40 kilograms for five repetitions, three times; and overhead press at 22.5 kilograms for five repetitions, three times. Bracing under the bar remains the single most difficult part of the whole enterprise, though I have not yet had the pleasure of pushing any working set to genuine failure. The question, then, is whether the jumps should be throttled back now, or whether I should press on until something actually breaks.",
+      "source_url": "https://boards.4chan.org/fit/thread/77633645",
+      "source_hint": "A beginner asks how to progress Starting Strength without reaching failure."
+    },
+    {
+      "id": "anime-shiboyugi",
+      "category": "anime/culture",
+      "topic_zh": "死亡遊戲煮飯",
+      "topic_en": "Death Games Return",
+      "text_zh": "Shibou Yuugi de Meshi wo Kuu。玩死亡遊戲餵自己食飯。Season 2 announced，volume 7 translation 排咗 May 2027。依家係咪返嚟？仲燒唔燒？靠AI續命啦，lol。",
+      "text_en_b1": "Shibou Yuugi de Meshi wo Kuu, about playing death games to put food on the table. Season 2 was announced, and volume 7 translation is scheduled for May 2027. The poster asks whether the series is back and whether it still burns.",
+      "text_en_b2": "Shibou Yuugi de Meshi wo Kuu is about playing death games in order to put food on the table. Season 2 has now been announced, and the translation of volume 7 is scheduled for May 2027. Although the series appears to be returning, fans are naturally wondering whether it still burns quite as fiercely as before. The poster seems cautiously optimistic, although the long wait for the next volume is clearly difficult to handle.",
+      "text_en_c1": "Shibou Yuugi de Meshi wo Kuu, the series about playing death games in order to put food on the table, is the subject of this post. Season 2 has been announced, and the translation of volume 7 is scheduled for May 2027. The poster asks the obvious question: is the series making a comeback, and is it still burning as intensely as before? Considering the original premise, the expression 'burning' appears to carry a deliberately grim double meaning that the fans will undoubtedly appreciate.",
+      "text_en_c2": "Shibou Yuugi de Meshi wo Kuu, which concerns the proposition of playing the death games in order to put food on the table, has been confirmed for a second season, and the translation of volume seven is pencilled in for May 2027. The poster's real question, though, is whether the franchise is genuinely back in the sense that matters, or merely back on the schedule. There is also the secondary and rather more urgent enquiry about whether it still burns: whether the quality, the pacing and the sheer ferocity of the original remain intact after all this time, or whether the flame has been reduced to a pleasant flicker.",
+      "source_url": "https://boards.4chan.org/a/thread/292480593",
+      "source_hint": "An anime thread celebrates a second season and discusses the upcoming volume seven translation."
+    },
+    {
+      "id": "lol-cooking-joke",
+      "category": "anime/culture",
+      "topic_zh": "日式煮飯梗",
+      "topic_en": "Bad Cooking Joke",
+      "text_zh": "呢個女人煮飯咁差，LOL。點解呢個 joke 喺 Japan 咁 popular？睇落就好似《孤獨美食家》入面個神級料理人唔識煮飯。靠AI續命啦，lol。",
+      "text_en_b1": "This woman is bad at cooking. LOL, why is this joke so popular in Japan? The post links the clip to a Japanese cooking-show scene and asks viewers to explain why the joke became so popular.",
+      "text_en_b2": "This woman is absolutely terrible at cooking, so why has the joke become so popular in Japan? The post links the clip to a scene from a Japanese cooking show and asks viewers to explain its appeal. At first glance, it resembles that famous master chef from Kodoku no Gourmet, except that he apparently has no idea how to cook. The exaggerated failure is probably what makes the clip so funny and memorable.",
+      "text_en_c1": "This woman is absolutely terrible at cooking. LOL, but why has the joke become so popular in Japan? The linked clip comes from a Japanese cooking-show scene, and watching the supposedly master-level culinary expert struggle with something as basic as preparing a meal makes the entire performance funnier. The poster asks viewers to explain the appeal of the joke. Perhaps the humour lies in the contrast between the character's revered status and her complete lack of practical ability.",
+      "text_en_c2": "This woman cooks appallingly, and yet the clip has become something of a national obsession in Japan, which is a genuinely puzzling question worth interrogating. On the surface it resembles one of those scenes from Kodach no Shokunin in which a supposedly sublime culinary master is discovered to be entirely hopeless behind the stove; the humour derives precisely from that collision between expectation and reality. The post links the footage to a Japanese cooking-show sequence and then asks viewers to explain the mechanism by which the joke conquered the country, an exercise that remains far more interesting than the cooking itself.",
+      "source_url": "https://boards.4chan.org/v/thread/752766263",
+      "source_hint": "A short /v/ thread discussing a Japanese cooking-show joke."
+    }
+  ]
+}

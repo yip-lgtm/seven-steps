@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-30",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "biz-daytrade",
+      "topic_en": "Day Trading Edge",
+      "topic_zh": "日交易係咪賭博",
+      "category": "trading",
+      "files": {
+        "b1": "clip-biz-daytrade-b1.mp3",
+        "b2": "clip-biz-daytrade-b2.mp3",
+        "c1": "clip-biz-daytrade-c1.mp3",
+        "c2": "clip-biz-daytrade-c2.mp3"
+      }
+    },
+    {
+      "id": "biz-btc-dump",
+      "topic_en": "Crypto AI Selloff",
+      "topic_zh": "P=NP後沽BTC",
+      "category": "trading",
+      "files": {
+        "b1": "clip-biz-btc-dump-b1.mp3",
+        "b2": "clip-biz-btc-dump-b2.mp3",
+        "c1": "clip-biz-btc-dump-c1.mp3",
+        "c2": "clip-biz-btc-dump-c2.mp3"
+      }
+    },
+    {
+      "id": "ai-pnp-musk",
+      "topic_en": "Musk Confirms P=NP",
+      "topic_zh": "Musk確認P=NP",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-ai-pnp-musk-b1.mp3",
+        "b2": "clip-ai-pnp-musk-b2.mp3",
+        "c1": "clip-ai-pnp-musk-c1.mp3",
+        "c2": "clip-ai-pnp-musk-c2.mp3"
+      }
+    },
+    {
+      "id": "hk-family-decline",
+      "topic_en": "West Population Decline",
+      "topic_zh": "西方人口焦慮",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-hk-family-decline-b1.mp3",
+        "b2": "clip-hk-family-decline-b2.mp3",
+        "c1": "clip-hk-family-decline-c1.mp3",
+        "c2": "clip-hk-family-decline-c2.mp3"
+      }
+    },
+    {
+      "id": "fit-ss-program",
+      "topic_en": "Three Weeks of SS",
+      "topic_zh": "SS三星期進度",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-fit-ss-program-b1.mp3",
+        "b2": "clip-fit-ss-program-b2.mp3",
+        "c1": "clip-fit-ss-program-c1.mp3",
+        "c2": "clip-fit-ss-program-c2.mp3"
+      }
+    },
+    {
+      "id": "anime-shiboyugi",
+      "topic_en": "Death Games Return",
+      "topic_zh": "死亡遊戲煮飯",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-anime-shiboyugi-b1.mp3",
+        "b2": "clip-anime-shiboyugi-b2.mp3",
+        "c1": "clip-anime-shiboyugi-c1.mp3",
+        "c2": "clip-anime-shiboyugi-c2.mp3"
+      }
+    },
+    {
+      "id": "lol-cooking-joke",
+      "topic_en": "Bad Cooking Joke",
+      "topic_zh": "日式煮飯梗",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-lol-cooking-joke-b1.mp3",
+        "b2": "clip-lol-cooking-joke-b2.mp3",
+        "c1": "clip-lol-cooking-joke-c1.mp3",
+        "c2": "clip-lol-cooking-joke-c2.mp3"
+      }
+    }
+  ]
+}
