@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-01",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "fed-rally-1201",
+      "topic_en": "Fed Rate Hike",
+      "topic_zh": "聯儲局加息",
+      "category": "trading",
+      "files": {
+        "b1": "clip-fed-rally-1201-b1.mp3",
+        "b2": "clip-fed-rally-1201-b2.mp3",
+        "c1": "clip-fed-rally-1201-c1.mp3",
+        "c2": "clip-fed-rally-1201-c2.mp3"
+      }
+    },
+    {
+      "id": "nvda-ant-1201",
+      "topic_en": "Missed AI Rally",
+      "topic_zh": "AI股漏車",
+      "category": "trading",
+      "files": {
+        "b1": "clip-nvda-ant-1201-b1.mp3",
+        "b2": "clip-nvda-ant-1201-b2.mp3",
+        "c1": "clip-nvda-ant-1201-c1.mp3",
+        "c2": "clip-nvda-ant-1201-c2.mp3"
+      }
+    },
+    {
+      "id": "gta-ai-1201",
+      "topic_en": "AI Game Failure",
+      "topic_zh": "AI遊戲失敗",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-gta-ai-1201-b1.mp3",
+        "b2": "clip-gta-ai-1201-b2.mp3",
+        "c1": "clip-gta-ai-1201-c1.mp3",
+        "c2": "clip-gta-ai-1201-c2.mp3"
+      }
+    },
+    {
+      "id": "japan-communism-1201",
+      "topic_en": "Japan Anti-Communism",
+      "topic_zh": "日本反共史",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-japan-communism-1201-b1.mp3",
+        "b2": "clip-japan-communism-1201-b2.mp3",
+        "c1": "clip-japan-communism-1201-c1.mp3",
+        "c2": "clip-japan-communism-1201-c2.mp3"
+      }
+    },
+    {
+      "id": "five-lift-1201",
+      "topic_en": "Three Weeks Stronger",
+      "topic_zh": "三週力量進步",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-five-lift-1201-b1.mp3",
+        "b2": "clip-five-lift-1201-b2.mp3",
+        "c1": "clip-five-lift-1201-c1.mp3",
+        "c2": "clip-five-lift-1201-c2.mp3"
+      }
+    },
+    {
+      "id": "ranma-story-1201",
+      "topic_en": "Ranma Storytime",
+      "topic_zh": "亂馬半格",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-ranma-story-1201-b1.mp3",
+        "b2": "clip-ranma-story-1201-b2.mp3",
+        "c1": "clip-ranma-story-1201-c1.mp3",
+        "c2": "clip-ranma-story-1201-c2.mp3"
+      }
+    },
+    {
+      "id": "black-clover-1201",
+      "topic_en": "Black Clover Fight",
+      "topic_zh": "黑魔導少年",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-black-clover-1201-b1.mp3",
+        "b2": "clip-black-clover-1201-b2.mp3",
+        "c1": "clip-black-clover-1201-c1.mp3",
+        "c2": "clip-black-clover-1201-c2.mp3"
+      }
+    }
+  ]
+}

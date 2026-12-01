@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-01",
+  "source": "ai",
+  "clips": [
+    {
+      "id": "fed-rally-1201",
+      "category": "trading",
+      "topic_zh": "聯儲局加息",
+      "topic_en": "Fed Rate Hike",
+      "text_zh": "個Fed 加息係咪已經 priced in？樓市個聖誕 rally 靠唔住啦。槓桿被 wipe 到 dotcom、covid 同 April 25 levels，指數跌穿 200DMA 又喺 golden pocket 彈返。今次應該係 massive rally，唔好再扮 Fed bro，睇清楚先入場。",
+      "text_en_b1": "We are going to see a massive rally. Leverage has been wiped out to dotcom, covid, and April 25 levels. We have already gone below the 200-day moving average and bounced right on the golden pocket. We are having a Santa rally. Even if the Fed hikes on December 9, it is already priced in.",
+      "text_en_b2": "We are going to see a massive rally, although the market may not believe it yet. Leverage has been wiped out to levels seen during the dot-com bubble, the COVID crash, and the April 25 incident. We have already dropped below the 200-day moving average and bounced precisely around the golden pocket. A Santa rally is underway. Even if the Fed raises rates on December 9, that outcome is already priced in, so stop pretending to be a Fed bro and read the chart carefully…",
+      "text_en_c1": "We are going to see a massive rally, provided the market can digest the current deleveraging. Leverage has already been wiped out down to dot-com, Covid, and April 25 levels, which makes the recent rebound considerably more credible. We briefly fell below the 200-day moving average before bouncing directly from the golden pocket, the level that many technical traders regard as significant support. A Santa rally may still be on the cards; even if the Fed raises rates on December 9, that outcome is already priced in. Rather than dismissing the possibility, traders should examine the chart carefully before committing their capital.",
+      "text_en_c2": "We should be in for a massive rally. Leverage has been purged to the levels last seen around dot-com, Covid, and April 25, leaving the market technically oversold. We have already slipped beneath the 200-day moving average and rebounded almost exactly from the golden pocket, a textbook setup for a Santa rally. Even if the Fed raises rates on December 9, that outcome is already priced in. So rather than posing as a Fed bro, stop pretending the uncertainty is uncharted and look closely before committing capital.",
+      "source_url": "https://boards.4chan.org/biz/thread/62990481",
+      "source_hint": "A trader expects a Santa rally after leverage was wiped out and the index bounced near the golden pocket."
+    },
+    {
+      "id": "nvda-ant-1201",
+      "category": "trading",
+      "topic_zh": "AI股漏車",
+      "topic_en": "Missed AI Rally",
+      "text_zh": "又係見到朋友早 buy ANT 75 蚊，sub 130 買 NVDA，而家就係話自己 miss 咗個 pump。靠AI續命都冇用，仲要等人先通知你。AI 股票就係咁，廢物都怕走寶。",
+      "text_en_b1": "I told my friends who were early adopters of AI to buy ANT at 75. They did not do it. I also told them to buy NVDA below 130. They did not do it. Now they are complaining to me because they missed the pump.",
+      "text_en_b2": "I told my friends who were early adopters of AI to buy ANT at 75, but they did not listen. I also advised them to buy NVDA below 130, yet they ignored that as well. Now that both stocks have pumped, they are complaining to me because they missed the opportunity. It is rather funny, since they had been waiting for someone else to notify them. That is how AI stocks seem to work: even the most hopeless names can suddenly take off.",
+      "text_en_c1": "When I first recommended AI-related investments to friends who had adopted the technology early, I suggested buying ANT at 75. They ignored me. I also advised them to purchase NVDA below 130, but again, they passed. Now that both stocks have pumped, those same people are complaining that they missed the opportunity. What they conveniently overlook is that I gave them both entry points and adequate warning; they simply failed to act. AI may continue attracting speculative capital, but a sector’s prospects do not compensate for poor timing. Waiting for someone else to announce a rally is hardly a strategy.",
+      "text_en_c2": "I told my friends, who were among the earliest adopters of AI, to buy ANT at 75, and they declined. I also urged them to buy NVDA below 130, and they still passed. Having missed the subsequent pump, they have somehow turned my advice into an grievance and complained to me about it. Their claim that AI kept the broader trend alive is beside the point: waiting for someone else to notify you is not a strategy. This is precisely how AI-related equities operate; even the dregs can still go somewhere.",
+      "source_url": "https://boards.4chan.org/biz/thread/62993181",
+      "source_hint": "An anon says friends ignored earlier ANT and NVDA buying opportunities before missing the rally."
+    },
+    {
+      "id": "gta-ai-1201",
+      "category": "tech/ai",
+      "topic_zh": "AI遊戲失敗",
+      "topic_en": "AI Game Failure",
+      "text_zh": "GTA VI leak 又證明埋AI吹水嗰批唔啱。成個game幾百萬人等，仲有幾千個frontier model subscription用coding agent 24/7開工。最終最好嗰個都只係約20 FPS，nearly a week就係咁。AI仲要靠AI續命啦，lol。",
+      "text_en_b1": "The GTA VI leak proved AI shills wrong. Thousands of people with frontier model subscriptions let coding agents work 24/7. After booting in a few hours, the most successful attempt barely runs the game at 20 FPS, almost a week later.",
+      "text_en_b2": "The GTA VI leak proved that the AI shills were wrong. Thousands of people with frontier-model subscriptions allowed coding agents to work around the clock, seven days a week. Although the system needed only a few hours to boot, the most successful attempt barely managed to run the game at 20 FPS almost a week later. So much effort and computing power produced a painfully underwhelming result. The AI still needs AI to keep itself alive, which is pretty funny, honestly.",
+      "text_en_c1": "The GTA VI leak has once again exposed the claims made by AI enthusiasts as largely unfounded. Thousands of subscribers to frontier models apparently expected coding agents to work around the clock and produce an impressive result. Although the software booted within a few hours, the most successful attempt still managed only about 20 frames per second nearly a week later. That outcome hardly justifies the resources, subscriptions, or hype surrounding it. The experience demonstrates a fundamental limitation: greater access to artificial intelligence does not automatically translate into practical progress. In this case, the technology needed more development, not another AI-assisted rescue operation.",
+      "text_en_c2": "The GTA VI leak has exposed the latest AI enthusiasts as plainly mistaken. Thousands of frontier-model subscribers set coding agents to labour on the game around the clock, apparently expecting brute-force automation to overcome the technical barriers. The most successful attempt nevertheless managed little more than 20 frames per second, and nearly a week elapsed before it reached that modest result. That is hardly evidence of a revolution in game development; if anything, the episode shows how desperately AI proponents must keep feeding the narrative with AI.",
+      "source_url": "https://boards.4chan.org/g/thread/110467244",
+      "source_hint": "A gaming thread says coding agents failed to run the leaked GTA game at a useful frame rate."
+    },
+    {
+      "id": "japan-communism-1201",
+      "category": "hk/news",
+      "topic_zh": "日本反共史",
+      "topic_en": "Japan Anti-Communism",
+      "text_zh": "呢個post講緊1960年10月12日東京，Inejiro Asanuma同一班Japan Socialist Party走向，共產黨同Socialist influence一路升。當時anti-communist nationalist覺得佢哋背叛國家。歷史背景都幾硬核，唔係普通新聞。",
+      "text_en_b1": "Meet the man who opposed communism in Japan for decades. In Tokyo on October 12, 1960, communists and socialists were gaining influence. Inejiro Asanuma, leader of the Japan Socialist Party, openly admired communist China and faced fierce opposition from anti-communist nationalists.",
+      "text_en_b2": "Meet the man who opposed communism in Japan for decades. In Tokyo on October 12, 1960, communist and socialist influence was steadily increasing, and Inejiro Asanuma, leader of the Japan Socialist Party, openly expressed his admiration for communist China. Consequently, he faced fierce opposition from anti-communist nationalists, who regarded the political shift as a betrayal of the country. The historical background behind this confrontation is remarkably serious and much more substantial than an ordinary news story.",
+      "text_en_c1": "This post concerns a turbulent chapter in Japanese political history, beginning in Tokyo on October 12, 1960. At the time, communist and socialist influence was steadily expanding across the country. Inejiro Asanuma, leader of the Japan Socialist Party, openly expressed his admiration for communist China, which placed him squarely in opposition to anti-communist nationalists. Although the account may read like an ordinary historical news item, the political context is considerably more complex. For those who assumed Asanuma had opposed communism throughout his career, his position would have come as a substantial surprise, particularly given the ideological pressures surrounding Japan at that moment.",
+      "text_en_c2": "Here is a historical account of a man who opposed communism in Japan for decades. In Tokyo on October 12, 1960, communist and socialist influence was steadily expanding, while anti-communist nationalists regarded the movement as an outright betrayal of the nation. Inejiro Asanuma, the leader of the Japan Socialist Party, openly admired communist China and consequently became a focal point of fierce political hostility. The episode offers a dense, hard-edged chapter of postwar Japanese political history, rather than the ordinary run of contemporary news.",
+      "source_url": "https://boards.4chan.org/pol/thread/547075742",
+      "source_hint": "A historical post describes Inejiro Asanuma and Japan’s communist political conflict in 1960."
+    },
+    {
+      "id": "five-lift-1201",
+      "category": "mma/fitness",
+      "topic_zh": "三週力量進步",
+      "topic_en": "Three Weeks Stronger",
+      "text_zh": "三星期做SS，quaternion 70 x 5 x 3、deadlift 82.5 x 5、bench press同OHP都做40 x 5 x 3。頭三個session連empty bar都掙扎，唔過work sets未fail。到底幾時應該放慢加重量？唔係因為考牌就唔做gym，廢柴都要行。",
+      "text_en_b1": "I have been doing SS for three weeks. My squat is 70 kilograms for 5 reps, three times. My deadlift is 82.5 kilograms for 5 reps. I also do 40 kilograms for 5 reps, three times on bench press and OHP. When should I slow down?",
+      "text_en_b2": "I have been doing SS for three weeks. My squat is 70 kilograms for five reps, three times, while my deadlift is 82.5 kilograms for five reps. I also lift 40 kilograms for five reps, three times on both the bench press and overhead press. During my first three sessions, I could barely manage the empty bar, although I have not failed a single working set.",
+      "text_en_c1": "After three weeks of following a five-rep strength program, my current lifts are 70 kilograms for five repetitions on the squat across three sets, 82.5 kilograms for five repetitions on the deadlift, and 40 kilograms for five repetitions across three sets on both the bench press and overhead press. Although I struggled with even the empty bar during my first three sessions, I have not yet failed a prescribed work set. The question is therefore when to slow down and add more weight. If anyone has advice on managing that transition, it would be welcome. I will not stop training simply because I am preparing for an examination.",
+      "text_en_c2": "I have now spent three weeks following Starting Strength, and the progress is encouraging. My squat stands at 70 kilograms for five repetitions across three sets; my deadlift is 82.5 kilograms for five repetitions. Bench press and overhead press are both at 40 kilograms for five repetitions, three times each. During the first three sessions, even the empty bar was a struggle, although I have yet to fail a prescribed work set. The sensible course, it seems, is to slow down and resist accelerating the load. Training for a licence should not eclipse the discipline required to improve.",
+      "source_url": "https://boards.4chan.org/fit/thread/77633645",
+      "source_hint": "A lifter reports three weeks of Starting Strength numbers and asks when to reduce his jumps."
+    },
+    {
+      "id": "ranma-story-1201",
+      "category": "anime/culture",
+      "topic_zh": "亂馬半格",
+      "topic_en": "Ranma Storytime",
+      "text_zh": "有人開始做Ranma 1/2 storytime，順住新anime season一次過講晒，可以同anons比較同睇。Chapter 103至105，依家輪到我補完先。舊classic都係幾耐冇睇，lol。",
+      "text_en_b1": "Ranma 1/2 storytime. I am going through the manga together with the new anime season, so anons can compare the two. Today covers chapters 103 to 105. This lets us experience the story in several different ways at the same time.",
+      "text_en_b2": "Ranma 1/2 storytime. I am going through the manga together with the new anime season, so anons can compare the two. Today covers chapters 103 to 105. This lets us experience the story in several different ways at the same time.",
+      "text_en_c1": "It is time for another Ranma 1/2 storytime. Since the new anime season has begun, I am going through the manga in parallel so that anons can compare the two adaptations and discuss how each one handles the material. This installment covers chapters 103 through 105, allowing us to experience the same stretch of the story through several distinct perspectives. The simultaneous release is particularly convenient because differences in pacing, characterization, and presentation can be examined without waiting for an entire season to finish. It has also been a long time since I last revisited the original classic, which makes this an unexpectedly welcome excuse to return to it.",
+      "text_en_c2": "It is time for another Ranma 1/2 storytime. Since the new anime season has begun, I am going through the manga in parallel so that anons can compare the two adaptations and discuss how each one handles the material. This installment covers chapters 103 through 105, allowing us to experience the same stretch of the story through several distinct perspectives. The simultaneous release is particularly convenient because differences in pacing, characterization, and presentation can be examined without waiting for an entire season to finish. It has also been a long time since I last revisited the original classic, which makes this an unexpectedly welcome excuse to return to it.",
+      "source_url": "https://boards.4chan.org/a/thread/292503578",
+      "source_hint": "An anime thread starts a Ranma 1/2 storytime covering chapters 103 through 105."
+    },
+    {
+      "id": "black-clover-1201",
+      "category": "anime/culture",
+      "topic_zh": "黑魔導少年",
+      "topic_en": "Black Clover Fight",
+      "text_zh": "Black Clover Season 2 Episode 9，又一集勁爆嘅對決。兩星期前嗰集用layered motif同theme，今集比較直接，但係我個人最鍾意。Season 2而家播緊，想睇就補返Season 1。",
+      "text_en_b1": "Black Clover Season 2, Episode 9. Another week and another one of the best confrontations in anime history. Season 2 is currently airing. Two weeks ago, the episode used a layered motif and theme. This week is more direct, but it is my personal favorite.",
+      "text_en_b2": "Black Clover Season 2, Episode 9: another week and another explosive confrontation that may rank among the best fights in anime history. Two weeks ago, the episode relied on a layered motif and recurring theme, whereas this installment takes a much more direct approach. Nevertheless, it is my personal favourite of the two. Season 2 is currently airing, so anyone who wants to follow along should catch up on Season 1 first. The battle certainly delivered another memorable week of action.",
+      "text_en_c1": "Black Clover Season 2, Episode 9 delivers another explosive confrontation that arguably belongs among anime history’s most memorable battles. The episode currently airing continues the season’s momentum with a more direct style than the installment from two weeks ago, which relied on layered motifs and thematic imagery. Although some viewers may prefer the subtler earlier episode, the latest entry is my personal favorite. Its intensity, pacing, and visual presentation make it especially satisfying to watch. For anyone who has not yet returned to the series, this is a good opportunity to revisit Season 1 before continuing with the second season, since the supporting context adds considerably to the experience.",
+      "text_en_c2": "Black Clover, Season 2, Episode 9 delivers another explosive confrontation, easily one of the finest in the series’ recent run. Season 2 is currently broadcasting, although anyone joining now would be well advised to catch up with Season 1 first. The episode from two weeks ago constructed its drama through a layered motif and recurring theme, lending the battle a more intricate internal architecture. This week’s instalment is more direct in its approach, but for me that clarity only strengthens its impact, making it my personal favourite.",
+      "source_url": "https://boards.4chan.org/a/thread/292500911",
+      "source_hint": "A viewer praises Episode 9 of Black Clover Season 2 and recommends catching up on Season 1."
+    }
+  ]
+}

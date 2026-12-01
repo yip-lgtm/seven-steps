@@ -1,6 +1,103 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "days": [
+    {
+      "date": "2026-12-01",
+      "source": "ai",
+      "clips": [
+        {
+          "id": "fed-rally-1201",
+          "category": "trading",
+          "topic_zh": "聯儲局加息",
+          "topic_en": "Fed Rate Hike",
+          "text_zh": "個Fed 加息係咪已經 priced in？樓市個聖誕 rally 靠唔住啦。槓桿被 wipe 到 dotcom、covid 同 April 25 levels，指數跌穿 200DMA 又喺 golden pocket 彈返。今次應該係 massive rally，唔好再扮 Fed bro，睇清楚先入場。",
+          "text_en_b1": "We are going to see a massive rally. Leverage has been wiped out to dotcom, covid, and April 25 levels. We have already gone below the 200-day moving average and bounced right on the golden pocket. We are having a Santa rally. Even if the Fed hikes on December 9, it is already priced in.",
+          "text_en_b2": "We are going to see a massive rally, although the market may not believe it yet. Leverage has been wiped out to levels seen during the dot-com bubble, the COVID crash, and the April 25 incident. We have already dropped below the 200-day moving average and bounced precisely around the golden pocket. A Santa rally is underway. Even if the Fed raises rates on December 9, that outcome is already priced in, so stop pretending to be a Fed bro and read the chart carefully…",
+          "text_en_c1": "We are going to see a massive rally, provided the market can digest the current deleveraging. Leverage has already been wiped out down to dot-com, Covid, and April 25 levels, which makes the recent rebound considerably more credible. We briefly fell below the 200-day moving average before bouncing directly from the golden pocket, the level that many technical traders regard as significant support. A Santa rally may still be on the cards; even if the Fed raises rates on December 9, that outcome is already priced in. Rather than dismissing the possibility, traders should examine the chart carefully before committing their capital.",
+          "text_en_c2": "We should be in for a massive rally. Leverage has been purged to the levels last seen around dot-com, Covid, and April 25, leaving the market technically oversold. We have already slipped beneath the 200-day moving average and rebounded almost exactly from the golden pocket, a textbook setup for a Santa rally. Even if the Fed raises rates on December 9, that outcome is already priced in. So rather than posing as a Fed bro, stop pretending the uncertainty is uncharted and look closely before committing capital.",
+          "source_url": "https://boards.4chan.org/biz/thread/62990481",
+          "source_hint": "A trader expects a Santa rally after leverage was wiped out and the index bounced near the golden pocket."
+        },
+        {
+          "id": "nvda-ant-1201",
+          "category": "trading",
+          "topic_zh": "AI股漏車",
+          "topic_en": "Missed AI Rally",
+          "text_zh": "又係見到朋友早 buy ANT 75 蚊，sub 130 買 NVDA，而家就係話自己 miss 咗個 pump。靠AI續命都冇用，仲要等人先通知你。AI 股票就係咁，廢物都怕走寶。",
+          "text_en_b1": "I told my friends who were early adopters of AI to buy ANT at 75. They did not do it. I also told them to buy NVDA below 130. They did not do it. Now they are complaining to me because they missed the pump.",
+          "text_en_b2": "I told my friends who were early adopters of AI to buy ANT at 75, but they did not listen. I also advised them to buy NVDA below 130, yet they ignored that as well. Now that both stocks have pumped, they are complaining to me because they missed the opportunity. It is rather funny, since they had been waiting for someone else to notify them. That is how AI stocks seem to work: even the most hopeless names can suddenly take off.",
+          "text_en_c1": "When I first recommended AI-related investments to friends who had adopted the technology early, I suggested buying ANT at 75. They ignored me. I also advised them to purchase NVDA below 130, but again, they passed. Now that both stocks have pumped, those same people are complaining that they missed the opportunity. What they conveniently overlook is that I gave them both entry points and adequate warning; they simply failed to act. AI may continue attracting speculative capital, but a sector’s prospects do not compensate for poor timing. Waiting for someone else to announce a rally is hardly a strategy.",
+          "text_en_c2": "I told my friends, who were among the earliest adopters of AI, to buy ANT at 75, and they declined. I also urged them to buy NVDA below 130, and they still passed. Having missed the subsequent pump, they have somehow turned my advice into an grievance and complained to me about it. Their claim that AI kept the broader trend alive is beside the point: waiting for someone else to notify you is not a strategy. This is precisely how AI-related equities operate; even the dregs can still go somewhere.",
+          "source_url": "https://boards.4chan.org/biz/thread/62993181",
+          "source_hint": "An anon says friends ignored earlier ANT and NVDA buying opportunities before missing the rally."
+        },
+        {
+          "id": "gta-ai-1201",
+          "category": "tech/ai",
+          "topic_zh": "AI遊戲失敗",
+          "topic_en": "AI Game Failure",
+          "text_zh": "GTA VI leak 又證明埋AI吹水嗰批唔啱。成個game幾百萬人等，仲有幾千個frontier model subscription用coding agent 24/7開工。最終最好嗰個都只係約20 FPS，nearly a week就係咁。AI仲要靠AI續命啦，lol。",
+          "text_en_b1": "The GTA VI leak proved AI shills wrong. Thousands of people with frontier model subscriptions let coding agents work 24/7. After booting in a few hours, the most successful attempt barely runs the game at 20 FPS, almost a week later.",
+          "text_en_b2": "The GTA VI leak proved that the AI shills were wrong. Thousands of people with frontier-model subscriptions allowed coding agents to work around the clock, seven days a week. Although the system needed only a few hours to boot, the most successful attempt barely managed to run the game at 20 FPS almost a week later. So much effort and computing power produced a painfully underwhelming result. The AI still needs AI to keep itself alive, which is pretty funny, honestly.",
+          "text_en_c1": "The GTA VI leak has once again exposed the claims made by AI enthusiasts as largely unfounded. Thousands of subscribers to frontier models apparently expected coding agents to work around the clock and produce an impressive result. Although the software booted within a few hours, the most successful attempt still managed only about 20 frames per second nearly a week later. That outcome hardly justifies the resources, subscriptions, or hype surrounding it. The experience demonstrates a fundamental limitation: greater access to artificial intelligence does not automatically translate into practical progress. In this case, the technology needed more development, not another AI-assisted rescue operation.",
+          "text_en_c2": "The GTA VI leak has exposed the latest AI enthusiasts as plainly mistaken. Thousands of frontier-model subscribers set coding agents to labour on the game around the clock, apparently expecting brute-force automation to overcome the technical barriers. The most successful attempt nevertheless managed little more than 20 frames per second, and nearly a week elapsed before it reached that modest result. That is hardly evidence of a revolution in game development; if anything, the episode shows how desperately AI proponents must keep feeding the narrative with AI.",
+          "source_url": "https://boards.4chan.org/g/thread/110467244",
+          "source_hint": "A gaming thread says coding agents failed to run the leaked GTA game at a useful frame rate."
+        },
+        {
+          "id": "japan-communism-1201",
+          "category": "hk/news",
+          "topic_zh": "日本反共史",
+          "topic_en": "Japan Anti-Communism",
+          "text_zh": "呢個post講緊1960年10月12日東京，Inejiro Asanuma同一班Japan Socialist Party走向，共產黨同Socialist influence一路升。當時anti-communist nationalist覺得佢哋背叛國家。歷史背景都幾硬核，唔係普通新聞。",
+          "text_en_b1": "Meet the man who opposed communism in Japan for decades. In Tokyo on October 12, 1960, communists and socialists were gaining influence. Inejiro Asanuma, leader of the Japan Socialist Party, openly admired communist China and faced fierce opposition from anti-communist nationalists.",
+          "text_en_b2": "Meet the man who opposed communism in Japan for decades. In Tokyo on October 12, 1960, communist and socialist influence was steadily increasing, and Inejiro Asanuma, leader of the Japan Socialist Party, openly expressed his admiration for communist China. Consequently, he faced fierce opposition from anti-communist nationalists, who regarded the political shift as a betrayal of the country. The historical background behind this confrontation is remarkably serious and much more substantial than an ordinary news story.",
+          "text_en_c1": "This post concerns a turbulent chapter in Japanese political history, beginning in Tokyo on October 12, 1960. At the time, communist and socialist influence was steadily expanding across the country. Inejiro Asanuma, leader of the Japan Socialist Party, openly expressed his admiration for communist China, which placed him squarely in opposition to anti-communist nationalists. Although the account may read like an ordinary historical news item, the political context is considerably more complex. For those who assumed Asanuma had opposed communism throughout his career, his position would have come as a substantial surprise, particularly given the ideological pressures surrounding Japan at that moment.",
+          "text_en_c2": "Here is a historical account of a man who opposed communism in Japan for decades. In Tokyo on October 12, 1960, communist and socialist influence was steadily expanding, while anti-communist nationalists regarded the movement as an outright betrayal of the nation. Inejiro Asanuma, the leader of the Japan Socialist Party, openly admired communist China and consequently became a focal point of fierce political hostility. The episode offers a dense, hard-edged chapter of postwar Japanese political history, rather than the ordinary run of contemporary news.",
+          "source_url": "https://boards.4chan.org/pol/thread/547075742",
+          "source_hint": "A historical post describes Inejiro Asanuma and Japan’s communist political conflict in 1960."
+        },
+        {
+          "id": "five-lift-1201",
+          "category": "mma/fitness",
+          "topic_zh": "三週力量進步",
+          "topic_en": "Three Weeks Stronger",
+          "text_zh": "三星期做SS，quaternion 70 x 5 x 3、deadlift 82.5 x 5、bench press同OHP都做40 x 5 x 3。頭三個session連empty bar都掙扎，唔過work sets未fail。到底幾時應該放慢加重量？唔係因為考牌就唔做gym，廢柴都要行。",
+          "text_en_b1": "I have been doing SS for three weeks. My squat is 70 kilograms for 5 reps, three times. My deadlift is 82.5 kilograms for 5 reps. I also do 40 kilograms for 5 reps, three times on bench press and OHP. When should I slow down?",
+          "text_en_b2": "I have been doing SS for three weeks. My squat is 70 kilograms for five reps, three times, while my deadlift is 82.5 kilograms for five reps. I also lift 40 kilograms for five reps, three times on both the bench press and overhead press. During my first three sessions, I could barely manage the empty bar, although I have not failed a single working set.",
+          "text_en_c1": "After three weeks of following a five-rep strength program, my current lifts are 70 kilograms for five repetitions on the squat across three sets, 82.5 kilograms for five repetitions on the deadlift, and 40 kilograms for five repetitions across three sets on both the bench press and overhead press. Although I struggled with even the empty bar during my first three sessions, I have not yet failed a prescribed work set. The question is therefore when to slow down and add more weight. If anyone has advice on managing that transition, it would be welcome. I will not stop training simply because I am preparing for an examination.",
+          "text_en_c2": "I have now spent three weeks following Starting Strength, and the progress is encouraging. My squat stands at 70 kilograms for five repetitions across three sets; my deadlift is 82.5 kilograms for five repetitions. Bench press and overhead press are both at 40 kilograms for five repetitions, three times each. During the first three sessions, even the empty bar was a struggle, although I have yet to fail a prescribed work set. The sensible course, it seems, is to slow down and resist accelerating the load. Training for a licence should not eclipse the discipline required to improve.",
+          "source_url": "https://boards.4chan.org/fit/thread/77633645",
+          "source_hint": "A lifter reports three weeks of Starting Strength numbers and asks when to reduce his jumps."
+        },
+        {
+          "id": "ranma-story-1201",
+          "category": "anime/culture",
+          "topic_zh": "亂馬半格",
+          "topic_en": "Ranma Storytime",
+          "text_zh": "有人開始做Ranma 1/2 storytime，順住新anime season一次過講晒，可以同anons比較同睇。Chapter 103至105，依家輪到我補完先。舊classic都係幾耐冇睇，lol。",
+          "text_en_b1": "Ranma 1/2 storytime. I am going through the manga together with the new anime season, so anons can compare the two. Today covers chapters 103 to 105. This lets us experience the story in several different ways at the same time.",
+          "text_en_b2": "Ranma 1/2 storytime. I am going through the manga together with the new anime season, so anons can compare the two. Today covers chapters 103 to 105. This lets us experience the story in several different ways at the same time.",
+          "text_en_c1": "It is time for another Ranma 1/2 storytime. Since the new anime season has begun, I am going through the manga in parallel so that anons can compare the two adaptations and discuss how each one handles the material. This installment covers chapters 103 through 105, allowing us to experience the same stretch of the story through several distinct perspectives. The simultaneous release is particularly convenient because differences in pacing, characterization, and presentation can be examined without waiting for an entire season to finish. It has also been a long time since I last revisited the original classic, which makes this an unexpectedly welcome excuse to return to it.",
+          "text_en_c2": "It is time for another Ranma 1/2 storytime. Since the new anime season has begun, I am going through the manga in parallel so that anons can compare the two adaptations and discuss how each one handles the material. This installment covers chapters 103 through 105, allowing us to experience the same stretch of the story through several distinct perspectives. The simultaneous release is particularly convenient because differences in pacing, characterization, and presentation can be examined without waiting for an entire season to finish. It has also been a long time since I last revisited the original classic, which makes this an unexpectedly welcome excuse to return to it.",
+          "source_url": "https://boards.4chan.org/a/thread/292503578",
+          "source_hint": "An anime thread starts a Ranma 1/2 storytime covering chapters 103 through 105."
+        },
+        {
+          "id": "black-clover-1201",
+          "category": "anime/culture",
+          "topic_zh": "黑魔導少年",
+          "topic_en": "Black Clover Fight",
+          "text_zh": "Black Clover Season 2 Episode 9，又一集勁爆嘅對決。兩星期前嗰集用layered motif同theme，今集比較直接，但係我個人最鍾意。Season 2而家播緊，想睇就補返Season 1。",
+          "text_en_b1": "Black Clover Season 2, Episode 9. Another week and another one of the best confrontations in anime history. Season 2 is currently airing. Two weeks ago, the episode used a layered motif and theme. This week is more direct, but it is my personal favorite.",
+          "text_en_b2": "Black Clover Season 2, Episode 9: another week and another explosive confrontation that may rank among the best fights in anime history. Two weeks ago, the episode relied on a layered motif and recurring theme, whereas this installment takes a much more direct approach. Nevertheless, it is my personal favourite of the two. Season 2 is currently airing, so anyone who wants to follow along should catch up on Season 1 first. The battle certainly delivered another memorable week of action.",
+          "text_en_c1": "Black Clover Season 2, Episode 9 delivers another explosive confrontation that arguably belongs among anime history’s most memorable battles. The episode currently airing continues the season’s momentum with a more direct style than the installment from two weeks ago, which relied on layered motifs and thematic imagery. Although some viewers may prefer the subtler earlier episode, the latest entry is my personal favorite. Its intensity, pacing, and visual presentation make it especially satisfying to watch. For anyone who has not yet returned to the series, this is a good opportunity to revisit Season 1 before continuing with the second season, since the supporting context adds considerably to the experience.",
+          "text_en_c2": "Black Clover, Season 2, Episode 9 delivers another explosive confrontation, easily one of the finest in the series’ recent run. Season 2 is currently broadcasting, although anyone joining now would be well advised to catch up with Season 1 first. The episode from two weeks ago constructed its drama through a layered motif and recurring theme, lending the battle a more intricate internal architecture. This week’s instalment is more direct in its approach, but for me that clarity only strengthens its impact, making it my personal favourite.",
+          "source_url": "https://boards.4chan.org/a/thread/292500911",
+          "source_hint": "A viewer praises Episode 9 of Black Clover Season 2 and recommends catching up on Season 1."
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "source": "ai",
@@ -4317,103 +4414,6 @@
           "text_en_c2": "With October's advent, the customary seasonal inquiry has re-emerged on /a/, soliciting recommendations for suitably macabre anime deserving of an annual rewatch. The original poster, displaying admirable curatorial instincts, has nominated the canonical 2006 offerings Shiki and Higurashi as foundational viewing, to which he has this season appended Attack on Titan, whose grim tonal palette renders it peculiarly appropriate to the month. He further confesses to anticipating the imminent release of Edgerunners 2 with scarcely containable impatience, hoping it shall arrive in time to qualify for this autumnal survey. October, as any seasoned devotee will attest, represents the sole legitimate window for revisiting horror and psychological anime, a convention this correspondent endorses without reservation.",
           "source_url": "https://boards.4chan.org/a/thread/291649738",
           "source_hint": "/a/ October spooky anime rewatch thread mentioning Shiki, Higurashi, AoT, Edgerunners 2"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-17",
-      "source": "ai",
-      "clips": [
-        {
-          "id": "crypto-pump-delay-01",
-          "category": "trading",
-          "topic_zh": "BTC pump 一直delay",
-          "topic_en": "BTC Pump Delayed",
-          "text_zh": "BTC破ATH呀喂！但係⋯⋯點解到而家都未pump？clarity act過咗未呀？DUMP WEF summit講咗未呀？膠膠吶 又delay 又loop 🙏 我個倉hold到幾時呀屌",
-          "text_en_b1": "Spoiler alert. Pumptober! BTC broke ATH. BULL RUN CONFIRMED. Crypto will finally pump. It will pump for Christmas. Then Chinese New Year. Then when capital rotates out of AI. Then out of gold. Then when DUMP announces something at WEF. Then when the Clarity Act passes. Loop this five times. We did not need yet another pump-delay cope thread for fall 2026.",
-          "text_en_b2": "Pumptober spoiler incoming. Bitcoin has shattered its all-time high, so naturally everyone is calling for a bullish run. Crypto will pump by Christmas, then again around Chinese New Year, then once capital rotates out of AI, then again when gold loses its shine. Meanwhile we are still waiting for the Clarity Act to pass and for some vague DUMP announcement at the WEF summit. Loop that five times. Honestly, we did not need another pump-delay cope thread for fall 2026.",
-          "text_en_c1": "A heads-up for anyone who has been waiting on the next leg up. Pumptober is supposedly upon us: BTC decisively breached its all-time high, and the prevailing consensus is that the long-anticipated bull run has at last commenced. By all accounts, the rally should materialise in time for Christmas, then continue through Chinese New Year, then resume whenever money rotates out of AI equities and subsequently out of gold. Thereafter it will ostensibly await a pronouncement from DUMP at the World Economic Forum, and finally crystallise once the Clarity Act is passed. Loop that sequence five times. Frankly, we did not require yet another pump-delay cope thread for autumn 2026.",
-          "text_en_c2": "Spoiler alert: Pumptober has ostensibly arrived. Bitcoin breached its all-time high, the prevailing narrative insists, and the long-anticipated crypto rally has, by all accounts, been confirmed. Yet the pump remains stubbornly postponed, deferred ad infinitum until the Clarity Act passes, until DUMP deigns to make an announcement at Davos, until capital finally rotates out of artificial intelligence equities and out of gold. Loop this catechism five times, preferably with the fervour of true believers, and you might persuade yourself that Christmas, the Lunar New Year, or some equally arbitrary milestone will deliver the breakout we have been promised. Alas, fall 2026 has produced yet another pump-delay cope thread, indistinguishable in spirit from its predecessors, save that the season has changed.",
-          "source_url": "https://boards.4chan.org/biz/thread/62788065",
-          "source_hint": "/biz/ thread mocking every delayed BTC pump narrative"
-        },
-        {
-          "id": "spacex-stocks-pick-02",
-          "category": "trading",
-          "topic_zh": "咩股票好買",
-          "topic_en": "Stocks To Buy",
-          "text_zh": "我想買SpaceX呀 但係⋯⋯認真問 仲有咩好揀？prop firm盤太少 做唔到 SpaceX又未上市 真係grinding for nothing btw有人知點買pre-IPO嗎",
-          "text_en_b1": "Which stocks should I buy? I'm leaning towards SpaceX but I'm open to ideas. Serious answers only. Pre-IPO shares trade on secondary markets, but minimums are huge and lockup risk is real for retail. Bought SPY puts last month, currently deciding if I sell for a loss or hold through earnings. Not financial advice.",
-          "text_en_b2": "Looking for solid stock picks, leaning heavily towards SpaceX but open to suggestions. Pre-IPO shares do exist on secondary markets, although the minimum lot sizes are frankly absurd and the lockup risk is genuinely concerning for retail investors. I picked up some SPY puts last month, and right now I am weighing up whether to cut my losses before earnings or hold out and hope for a turnaround. Any serious advice would be appreciated. Not financial advice, obviously.",
-          "text_en_c1": "I find myself inclined towards acquiring a position in SpaceX, although I remain genuinely receptive to alternative suggestions, provided the responses are substantive rather than facetious. Pre-IPO shares are technically available on secondary markets, yet the minimum ticket sizes tend to be prohibitively large for retail participants, and the lockup risk is a genuine concern, should one ever wish to exit. I purchased SPY puts last month and currently face the unenviable decision of crystallising the loss or holding through the forthcoming earnings cycle. Not financial advice, naturally. Has anyone actually navigated the pre-IPO landscape successfully?",
-          "text_en_c2": "I find myself gravitating toward SpaceX as a prospective position, though I remain genuinely receptive to alternative suggestions; substantive counsel would be most welcome. The principal obstacle, as any retail investor would recognise, is that SpaceX has yet to undertake an initial public offering, and the secondary markets on which pre-IPO shares occasionally trade impose prohibitively substantial minimums alongside a lockup risk that renders the proposition rather unpalatable. Prop firm allocations, similarly, are grotesquely insufficient to be of practical use. Meanwhile, I initiated a position in SPY puts last month and presently find myself deliberating whether to crystallise the loss ahead of earnings or to persist in holding the position through the imminent print. This constitutes observation, not financial advice.",
-          "source_url": "https://boards.4chan.org/biz/thread/62788650",
-          "source_hint": "/biz/ asks the board for stock picks, leans SpaceX"
-        },
-        {
-          "id": "tesla-qi-mental-load-03",
-          "category": "civil/structure",
-          "topic_zh": "Beam靜定vs靜不定",
-          "topic_en": "Beam Indeterminate",
-          "text_zh": "今日返工同Tommy傾beam design 連續梁係statically indeterminate 要用three-moment equation或者moment distribution method解 我個FE考牌書mark到花晒 🧐 load path記到 但release moment就亂",
-          "text_en_b1": "How do you decide which method to use for a continuous beam? Today at work we had a four-span continuous beam with UDL and two point loads, and the senior wanted moment distribution because it's easier to check by hand. I'm studying moment distribution and three-moment equation for the FE, but I keep mixing up the carry-over factors and stiffness coefficients.",
-          "text_en_b2": "At work today I was discussing a four-span continuous beam with Tommy, loaded with a UDL and two point loads. The senior engineer insisted on moment distribution since it is far easier to cross-check by hand. I am currently grinding through both moment distribution and the three-moment equation for my FE exam, although I keep mixing up the carry-over factors and stiffness coefficients. Both methods yield identical results, so which approach do practising engineers genuinely favour on site?",
-          "text_en_c1": "What criteria do you typically apply when selecting an analytical method for a continuous beam? At the office today we were presented with a four-span continuous beam subject to a uniformly distributed load and two superimposed point loads, and the senior engineer insisted upon moment distribution on the grounds that it lends itself more readily to manual verification. For the Fundamentals of Engineering examination I am diligently revising both moment distribution and the three-moment equation, yet I find myself persistently conflating carry-over factors with stiffness coefficients. Although both techniques ultimately converge on identical results, which would you realistically deploy in practice on site?",
-          "text_en_c2": "How ought one to adjudicate between competing analytical methodologies when confronted with a statically indeterminate continuous beam? Earlier today a colleague and I were reviewing a four-span configuration subjected to a uniformly distributed load and two concentrated point loads, whereupon the senior engineer insisted upon moment distribution on the grounds that hand verification is appreciably more tractable than its alternatives. I am presently revising both moment distribution and the three-moment equation in preparation for the Fundamentals of Engineering examination, yet I find myself persistently conflating the relevant stiffness coefficients with their corresponding carry-over factors, a confusion that proves rather vexing at every iteration. Both approaches yield identical results in theory, of course, but which method does the practising engineer actually deploy on site?",
-          "source_url": "https://boards.4chan.org/g/thread/110083579",
-          "source_hint": "/g/ thread about choosing the right structural analysis method"
-        },
-        {
-          "id": "anthropic-r-and-d-04",
-          "category": "tech/ai",
-          "topic_zh": "AI自動研發倒數",
-          "topic_en": "Anthropic 270 Days",
-          "text_zh": "Anthropic講AI R&D 270日就全自動 屌⋯⋯咁我仲讀咩FE呀？十年後civil engineer都係得2-4% neuron未明 😂 算 至少我手寫嘅beam check AI學唔到先⋯⋯應該",
-          "text_en_b1": "Anthropic believes AI R&D will become fully automated in about 270 days. You should spend every one of those 270 days doing something meaningful, because there is a decent chance you only get that amount of time. Make every meal count. Visit your parents. Read the books you always planned to read.",
-          "text_en_b2": "Anthropic is claiming that fully automated AI research and development is roughly 270 days away, so I am having a quiet existential crisis about my FE studies. Apparently only 2 to 4 percent of what a civil engineer does involves neural pathways nobody has fully mapped, which is not exactly comforting. On the bright side, my hand-written beam checks should be beyond AI's reach, or at least that is what I am choosing to believe for now.",
-          "text_en_c1": "Anthropic has publicly stated its conviction that artificial intelligence research and development will achieve full automation within approximately 270 days, which raises the rather uncomfortable question of what one ought to be doing with one's time in the interim. Should the prediction prove accurate, roughly 2-4% of neurons in the human brain remain functionally uncharacterised, a statistic that offers cold comfort to practising civil engineers. On a marginally more reassuring front, the bespoke hand calculations I perform for beam checks may yet prove resistant to algorithmic replication, though admittedly I would not stake my professional reputation on that assumption holding indefinitely.",
-          "text_en_c2": "Anthropic has, with characteristic audacity, posited that fully autonomous artificial intelligence research and development lies approximately two hundred and seventy days hence — a forecast that, if borne out, would render the remainder of my civil engineering licensure preparation rather academic. Within a decade, structural engineers may constitute but a marginal fraction of the cognitively unmodelled workforce, that scant two to four per cent whose neurons remain stubbornly inscrutable to the prevailing architectures. Be that as it may, I console myself with the hypothesis that the artisanal rigour of hand-executed beam checks — the meticulous notation, the laborious arithmetic — represents a craft beyond the machine’s present capacity. I daresay the assumption may prove optimistic.",
-          "source_url": "https://boards.4chan.org/g/thread/110078868",
-          "source_hint": "/g/ thread about Anthropic claim that AI R&D will be automated in 270 days"
-        },
-        {
-          "id": "byd-vs-tesla-05",
-          "category": "hk/news",
-          "topic_zh": "BYD vs Tesla",
-          "topic_en": "BYD $9700",
-          "text_zh": "BYD $9700 entry-level 400km 30分鐘充80% 仲要puncture-safe 同Tesla一樣tech 但係⋯⋯平過部iPhone多幾倍 🇺🇸 美國飛天車fail 因為I-curve搞唔掂啦 廢物",
-          "text_en_b1": "China BYD: $9700 retail. 400km range, charges 80% in 30 minutes, puncture-safe battery, all the trim and tech of a Tesla. U.S. flying cars fail. Cheap Chinese EVs are entering the market with decent specs, and US makers are distracted by gimmicks. Real talk: a $9,700 BYD undercuts every used Tesla and most new Honda Civics on price alone.",
-          "text_en_b2": "China's BYD now sells for a staggering $9,700 retail, offering a 400-kilometre range, an 80 percent charge in just 30 minutes, and puncture-safe batteries to boot, essentially matching Tesla's trim and technology at a fraction of the price. Meanwhile American flying car projects keep failing because nobody can sort out the impossible I-curve dynamics. At that price point, a BYD undercuts practically every used Tesla on the market, and most new Honda Civics too.",
-          "text_en_c1": "The entry-level BYD is presently retailing at approximately $9,700, a figure that warrants serious consideration. The vehicle delivers a 400-kilometre range, replenishes 80% of its battery within half an hour, and incorporates puncture-resistant cell technology, all while offering the trim and technological sophistication one would expect from a contemporary Tesla. American flying-car ventures, by contrast, have floundered, having failed to negotiate the notoriously unforgiving I-curve. Whether one views this as amusing or merely emblematic of misplaced priorities is a matter of personal disposition. Stripped of any rhetorical flourishes, a sub-ten-thousand-dollar BYD undercuts virtually every used Tesla and a substantial proportion of new economy cars purely on price.",
-          "text_en_c2": "Consider, if you will, the chasm in industrial philosophy between two great powers. The Chinese automaker BYD now retails an electric vehicle at the scarcely believable figure of nine thousand seven hundred dollars, a sum conferring four hundred kilometres of operational range, an eighty per cent charge achievable within the half-hour, and a puncture-resistant battery architecture — all whilst furnishing the technological refinements one might reasonably associate with a Tesla. Meanwhile, in the United States, the much-vaunted flying car remains perennially beset by the practical exigencies of the I-curve, a problem its engineers appear incapable of resolving. American manufacturers, distracted by gimmickry and grandiose spectacle, have ceded the substantive market to Chinese EVs whose specifications are eminently respectable and whose pricing undercuts every used Tesla and most contemporary Honda Civics.",
-          "source_url": "https://boards.4chan.org/pol/thread/544442355",
-          "source_hint": "/pol/ thread hyping BYD's $9700 retail price against US automakers"
-        },
-        {
-          "id": "fit-100lbs-no-gf-06",
-          "category": "mma/fitness",
-          "topic_zh": "100lb瘦咗都冇GF",
-          "topic_en": "Lost 100 Lbs No GF",
-          "text_zh": "2.5年 275跌到179 仍然no gf 😢 同事對我好咗 但⋯⋯可能只係新工grind 廢物 我健身係為咗自己 ok 但有時⋯⋯肥仔信今日又chicken leg我 知唔知呀屌 lol",
-          "text_en_b1": "Lost 100 lbs, still no gf. Never had a gf and used to be fat as fuck at 275 lbs. Started going to the gym because my sister made her husband take me. He told me lose the weight and you'll find a gf fast. 2.5 years later I'm 179 lbs and look pretty fit, but still no gf.",
-          "text_en_b2": "Dropped from 275 to 179 pounds over two and a half years, yet I still do not have a girlfriend. I never had one to begin with, and back then I was absolutely enormous. My sister eventually forced her husband to drag me to the gym, and he confidently told me that shedding the weight would have girls lining up. Fast forward to today, I look reasonably fit, but my bench is still nothing.",
-          "text_en_c1": "Over the course of two and a half years I have shed approximately 100 pounds, descending from a peak of 275 to a considerably more presentable 179, and yet I remain, much to my quiet frustration, without a girlfriend. My sister, exasperated by my circumstances, prevailed upon her husband to escort me to the gym, whereupon he offered the now rather dubious assurance that shedding the weight would swiftly resolve my romantic predicament. Colleagues at my new workplace have demonstrably warmed towards me, although I harbour lingering suspicions that this may simply reflect the honeymoon period of a fresh professional environment.",
-          "text_en_c2": "I shed a hundred pounds over the course of two and a half years, descending from a frankly corpulent two hundred and seventy-five to a comparatively svelte one hundred and seventy-nine, and I find myself, somewhat to my disquiet, still without a girlfriend. I had never enjoyed such a relationship, having previously subsisted in the unlovely condition of severe obesity, until my sibling prevailed upon her husband to escort me to the gym. He offered the somewhat reductive counsel that, were I to lose the weight, romantic success would swiftly materialise — a prophecy that, two and a half years hence, remains conspicuously unfulfilled. Female colleagues at my new employment are, I confess, marginally more solicitous, though one suspects the novelty of the workplace accounts for this. Chicken legs again today, incidentally.",
-          "source_url": "https://boards.4chan.org/fit/thread/77564388",
-          "source_hint": "/fit/ thread about weight loss without romance payoff"
-        },
-        {
-          "id": "ranma-storytime-07",
-          "category": "anime/culture",
-          "topic_zh": "亂馬1/2 storytime",
-          "topic_en": "Ranma Storytime",
-          "text_zh": "亂馬1/2出新版動畫 我連舊漫都未睇過 因為考牌攰到死 ok 等storytime完再追 Gundam 00當年睇咗3次都未明load path 😂 今次一定要睇",
-          "text_en_b1": "Ranma 1/2 storytime going up alongside the new anime season so anons can compare and contrast, or experience the story in multiple ways. Today covering chapter 53-55. Akane finally snaps at Ranma in front of the whole class, and Happosai steals the engagement photo. The new Netflix remake cut the cursed spring lore, so the manga version explains why cold water turns him into a…",
-          "text_en_b2": "A fresh Ranma 1/2 storytime is going up alongside the new anime season, giving anons the chance to compare and contrast, or simply experience the story through multiple formats. Today's instalment covers chapters 53 through 55, where Akane finally snaps at Ranma in front of the entire class, and Happosai swipes the engagement photo. The Netflix remake apparently cut the cursed spring lore, so the manga version fills in why cold water turns him into a girl.",
-          "text_en_c1": "A fresh storytime covering Ranma 1/2 is being run concurrently with the newly released anime adaptation, thereby affording viewers the rather enviable luxury of comparing and contrasting the two interpretations, or simply savouring the narrative through multiple lenses. Today's instalment encompasses chapters 53 through 55, in which Akane finally loses patience with Ranma in front of the entire class, and Happosai, in his inimitable fashion, absconds with the engagement photograph. The recent Netflix remake has, somewhat controversially, excised the cursed spring lore altogether, so the original manga serves as an indispensable reference for understanding precisely why cold water has such an unfortunate transformative effect upon the protagonist.",
-          "text_en_c2": "A long-overdue storytime of Takahashi Rumiko’s magnum opus, Ranma ½, is presently being conducted in parallel with the release of Netflix’s reimagined adaptation, thereby affording anon the rare privilege of comparing and contrasting the source material with its contemporary interpretation, or of experiencing the narrative through complementary aesthetic registers. Today’s instalment encompasses chapters fifty-three through fifty-five, in which Akane at last explodes at Ranma before the assembled gaze of the entire class, and Happosai absconds with the engagement photograph with characteristic alacrity. The remake, regrettably, has excised much of the cursed spring mythology, a lapse the original manga redresses with aplomb, explaining why mere cold water transforms our hapless protagonist into his feminine alter ego.",
-          "source_url": "https://boards.4chan.org/a/thread/291530461",
-          "source_hint": "/a/ thread running a Ranma 1/2 manga storytime alongside the new anime"
         }
       ]
     }
