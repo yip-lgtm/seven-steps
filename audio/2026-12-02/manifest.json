@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-02",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "clip-01",
+      "topic_en": "Bitcoin Risk Reduction",
+      "topic_zh": "比特幣減磅？",
+      "category": "trading",
+      "files": {
+        "b1": "clip-clip-01-b1.mp3",
+        "b2": "clip-clip-01-b2.mp3",
+        "c1": "clip-clip-01-c1.mp3",
+        "c2": "clip-clip-01-c2.mp3"
+      }
+    },
+    {
+      "id": "clip-02",
+      "topic_en": "Bitcoin Versus Gold",
+      "topic_zh": "BTC與金價",
+      "category": "trading",
+      "files": {
+        "b1": "clip-clip-02-b1.mp3",
+        "b2": "clip-clip-02-b2.mp3",
+        "c1": "clip-clip-02-c1.mp3",
+        "c2": "clip-clip-02-c2.mp3"
+      }
+    },
+    {
+      "id": "clip-03",
+      "topic_en": "AI Enshitification",
+      "topic_zh": "AI質素崩壞",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-clip-03-b1.mp3",
+        "b2": "clip-clip-03-b2.mp3",
+        "c1": "clip-clip-03-c1.mp3",
+        "c2": "clip-clip-03-c2.mp3"
+      }
+    },
+    {
+      "id": "clip-04",
+      "topic_en": "NYC Subway Attack",
+      "topic_zh": "紐約地鐵傷人",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-clip-04-b1.mp3",
+        "b2": "clip-clip-04-b2.mp3",
+        "c1": "clip-clip-04-c1.mp3",
+        "c2": "clip-clip-04-c2.mp3"
+      }
+    },
+    {
+      "id": "clip-05",
+      "topic_en": "Squat Progression",
+      "topic_zh": "深蹲與槓鈴",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-clip-05-b1.mp3",
+        "b2": "clip-clip-05-b2.mp3",
+        "c1": "clip-clip-05-c1.mp3",
+        "c2": "clip-clip-05-c2.mp3"
+      }
+    },
+    {
+      "id": "clip-06",
+      "topic_en": "JoJo 40th Anniversary",
+      "topic_zh": "JoJo四十週年",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-clip-06-b1.mp3",
+        "b2": "clip-clip-06-b2.mp3",
+        "c1": "clip-clip-06-c1.mp3",
+        "c2": "clip-clip-06-c2.mp3"
+      }
+    },
+    {
+      "id": "clip-07",
+      "topic_en": "Half-Life Thread",
+      "topic_zh": "半條命老帖",
+      "category": "lol/esports",
+      "files": {
+        "b1": "clip-clip-07-b1.mp3",
+        "b2": "clip-clip-07-b2.mp3",
+        "c1": "clip-clip-07-c1.mp3",
+        "c2": "clip-clip-07-c2.mp3"
+      }
+    }
+  ]
+}
