@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-03",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "gold-crypto-rotation",
+      "topic_en": "Gold Wins, Crypto Dumps",
+      "topic_zh": "金銀升加密跌",
+      "category": "trading",
+      "files": {
+        "b1": "clip-gold-crypto-rotation-b1.mp3",
+        "b2": "clip-gold-crypto-rotation-b2.mp3",
+        "c1": "clip-gold-crypto-rotation-c1.mp3",
+        "c2": "clip-gold-crypto-rotation-c2.mp3"
+      }
+    },
+    {
+      "id": "btc-risk-reduction",
+      "topic_en": "Reducing Bitcoin Risk",
+      "topic_zh": "減持BTC保命",
+      "category": "trading",
+      "files": {
+        "b1": "clip-btc-risk-reduction-b1.mp3",
+        "b2": "clip-btc-risk-reduction-b2.mp3",
+        "c1": "clip-btc-risk-reduction-c1.mp3",
+        "c2": "clip-btc-risk-reduction-c2.mp3"
+      }
+    },
+    {
+      "id": "ai-cooling-space",
+      "topic_en": "Cooling AI in Space",
+      "topic_zh": "AI散热太空化",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-ai-cooling-space-b1.mp3",
+        "b2": "clip-ai-cooling-space-b2.mp3",
+        "c1": "clip-ai-cooling-space-c1.mp3",
+        "c2": "clip-ai-cooling-space-c2.mp3"
+      }
+    },
+    {
+      "id": "hk-war-warning",
+      "topic_en": "Iran War Warning",
+      "topic_zh": "伊朗戰爭警報",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-hk-war-warning-b1.mp3",
+        "b2": "clip-hk-war-warning-b2.mp3",
+        "c1": "clip-hk-war-warning-c1.mp3",
+        "c2": "clip-hk-war-warning-c2.mp3"
+      }
+    },
+    {
+      "id": "cut-stall-training",
+      "topic_en": "Training Stall on a Cut",
+      "topic_zh": "減脂期力量停滯",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-cut-stall-training-b1.mp3",
+        "b2": "clip-cut-stall-training-b2.mp3",
+        "c1": "clip-cut-stall-training-c1.mp3",
+        "c2": "clip-cut-stall-training-c2.mp3"
+      }
+    },
+    {
+      "id": "free-gym-kit",
+      "topic_en": "Keeping Gains for Free",
+      "topic_zh": "零成本維持訓練",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-free-gym-kit-b1.mp3",
+        "b2": "clip-free-gym-kit-b2.mp3",
+        "c1": "clip-free-gym-kit-c1.mp3",
+        "c2": "clip-free-gym-kit-c2.mp3"
+      }
+    },
+    {
+      "id": "black-clover-fight",
+      "topic_en": "Black Clover Confrontation",
+      "topic_zh": "黑執事高光對決",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-black-clover-fight-b1.mp3",
+        "b2": "clip-black-clover-fight-b2.mp3",
+        "c1": "clip-black-clover-fight-c1.mp3",
+        "c2": "clip-black-clover-fight-c2.mp3"
+      }
+    }
+  ]
+}
