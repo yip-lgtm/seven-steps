@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-04",
+  "source": "ai",
+  "clips": [
+    {
+      "id": "biz-quantum-btc",
+      "category": "trading",
+      "topic_zh": "BTC量子風險",
+      "topic_en": "Bitcoin Quantum Risk",
+      "text_zh": "Bitcoin devs 話月底前會交 quantum fix proposals。現時約35.9% BTC以有風險嘅方式儲存，可能受量子電腦或新攻擊影響。當中包括530萬個BTC、公開key已暴露嘅地址。靠，又係學費。",
+      "text_en_b1": "Bitcoin developers promise quantum-fix proposals by the end of January. Currently, 35.90% of Bitcoin is stored in a way that could be vulnerable to quantum computers or new efficient attacks on elliptic curves. This includes 5.3 million Bitcoin with exposed public keys, including exchange addresses.",
+      "text_en_b2": "Bitcoin developers have promised to submit proposals for protecting the network against quantum computers by the end of January. However, roughly 35.9% of Bitcoin is currently held in potentially vulnerable wallets, exposing users to future quantum technology or efficient attacks on elliptic-curve cryptography. That figure includes about 5.3 million BTC stored in addresses whose public keys are already visible, including exchange wallets. Apparently, we are paying for another expensive lesson.",
+      "text_en_c1": "Bitcoin developers have promised to submit proposals for quantum-resistant fixes by the end of January. At present, approximately 35.90% of Bitcoin is held in addresses whose security could be compromised by quantum computers or by newly efficient attacks on elliptic-curve cryptography. The figure includes 5.3 million BTC stored at addresses where the public keys have already been exposed, among them addresses belonging to exchanges. If a sufficiently powerful quantum computer becomes available, those coins may be at immediate risk. Until then, however, the developers are trying to develop solutions before the danger becomes technically practical.",
+      "text_en_c2": "Bitcoin developers have pledged to submit quantum-security proposals by the end of January, although the deadline alone does not resolve the underlying technological risk. At present, roughly 35.90% of Bitcoin is held in configurations that could theoretically be compromised by quantum computers or by newer, more efficient attacks on elliptic-curve cryptography. The figure encompasses approximately 5.3 million BTC associated with addresses whose public keys have already been exposed, including exchange-controlled wallets. Exposed public keys are particularly consequential because their cryptographic protections cannot be retroactively strengthened in the same way as those hidden behind unspent outputs. Put bluntly, the industry is still paying tuition for an education in cryptographic hygiene.",
+      "source_url": "https://boards.4chan.org/biz/thread/63009982",
+      "source_hint": "A /biz/ post about Bitcoin quantum-security proposals and exposed public keys."
+    },
+    {
+      "id": "biz-gold-silver",
+      "category": "trading",
+      "topic_zh": "金銀定輸",
+      "topic_en": "Gold Over Bitcoin",
+      "text_zh": "Tourist 嚟嘅。Sorry，開咗個 redundant thread。我淨係買過 gold 同 silver，economics 唔識。光係買 tangible assets 嘅人成日笑 digital coin degenerates，話你哋成日貼 imaginary internet money，最後輸錢又輸時間。至少我啲 shiny rocks 真係存在。",
+      "text_en_b1": "Tourist here. Sorry for making a redundant thread. I have only ever invested in gold and silver, and I know nothing about economics beyond buying tangible assets. You digital coin degenerates spend all day shitposting about imaginary internet money, only to lose both your money and your time. At least my shiny rocks actually exist.",
+      "text_en_b2": "Tourist here, and sorry for opening another redundant thread. I have only ever invested in gold and silver, and I know practically nothing about economics beyond the appeal of owning tangible assets. You digital-coin degenerates spend all day posting about imaginary internet money, only to end up losing both your money and your time. Meanwhile, at least my shiny rocks genuinely exist, which is more than can be said for most cryptocurrency.",
+      "text_en_c1": "A tourist here, so apologies for starting another redundant thread. I have only ever invested in gold and silver; beyond the basic strategy of buying tangible assets, I know very little about economics. You digital-coin degenerates spend all day posting about imaginary internet money, only to end up losing both your money and your time. At least my shiny rocks genuinely exist, although I recognise that this confidence has not made me any more knowledgeable about the markets. Still, there is a peculiar comfort in owning something you can hold, count, and inspect whenever markets make you feel uneasy.",
+      "text_en_c2": "A tourist has weighed in, apologising for inadvertently opening a redundant thread. His investment history is limited to gold and silver, and he candidly admits that his grasp of economics extends no further than the acquisition of tangible assets. By his account, digital-coin degenerates spend their days shitposting about imaginary internet money, only to squander both their savings and their time on worthless speculation. The polemic reaches its characteristic conclusion: at least his shiny rocks indisputably exist. Whether that physical veracity constitutes an adequate foundation for investment strategy remains, perhaps appropriately, outside the scope of his expertise. The contempt is blunt, but the underlying preference for holding something concrete rather than trusting an abstract network is unmistakable.",
+      "source_url": "https://boards.4chan.org/biz/thread/63008899",
+      "source_hint": "A /biz/ tourist defends gold and silver against Bitcoin-focused posters."
+    },
+    {
+      "id": "tech-ai-coders",
+      "category": "tech/ai",
+      "topic_zh": "AI搶工",
+      "topic_en": "Coders After Layoffs",
+      "text_zh": "我而家係 coding for pleasure。以前做 performance engineer、做 low-level optimization，之後被lay off。依家喺 warehouse 做嘢，因為搵唔到工。冇所謂啦，我仲係 enjoy coding。你哋最近點？",
+      "text_en_b1": "I am coding for pleasure now. I used to be a performance engineer doing low-level optimization, but I got laid off. Right now, I work at a warehouse because I could not find a job. It is fine, and I still enjoy coding. How are you doing?",
+      "text_en_b2": "I am coding for pleasure these days. Previously, I worked as a performance engineer specializing in low-level optimization, but then I was laid off. Since I could not find another position in my field, I now work in a warehouse. Honestly, it is not so bad, because I still enjoy programming whenever I have the time and energy. I mainly wanted to check in with the board, although I am curious how everyone else has been doing.",
+      "text_en_c1": "These days, I code purely for pleasure. I used to work as a performance engineer, specialising in low-level optimisation, until I was laid off. Since then, despite applying for jobs across the usual channels, I have been unable to secure another position in the field. I currently work in a warehouse, which is certainly not where I expected my career to lead. Honestly, though, it is fine: I still enjoy coding, and the projects I work on in my own time give me considerable satisfaction. Apparently, becoming a professional warehouse worker was not part of the master plan, but I am making the best of it.",
+      "text_en_c2": "I am coding purely for pleasure these days, although the transition from professional software engineering came with a substantial price. I previously worked as a performance engineer specialising in low-level optimisation, where I spent my time shaving milliseconds from critical systems and wrestling with the uncomfortable constraints of finite hardware. Then I was laid off. Despite my best efforts, I could not find another engineering position, so I now work in a warehouse while continuing to code in my own time. To be honest, it is fine. The discipline, the satisfaction of untangling a stubborn problem, and the sheer creative latitude still make programming rewarding. There are certainly worse ways to spend an evening than building something simply because the process appeals to you. How have you been getting on lately?",
+      "source_url": "https://boards.4chan.org/g/thread/110504995",
+      "source_hint": "A /g/ user describes coding after losing a performance-engineering job."
+    },
+    {
+      "id": "hk-news-canada",
+      "category": "hk/news",
+      "topic_zh": "加拿大淪陷",
+      "topic_en": "Canada Has Fallen",
+      "text_zh": "Canada has fallen. The great JEET horde continues its domination. Elon must be pleased. 走塑成個trend，仲要講美國有位。香港太迫，成功就要靠 financial freedom。",
+      "text_en_b1": "Canada has fallen. The great JEET horde continues its domination. Elon must be pleased. The poster reacts to the supposed defeat of Canada and jokes that Elon is happy about it.",
+      "text_en_b2": "Canada has fallen, and the great JEET horde continues its triumphant march across the Western world. Elon must be delighted, although I suspect this particular defeat has little to do with his companies. The poster reacts to Canada's supposed collapse and sarcastically suggests that reducing plastic consumption has become fashionable, while the United States leads the trend. Hong Kong is far too crowded for that kind of experiment, so achieving financial freedom may be the more realistic route.",
+      "text_en_c1": "Canada has fallen. The great JEET horde continues its unstoppable conquest, spreading its peculiar ideology from one nation to the next until no country appears secure. Elon must be delighted; whether he actually understands what is happening is another matter entirely. The poster treats the supposed defeat as confirmation that Canadians have abandoned civic responsibility and conventional ambition in favour of financial freedom and escape. Since Hong Kong is so cramped and competitive, success may ultimately depend on accumulating enough wealth to secure a life beyond local pressures. Whatever one thinks of the joke, it offers a bleakly comic portrait of a society losing confidence in itself.",
+      "text_en_c2": "Canada has fallen. The great JEET horde, having apparently secured another decisive victory, continues its inexorable domination of the discourse. Elon must be delighted. For those who remain in Hong Kong, the trajectory offers a grimly reassuring lesson: success increasingly depends on financial independence rather than on remaining in a brutally overcrowded environment. The original poster attributes Canada’s supposed defeat to the steady spread of the trend to abandon university, secure employment, settle down, and pursue a conventional life, while joking that Elon, a vocal advocate of those priorities, can hardly be displeased with the outcome. The post combines political schadenfreude with a conspicuously cynical observation about life in Hong Kong, where financial freedom is presented as the only plausible route to escape the system’s pressures.",
+      "source_url": "https://boards.4chan.org/pol/thread/547237338",
+      "source_hint": "A /pol/ post mocks Canada, the JEET horde, and Elon."
+    },
+    {
+      "id": "fit-ss-progress",
+      "category": "mma/fitness",
+      "topic_zh": "SS三星期",
+      "topic_en": "Three Weeks of SS",
+      "text_zh": "我做咗三個星期 SS。Squat 70 x 5 x 3，deadlift 82.5 x 5，bench press 40 x 5 x 3，press 22.5 x 5 x 3。知係弱，但頭兩次連空槓都掙扎。應該幾時減慢5kg squat同7.5kg deadlift？未fail過work sets，要唔要繼續到fail？",
+      "text_en_b1": "I am doing SS for three weeks. Here are my stats: 70 x 5 x 3 kilos squat, 82.5 x 5 deadlift, 40 x 5 x 3 bench press, and 22.5 x 5 x 3 press. I know it is weak, but I struggled with the empty bar in the first two workouts.",
+      "text_en_b2": "I have been running Starting Strength for three weeks. My current working weights are 70 kilograms for five reps across three sets on squats, 82.5 kilograms for five reps on deadlifts, 40 kilograms for five reps across three sets on bench press, and 22.5 kilograms for five reps across three sets on overhead presses. Although these numbers are weak, I struggled with even the empty bar during my first two workouts.",
+      "text_en_c1": "I have been following Starting Strength for three weeks, and these are my current working sets: 70 kg for five reps, three times, on squats; 82.5 kg for five reps on deadlifts; 40 kg for five reps, three times, on the bench press; and 22.5 kg for five reps, three times, on overhead presses. I realise these numbers are weak, but I struggled with even the empty bar during my first two sessions. Given the trajectory of my progress, when should I reduce the squat increase to 5 kg and the deadlift increase to 7.5 kg? Since I have not failed a work set, would it make sense to continue…",
+      "text_en_c2": "I have now spent three weeks on Starting Strength, and the progression has been modest but reasonably steady. My current working weights are 70 kg for five repetitions on the squat, three times; 82.5 kg for five on the deadlift; 40 kg for five repetitions on the bench press, three times; and 22.5 kg for five repetitions on the overhead press, three times. I recognise that these numbers are weak by conventional standards, although I struggled with even the empty bar during my first two sessions, so some adjustment is probably warranted. My main question is when I should slow down the jumps by 5 kg on the squat and 7.5 kg on the deadlift. I have not yet failed a working set, which suggests caution may be preferable.",
+      "source_url": "https://boards.4chan.org/fit/thread/77633645",
+      "source_hint": "A /fit/ beginner asks how quickly to increase squat and deadlift weights."
+    },
+    {
+      "id": "anime-jojo",
+      "category": "anime/culture",
+      "topic_zh": "JoJo四十週年",
+      "topic_en": "JoJo at Forty",
+      "text_zh": "Happy 40th Anniversary to JoJo's Bizarre Adventure. Are you still keeping up with the manga and anime? 等到有時間先追，睇到個timeline頭都大。Gundam 00重刷可能仲快啲。",
+      "text_en_b1": "Happy 40th Anniversary to JoJo's Bizarre Adventure. Are you still keeping up with the manga and anime? The original poster invites longtime readers to mark the anniversary and discuss how well they have followed the series.",
+      "text_en_b2": "Happy 40th Anniversary to JoJo's Bizarre Adventure, an absolutely remarkable series that has been running for four decades. Are you still keeping up with both the manga and the anime? I have not managed to follow everything, partly because the timeline is so complicated that even reading the titles makes my head hurt. Since the franchise continues to expand, there is always more material to catch up on, although revisiting older parts of the story may be easier than tracking every new instalment.",
+      "text_en_c1": "Happy 40th Anniversary to JoJo's Bizarre Adventure, an extraordinary series whose influence remains difficult to overstate. Are you still keeping up with both the manga and the anime? For longtime readers, reaching such a milestone is cause for celebration, nostalgia, and perhaps mild disbelief at how quickly four decades have passed. I still intend to catch up properly, although the timeline is complicated enough to make doing so rather daunting. Apparently, rereading Mobile Suit Gundam 00 might be the quicker route to anime-related relaxation. If you have recently finished Part 7 or followed the current adaptations, I would be interested to hear where you stand.",
+      "text_en_c2": "Happy fortieth anniversary to JoJo’s Bizarre Adventure, a franchise that has now occupied an improbable share of both my youth and my adult attention. Are you still keeping pace with the manga and the anime, or has the accumulated story become one of those daunting commitments that is easier to admire from a distance than to revisit chronologically? I have not managed to maintain that pace myself; whenever free time finally appears, catching up requires navigating a timeline elaborate enough to make a historical chronicle look like a shopping list. Even the peripheral Gundam 00 rewatch may be more manageable, simply because its structure is less labyrinthine.",
+      "source_url": "https://boards.4chan.org/a/thread/292566509",
+      "source_hint": "An /a/ thread celebrates JoJo's Bizarre Adventure's 40th anniversary."
+    },
+    {
+      "id": "anime-black-clover",
+      "category": "anime/culture",
+      "topic_zh": "黑魔導",
+      "topic_en": "Black Clover Fight",
+      "text_zh": "Black Clover S2 Episode 9。又是另一個星期，又係我覺得 anime history 最勁嘅對決之一。Season 2 依家播緊，想睇就去睇Season 1。兩星期前嗰集有layered motif同theme，今集比較直接，但係我 personally 最鍾意。",
+      "text_en_b1": "Black Clover Season 2, Episode 9. Another week, another one of the best confrontations in anime history. Season 2 is currently airing, so watch Season 1 and join us. Two weeks ago, the episode had a layered motif and theme. This week, it is more straightforward, but it is my personal favorite.",
+      "text_en_b2": "Black Clover Season 2, Episode 9 delivers another week of action and, once again, one of the strongest confrontations in anime history. Season 2 is currently airing, so if you have not watched it yet, you should go back and complete Season 1 before joining the discussion. The episode from two weeks ago featured a layered motif and a more complex underlying theme, whereas this week's installment takes a much more direct approach. Personally, however, I enjoyed this episode the most.",
+      "text_en_c1": "Black Clover Season 2, Episode 9 delivers another week of action and, in my considered opinion, one of the strongest confrontations in the history of anime. Season 2 is currently airing, so if you have not watched Season 1, now is an ideal opportunity to catch up before continuing with the story. The episode released two weeks ago featured a more layered motif and thematic structure, which made it particularly rewarding to analyse. This latest instalment is considerably more direct in its presentation, and that immediacy works perfectly for the material. Nevertheless, it remains my personal favourite of the two.",
+      "text_en_c2": "Black Clover Season 2, Episode 9: another week, another instalment that its author considers among the finest confrontations in anime history. Season 2 is currently airing, so anyone who has not yet watched Season 1 should remedy that omission before proceeding; otherwise, the narrative context and emotional payoff will be badly compromised. The episode from two weeks ago was built around a layered motif and an unusually intricate thematic structure, whereas this week’s instalment adopts a more direct approach, concentrating its force on the confrontation itself. That does not necessarily make it less sophisticated, since clarity can be just as effective as elaboration when the character dynamics have been properly established. Personally, however, I preferred the earlier episode’s intricate design.",
+      "source_url": "https://boards.4chan.org/a/thread/292500911",
+      "source_hint": "An /a/ reviewer praises the latest Black Clover confrontation."
+    }
+  ]
+}

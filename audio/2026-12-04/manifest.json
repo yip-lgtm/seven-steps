@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-04",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "biz-quantum-btc",
+      "topic_en": "Bitcoin Quantum Risk",
+      "topic_zh": "BTC量子風險",
+      "category": "trading",
+      "files": {
+        "b1": "clip-biz-quantum-btc-b1.mp3",
+        "b2": "clip-biz-quantum-btc-b2.mp3",
+        "c1": "clip-biz-quantum-btc-c1.mp3",
+        "c2": "clip-biz-quantum-btc-c2.mp3"
+      }
+    },
+    {
+      "id": "biz-gold-silver",
+      "topic_en": "Gold Over Bitcoin",
+      "topic_zh": "金銀定輸",
+      "category": "trading",
+      "files": {
+        "b1": "clip-biz-gold-silver-b1.mp3",
+        "b2": "clip-biz-gold-silver-b2.mp3",
+        "c1": "clip-biz-gold-silver-c1.mp3",
+        "c2": "clip-biz-gold-silver-c2.mp3"
+      }
+    },
+    {
+      "id": "tech-ai-coders",
+      "topic_en": "Coders After Layoffs",
+      "topic_zh": "AI搶工",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-tech-ai-coders-b1.mp3",
+        "b2": "clip-tech-ai-coders-b2.mp3",
+        "c1": "clip-tech-ai-coders-c1.mp3",
+        "c2": "clip-tech-ai-coders-c2.mp3"
+      }
+    },
+    {
+      "id": "hk-news-canada",
+      "topic_en": "Canada Has Fallen",
+      "topic_zh": "加拿大淪陷",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-hk-news-canada-b1.mp3",
+        "b2": "clip-hk-news-canada-b2.mp3",
+        "c1": "clip-hk-news-canada-c1.mp3",
+        "c2": "clip-hk-news-canada-c2.mp3"
+      }
+    },
+    {
+      "id": "fit-ss-progress",
+      "topic_en": "Three Weeks of SS",
+      "topic_zh": "SS三星期",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-fit-ss-progress-b1.mp3",
+        "b2": "clip-fit-ss-progress-b2.mp3",
+        "c1": "clip-fit-ss-progress-c1.mp3",
+        "c2": "clip-fit-ss-progress-c2.mp3"
+      }
+    },
+    {
+      "id": "anime-jojo",
+      "topic_en": "JoJo at Forty",
+      "topic_zh": "JoJo四十週年",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-anime-jojo-b1.mp3",
+        "b2": "clip-anime-jojo-b2.mp3",
+        "c1": "clip-anime-jojo-c1.mp3",
+        "c2": "clip-anime-jojo-c2.mp3"
+      }
+    },
+    {
+      "id": "anime-black-clover",
+      "topic_en": "Black Clover Fight",
+      "topic_zh": "黑魔導",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-anime-black-clover-b1.mp3",
+        "b2": "clip-anime-black-clover-b2.mp3",
+        "c1": "clip-anime-black-clover-c1.mp3",
+        "c2": "clip-anime-black-clover-c2.mp3"
+      }
+    }
+  ]
+}
