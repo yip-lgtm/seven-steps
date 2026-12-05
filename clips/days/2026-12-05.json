@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-05",
+  "source": "ai",
+  "clips": [
+    {
+      "id": "btc-short-01",
+      "category": "trading",
+      "topic_zh": "比特幣大空",
+      "topic_en": "Bitcoin Short Call",
+      "text_zh": "「我剛喺 $48,500 開咗一張 $837,000,000 嘅 BTC short。依家跌去 $18,000，早話咗，畀個提示先啦。唔係你哋鬧我，我真係贏家。由 2011 年開始玩 BTC，仲 mined BTC、買過 Ethereum ICO。呢個唔係勸你入場，係警告。呢個 post 出現喺 /biz/。市場最鍾意將信心當成流動性。」",
+      "text_en_b1": "I just opened an $837,000,000 short on BTC at $48,500. I think it is headed down to $18,000, so you have been warned. People like me are winners; we never lose. I have been in this space since 2011. I mined Bitcoin on a laptop and bought Ethereum’s ICO at $0.40. This is a warning, not advice.",
+      "text_en_b2": "I have just opened an $837,000,000 short position on BTC at $48,500. I expect it to fall to $18,000, so consider yourselves warned. Unlike some of you, I am a winner; we do not lose. I have been involved in this space since 2011, when I mined Bitcoin on a laptop and bought Ethereum’s ICO at $0.40. This is not advice to enter the market; it is a warning. Markets love turning confidence into liquidity.",
+      "text_en_c1": "I have just opened an $837,000,000 short position on Bitcoin at $48,500, and I expect it to fall to $18,000, so consider yourselves warned. If I am wrong, I am willing to say so; until then, people like me are winners. I have been involved in this market since 2011, mining Bitcoin on a laptop and buying Ethereum’s ICO at $0.40. This is not advice to enter the trade, because nothing about my confidence guarantees success. It is simply a warning about what the market can do. The post appeared in /biz/. Markets are particularly adept at treating confidence as liquidity.",
+      "text_en_c2": "I have just opened an $837,000,000 short position on Bitcoin at $48,500, expecting it to fall to $18,000. Consider yourselves warned; I am merely stating what I believe, not offering financial advice. People like me are winners, since we never lose. I have been involved in crypto since 2011, when I mined Bitcoin on a laptop and purchased Ethereum during its ICO at $0.40 per token. This is therefore less an invitation to enter the market than a caution about what happens when confidence becomes the liquidity everyone else depends upon.",
+      "source_url": "https://boards.4chan.org/biz/thread/63017741",
+      "source_hint": "An anon claims to have opened a huge BTC short targeting $18,000."
+    },
+    {
+      "id": "btc-sinking-02",
+      "category": "trading",
+      "topic_zh": "比特幣沉船",
+      "topic_en": "Bitcoin Support Gone",
+      "text_zh": "「你哋真係唔明。呢個好似 Terra/LUNA 崩盤。已經冇 support，唔會再 re-peg。BTC 個 proposition 已經 destroyed。大家喺下沉嘅船上面搶 lifeboats、life jackets，甚至門同木板，只為多呼吸幾秒。」靠AI續命。",
+      "text_en_b1": "You people do not seem to understand. This is like the Terra/LUNA crash. There is no more support, and this will not re-peg. The proposition of Bitcoin has been destroyed. We are on a sinking ship, and everyone is grabbing lifeboats, life jackets, doors, and planks of wood just to breathe for a few more seconds.",
+      "text_en_b2": "You still do not seem to understand what is happening. This looks exactly like the Terra/LUNA collapse: there is no meaningful support left, and the asset will not re-peg. Bitcoin’s core proposition has been destroyed, although plenty of people are still pretending otherwise. We are all aboard a sinking ship, scrambling for lifeboats, life jackets, doors, and loose planks merely to keep breathing for a few more seconds. The market is being kept alive by artificial support.",
+      "text_en_c1": "You still do not seem to understand what is happening. This resembles the Terra/LUNA collapse: support has disappeared, and there is no prospect of the asset re-pegging to its previous level. Bitcoin’s central proposition has been destroyed, whether or not individual investors are prepared to accept that conclusion. We are all aboard a sinking ship, scrambling for lifeboats, life jackets, doors, and planks of wood simply to secure another few seconds of breathable air. Nobody appears to be asking who locked the lower gates. Meanwhile, artificial intelligence keeps the emergency lights flickering, giving us just enough reassurance to remain below deck.",
+      "text_en_c2": "You people still do not seem to understand what is unfolding. This is the Terra/LUNA collapse all over again: the underlying support has evaporated, and there will be no re-peg, because Bitcoin’s entire proposition has been destroyed. We are passengers aboard a sinking ship, scrambling for lifeboats, life jackets, doors, and loose planks merely to buy ourselves another few seconds of breathable air. Nobody appears to have noticed that the vessel was already compromised long before the alarm sounded.",
+      "source_url": "https://boards.4chan.org/biz/thread/63019896",
+      "source_hint": "The OP compares Bitcoin’s loss of support to the Terra/LUNA collapse."
+    },
+    {
+      "id": "ai-curve-03",
+      "category": "tech/ai",
+      "topic_zh": "AI能力暴升",
+      "topic_en": "AI Capability Surge",
+      "text_zh": "「AI 由頭先做我 electrical engineering 功課都仲要錯一堆，到而家已經可以 handle 啲 advanced course 嘅 long-horizon projects。真係 exponential rate 喺度增加。你唔信，就係 denial。」呢啲工程師遲早會俾AI搶工作。",
+      "text_en_b1": "AI has gone from struggling with my electrical engineering assignments last year to completing long-horizon projects in advanced courses far better than I ever could. If you do not understand this exponential increase in capability, you are in denial. Civil and structural engineers should take this seriously.",
+      "text_en_b2": "AI has progressed from making constant mistakes on my electrical engineering assignments last year to handling long-horizon projects in advanced courses better than I could manage myself. The rate of improvement is genuinely exponential, and if you refuse to recognise that, you are still in denial. Civil and structural engineers should take this seriously because the technology is advancing at a pace that many workplaces are not prepared for. Ignoring the trend would be dangerously complacent.",
+      "text_en_c1": "AI has advanced at a genuinely astonishing rate. Last year, it struggled with my electrical engineering assignments and made numerous errors; now, it can handle long-horizon projects in advanced courses far more effectively than I ever could. If that improvement follows an exponential curve rather than a linear one, then refusing to recognise it amounts to denial. The useful question is no longer whether AI can perform these tasks, but how quickly it will absorb work that currently requires specialised human expertise. Civil and structural engineers, in particular, would be wise to take this seriously rather than dismiss it as a temporary demonstration.",
+      "text_en_c2": "AI has progressed from making a mess of my electrical-engineering homework last year to completing long-horizon projects in advanced courses that I could never have managed unaided. The rate at which its capabilities are compounding is unmistakably exponential, so if you fail to recognise that trajectory, you are not being sceptical; you are simply in denial. Civil and structural engineers, in particular, would be prudent to take this development seriously, because the profession’s boundaries are already beginning to shift beneath their feet.",
+      "source_url": "https://boards.4chan.org/g/thread/110513566",
+      "source_hint": "The OP says advanced AI models now outperform the poster on advanced engineering coursework."
+    },
+    {
+      "id": "nyc-attack-04",
+      "category": "hk/news",
+      "topic_zh": "紐約地鐵襲擊",
+      "topic_en": "NYC Subway Death",
+      "text_zh": "「STOP ASIAN HATE！42 歲中國廚師 LIANG JIE CAI，喺 NYC subway 被 12 歲嘅 Christopher Rodriguez 踩踏，幾日後死亡。」見到呢類新聞真係冇 sense of home。",
+      "text_en_b1": "STOP ASIAN HATE! A 42-year-old Chinese chef, Liang Jie Cai, died days after being stomped on by a 12-year-old, Christopher Rodriguez, in a New York City subway. This happened in NYC. It is a serious and disturbing attack.",
+      "text_en_b2": "STOP ASIAN HATE! Liang Jie Cai, a 42-year-old Chinese chef, died several days after he was stomped on by 12-year-old Christopher Rodriguez in a New York City subway. The attack took place in NYC and was a serious, disturbing act of violence. It is also another reminder that anti-Asian abuse cannot be dismissed or treated as an isolated incident. When somebody dies because of racial hatred, news reports should focus on the loss of life rather than deflecting attention from it.",
+      "text_en_c1": "STOP ASIAN HATE! Liang Jie Cai, a 42-year-old Chinese chef, died several days after a 12-year-old, Christopher Rodriguez, stomped on him in a New York City subway. This was not merely a violent crime or an isolated confrontation; it was a serious and disturbing attack whose particular brutality has understandably shaken the community. Because the victim was Chinese, it also feeds into the wider climate of hostility directed at Asian people. If such attacks remain treated as isolated incidents, they will continue unchallenged. The location does not excuse the violence, nor does the alleged age of the attacker. New York City must recognise the gravity of what happened.",
+      "text_en_c2": "STOP ASIAN HATE! Liang Jie Cai, a 42-year-old Chinese chef, was stomped on by 12-year-old Christopher Rodriguez aboard a New York City subway and died several days later. The precise circumstances of the attack are as serious and disturbing as they are tragic. A child’s savage assault and an adult’s senseless death in a public transit system should not be dismissed as a localised incident or an unfortunate misunderstanding. This happened in New York, and it demands a clear-eyed reckoning with the racial hatred that continues to poison public life.",
+      "source_url": "https://boards.4chan.org/pol/thread/547271970",
+      "source_hint": "The thread reports the death of Chinese chef Liang Jie Cai after a subway attack."
+    },
+    {
+      "id": "ss-progress-05",
+      "category": "mma/fitness",
+      "topic_zh": "力量進步停唔到",
+      "topic_en": "Starting Strength Progress",
+      "text_zh": "「我做咗三個星期 SS。Squat 70 x 5 x 3，deadlift 82.5 x 5，bench 40 x 5 x 3，press 22.5 x 5 x 3。係，我知 press 好弱。但頭兩次連 empty bar 都好掙扎。到底幾時先減慢 5 公斤 jump？如果未 fail work sets，係咪繼續到 failure？」考牌都未完，隻係靠AI續命。",
+      "text_en_b1": "I have been doing Starting Strength for three weeks. My squat is 70 kg for 5 reps, three sets, and my deadlift is 82.5 kg for 5. My bench is 40 kg for 5 reps, three sets, and my press is 22.5 kg for 5 reps, three sets. When should I slow down the 5 kg jumps?",
+      "text_en_b2": "I have been following Starting Strength for three weeks. My squat is currently 70 kg for 5 reps across 3 sets, while my deadlift has reached 82.5 kg for 5 reps. I am also managing 40 kg for 5 reps in 3 sets on the bench and 22.5 kg for 5 reps in 3 sets on the press. Yes, my overhead press is still painfully weak.",
+      "text_en_c1": "I have now been following Starting Strength for three weeks, and the progress is difficult to dismiss. I can squat 70 kg for five repetitions across three sets and deadlift 82.5 kg for five repetitions. My bench press stands at 40 kg for five repetitions across three sets, while my overhead press is 22.5 kg for five repetitions across three sets. Yes, I realise that the press is embarrassingly weak, but during my first two sessions I could barely manage the empty bar.",
+      "text_en_c2": "For three weeks, I have followed Starting Strength with rather obsessive consistency. My squat stands at 70 kg for 5 repetitions across 3 sets; my deadlift at 82.5 kg for 5; my bench press at 40 kg for 5 across 3 sets; and my overhead press at 22.5 kg for 5 across 3 sets. Yes, I realise that my pressing numbers are rather modest. Nevertheless, on the first two attempts I could barely manage an empty bar, so some progress has plainly occurred. At what point should I abandon the prescribed 5 kg increments, and should I continue taking working sets to failure if I have not yet reached it?",
+      "source_url": "https://boards.4chan.org/fit/thread/77633645",
+      "source_hint": "The OP shares three-week Starting Strength numbers and asks when to reduce weight jumps."
+    },
+    {
+      "id": "ranma-06",
+      "category": "anime/culture",
+      "topic_zh": "乱馬漫畫回顧",
+      "topic_en": "Ranma Storytime",
+      "text_zh": "「Ranma 1/2 storytime。趁新 anime season 開播，同大家一齊讀 manga，睇下可以比較或者交換體驗。今日係 chapter 103 到 105。」呢個年代值得慢慢重溫。",
+      "text_en_b1": "Ranma 1/2 storytime. I will read the manga alongside the new anime season so everyone can compare, contrast, or enjoy the story in different ways. Today, we are covering chapters 103 to 105. Which part of the story should the next storytime cover?",
+      "text_en_b2": "It is time for another Ranma 1/2 storytime. Since the new anime season has started, I will read through the manga alongside it, allowing us to compare the two adaptations, exchange impressions, and enjoy the story from different angles. Today’s instalment covers chapters 103 to 105. This is one of those series that is well worth revisiting slowly, because there is always another detail, joke, or character development to notice. Which section of the story should the next storytime cover?",
+      "text_en_c1": "It is time for another Ranma 1/2 storytime. As the new anime season begins airing, I will be reading the manga alongside the adaptation, allowing those who follow the series in either form to compare the two, exchange impressions, and enjoy the story from different perspectives. Today’s instalment covers chapters 103 through 105, so newcomers may want to catch up before joining the discussion. Although the series is considerably older, revisiting it remains worthwhile because its humour, romantic complications, and character dynamics still repay careful attention. Which chapter, arc, or confrontation should the next storytime cover?",
+      "text_en_c2": "It is time for another Ranma 1/2 storytime. With the new anime season now underway, I intend to read the original manga alongside it so that we can compare adaptations, exchange impressions, and appreciate how the same material lands differently across the two media. Today’s instalment will cover chapters 103 through 105, proceeding at a deliberately leisurely pace, as this particular era of the series deserves to be revisited with the care and attention it originally received. Which sequence, chapter, or confrontation should the next storytime tackle?",
+      "source_url": "https://boards.4chan.org/a/thread/292503578",
+      "source_hint": "The OP starts a Ranma 1/2 manga storytime tied to the new anime season."
+    },
+    {
+      "id": "black-clover-07",
+      "category": "anime/culture",
+      "topic_zh": "黑魔術師對決",
+      "topic_en": "Black Clover Duel Talk",
+      "text_zh": "「Black Clover S2 Episode 9。又一週，又一場我認為係 anime history 其中一個最精彩嘅對決。Season 2 而家開緊，睇完 season 1 再 join us。兩星期前嗰集有 layered motif 同 theme，今集就比較直接，但我個人最鍾意。大家可以傾下當中嘅 parallels。」",
+      "text_en_b1": "Black Clover Season 2, Episode 9. Another week, another confrontation that I think is one of the best in anime history. Season 2 is airing now, so watch Season 1 and join us. The episode has strong parallels and a more direct theme than the previous one.",
+      "text_en_b2": "Black Clover Season 2, Episode 9 delivers another week and, in my opinion, one of the most memorable confrontations in anime history. Season 2 is currently airing, so if you have not watched Season 1 yet, catch up and join the discussion. Although the episode from two weeks ago focused on a more layered motif and theme, this instalment takes a comparatively direct approach, which I personally prefer. There are plenty of interesting parallels between the characters, so let us talk through them.",
+      "text_en_c1": "Black Clover Season 2, Episode 9: another week, another confrontation that I consider one of the finest duels in anime history. Season 2 is currently airing, so anyone who has not watched Season 1 should catch up before joining the conversation. The episode two weeks ago explored a layered motif and a comparatively indirect theme, whereas this instalment adopts a more direct approach; personally, however, I prefer the latter. That does not mean the earlier episode lacks power, since its subtler construction creates a striking contrast with the intensity on display here.",
+      "text_en_c2": "Black Clover, Season 2, Episode 9: another week, another duel, and one that I consider among the finest confrontations in the entire history of anime. Season 2 is currently airing, so those who have not revisited Season 1 should do so before joining the discussion. The episode two weeks ago explored its motifs and themes in densely layered fashion, whereas this instalment adopts a more direct approach, with fewer stylistic flourishes and greater emphasis on immediate conflict. Personally, however, the latter is my preferred instalment; everyone is invited to discuss its parallels with what came before.",
+      "source_url": "https://boards.4chan.org/a/thread/292500911",
+      "source_hint": "The OP highlights the confrontations and themes in Black Clover Season 2, Episode 9."
+    }
+  ]
+}

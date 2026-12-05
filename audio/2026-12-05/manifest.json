@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-05",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "btc-short-01",
+      "topic_en": "Bitcoin Short Call",
+      "topic_zh": "比特幣大空",
+      "category": "trading",
+      "files": {
+        "b1": "clip-btc-short-01-b1.mp3",
+        "b2": "clip-btc-short-01-b2.mp3",
+        "c1": "clip-btc-short-01-c1.mp3",
+        "c2": "clip-btc-short-01-c2.mp3"
+      }
+    },
+    {
+      "id": "btc-sinking-02",
+      "topic_en": "Bitcoin Support Gone",
+      "topic_zh": "比特幣沉船",
+      "category": "trading",
+      "files": {
+        "b1": "clip-btc-sinking-02-b1.mp3",
+        "b2": "clip-btc-sinking-02-b2.mp3",
+        "c1": "clip-btc-sinking-02-c1.mp3",
+        "c2": "clip-btc-sinking-02-c2.mp3"
+      }
+    },
+    {
+      "id": "ai-curve-03",
+      "topic_en": "AI Capability Surge",
+      "topic_zh": "AI能力暴升",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-ai-curve-03-b1.mp3",
+        "b2": "clip-ai-curve-03-b2.mp3",
+        "c1": "clip-ai-curve-03-c1.mp3",
+        "c2": "clip-ai-curve-03-c2.mp3"
+      }
+    },
+    {
+      "id": "nyc-attack-04",
+      "topic_en": "NYC Subway Death",
+      "topic_zh": "紐約地鐵襲擊",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-nyc-attack-04-b1.mp3",
+        "b2": "clip-nyc-attack-04-b2.mp3",
+        "c1": "clip-nyc-attack-04-c1.mp3",
+        "c2": "clip-nyc-attack-04-c2.mp3"
+      }
+    },
+    {
+      "id": "ss-progress-05",
+      "topic_en": "Starting Strength Progress",
+      "topic_zh": "力量進步停唔到",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-ss-progress-05-b1.mp3",
+        "b2": "clip-ss-progress-05-b2.mp3",
+        "c1": "clip-ss-progress-05-c1.mp3",
+        "c2": "clip-ss-progress-05-c2.mp3"
+      }
+    },
+    {
+      "id": "ranma-06",
+      "topic_en": "Ranma Storytime",
+      "topic_zh": "乱馬漫畫回顧",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-ranma-06-b1.mp3",
+        "b2": "clip-ranma-06-b2.mp3",
+        "c1": "clip-ranma-06-c1.mp3",
+        "c2": "clip-ranma-06-c2.mp3"
+      }
+    },
+    {
+      "id": "black-clover-07",
+      "topic_en": "Black Clover Duel Talk",
+      "topic_zh": "黑魔術師對決",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-black-clover-07-b1.mp3",
+        "b2": "clip-black-clover-07-b2.mp3",
+        "c1": "clip-black-clover-07-c1.mp3",
+        "c2": "clip-black-clover-07-c2.mp3"
+      }
+    }
+  ]
+}
