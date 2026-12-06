@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-06",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "btc-crypto-break",
+      "topic_en": "Crypto Apocalypse",
+      "topic_zh": "加密貨幣末日論",
+      "category": "trading",
+      "files": {
+        "b1": "clip-btc-crypto-break-b1.mp3",
+        "b2": "clip-btc-crypto-break-b2.mp3",
+        "c1": "clip-btc-crypto-break-c1.mp3",
+        "c2": "clip-btc-crypto-break-c2.mp3"
+      }
+    },
+    {
+      "id": "btc-quantum-bet",
+      "topic_en": "Quantum Crypto Trade",
+      "topic_zh": "量子破解嘅反彈",
+      "category": "trading",
+      "files": {
+        "b1": "clip-btc-quantum-bet-b1.mp3",
+        "b2": "clip-btc-quantum-bet-b2.mp3",
+        "c1": "clip-btc-quantum-bet-c1.mp3",
+        "c2": "clip-btc-quantum-bet-c2.mp3"
+      }
+    },
+    {
+      "id": "civil-safe-assets",
+      "topic_en": "Safe Investment Search",
+      "topic_zh": "邊個投資最安全",
+      "category": "trading",
+      "files": {
+        "b1": "clip-civil-safe-assets-b1.mp3",
+        "b2": "clip-civil-safe-assets-b2.mp3",
+        "c1": "clip-civil-safe-assets-c1.mp3",
+        "c2": "clip-civil-safe-assets-c2.mp3"
+      }
+    },
+    {
+      "id": "ai-crypto-fusion",
+      "topic_en": "AI Fusion and Abundance",
+      "topic_zh": "AI融合技術革命",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-ai-crypto-fusion-b1.mp3",
+        "b2": "clip-ai-crypto-fusion-b2.mp3",
+        "c1": "clip-ai-crypto-fusion-c1.mp3",
+        "c2": "clip-ai-crypto-fusion-c2.mp3"
+      }
+    },
+    {
+      "id": "hk-america-asia",
+      "topic_en": "America’s Asian Backlash",
+      "topic_zh": "美國亞裔反彈",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-hk-america-asia-b1.mp3",
+        "b2": "clip-hk-america-asia-b2.mp3",
+        "c1": "clip-hk-america-asia-c1.mp3",
+        "c2": "clip-hk-america-asia-c2.mp3"
+      }
+    },
+    {
+      "id": "fit-zero-budget",
+      "topic_en": "Zero-Budget Training",
+      "topic_zh": "零成本維持訓練",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-fit-zero-budget-b1.mp3",
+        "b2": "clip-fit-zero-budget-b2.mp3",
+        "c1": "clip-fit-zero-budget-c1.mp3",
+        "c2": "clip-fit-zero-budget-c2.mp3"
+      }
+    },
+    {
+      "id": "anime-2026-manga",
+      "topic_en": "2026 Manga Picks",
+      "topic_zh": "2026漫画盘点",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-anime-2026-manga-b1.mp3",
+        "b2": "clip-anime-2026-manga-b2.mp3",
+        "c1": "clip-anime-2026-manga-c1.mp3",
+        "c2": "clip-anime-2026-manga-c2.mp3"
+      }
+    }
+  ]
+}

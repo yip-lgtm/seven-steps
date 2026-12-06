@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-06",
+  "source": "ai",
+  "clips": [
+    {
+      "id": "btc-crypto-break",
+      "category": "trading",
+      "topic_zh": "加密貨幣末日論",
+      "topic_en": "Crypto Apocalypse",
+      "text_zh": "HAPPENING - OpenAI 最新聲明：\n>發現涉及「保護互聯網嘅cryptography」\n>即係RSA或者elliptic curves可能被破解\n>如果係elliptic curves，BTC就冇晒\n>如果係RSA，下一個就係elliptic curves\n\n超級AI agent swarm可以解密crypto。唔再係digital gold啦。\nhttps://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "text_en_b1": "HAPPENING - New OpenAI statement: findings concern “cryptography that protects the internet.” That means either RSA or elliptic curves may have been cracked. If it’s elliptic curves, BTC is finished. If it’s RSA, elliptic curves are next. Crypto may be decrypted by superintelligent agent swarms. It’s no longer digital gold.",
+      "text_en_b2": "HAPPENING — OpenAI has released a new statement saying its findings concern “the cryptography that protects the internet.” In other words, either RSA or elliptic-curve encryption may have been broken. If elliptic curves are compromised, Bitcoin is effectively finished; if RSA falls first, elliptic curves will be next. Superintelligent agent swarms may now be capable of decrypting crypto, so calling it digital gold no longer makes much sense.",
+      "text_en_c1": "HAPPENING — OpenAI has released a new statement saying that its findings concern “cryptography that protects the internet,” which could mean that either RSA or elliptic-curve systems have been cracked. If the latter proves true, Bitcoin’s security is effectively finished; if RSA has fallen, elliptic curves would presumably be next. The claim is that superintelligent AI agent swarms may now be capable of decrypting cryptocurrency. In other words, Bitcoin’s “digital gold” narrative may no longer hold.",
+      "text_en_c2": "HAPPENING — OpenAI has issued a new statement warning that its findings concern “cryptography that protects the internet.” In other words, either RSA or elliptic-curve cryptography may have been cracked. If elliptic curves are compromised, Bitcoin is finished; if RSA has fallen, elliptic curves will be next. Superintelligent agent swarms may now be capable of decrypting crypto. The age of Bitcoin as “digital gold” is over, at least if these claims are genuine.",
+      "source_url": "https://boards.4chan.org/biz/thread/63030728",
+      "source_hint": "An /biz/ post claims a major cryptography breakthrough threatens Bitcoin."
+    },
+    {
+      "id": "btc-quantum-bet",
+      "category": "trading",
+      "topic_zh": "量子破解嘅反彈",
+      "topic_en": "Quantum Crypto Trade",
+      "text_zh": "GET YOUR LONGS READY。\n如果呢件事有一成係真，佢哋唔會公開否認，就算個claim仍然係bullshit，因為公開回應反而可能暴露有vulnerable algorithm。\n\n如果成件事係完全吹水，OpenAI或者anthropic就會公開否認。之前佢哋已經否認咗關於b=bpq嘅claim。\n\n如果今次又否認，即係佢啲numbers massively off，Bitcoin就會surge。",
+      "text_en_b1": "GET YOUR LONGS READY. If this has any truth, they may avoid a public denial. Denying a vulnerable algorithm would be risky. If the claim is complete bullshit, OpenAI or Anthropic will deny it. They already denied his claim about b=bpq. Another denial means his numbers are massively off, and Bitcoin may surge.",
+      "text_en_b2": "GET YOUR LONGS READY. If there is even a small chance that this claim is true, OpenAI and Anthropic may avoid denying it publicly, because such a denial could accidentally reveal which algorithm is vulnerable. On the other hand, if the whole story is nonsense, one of them will reject it outright, as they previously denied his claim involving b=bpq. Another denial would imply that his numbers are wildly inaccurate, in which case Bitcoin could surge.",
+      "text_en_c1": "GET YOUR LONGS READY. If there is even a one-in-ten chance that this claim is true, the researchers may deliberately avoid issuing a public denial, since doing so could inadvertently expose a vulnerable algorithm. Conversely, if the whole story is complete nonsense, OpenAI or Anthropic would be expected to deny it; both have previously rejected the claim concerning b=bpq. Another denial would therefore imply that the numbers were massively inaccurate, which could trigger a surge in Bitcoin.",
+      "text_en_c2": "GET YOUR LONGS READY. If there is even a ten percent chance that this claim is true, OpenAI and Anthropic may refrain from publicly denying it, since a denial could inadvertently reveal which algorithms remain vulnerable and expose the exact nature of the breakthrough. Conversely, if the story is complete bullshit, one of them will presumably issue a denial, as they did previously when they rejected his claim about b=bpq. If they deny it again, his numbers are massively off, and Bitcoin will surge.",
+      "source_url": "https://boards.4chan.org/biz/thread/63028656",
+      "source_hint": "An /biz/ trader presents a conditional long-Bitcoin setup around a cryptography claim."
+    },
+    {
+      "id": "civil-safe-assets",
+      "category": "trading",
+      "topic_zh": "邊個投資最安全",
+      "topic_en": "Safe Investment Search",
+      "text_zh": "WHERE ARE THE SAFE INVESTMENTS?",
+      "text_en_b1": "Where are the safe investments? Crypto could be destroyed by a quantum computer. Gold and silver could be destroyed by asteroid mining. Any national currency, including the Euro or BRICS, could collapse through hyperinflation. Real estate may tank in the 2040s when every country has a replacement birth rate. What is the one investment that is safe no matter what?",
+      "text_en_b2": "WHERE ARE THE SAFE INVESTMENTS? Crypto could be wiped out by a quantum computer, while gold and silver might be destroyed through asteroid mining. National currencies, including the euro and BRICS, could also collapse under hyperinflation. Real estate may fall sharply in the 2040s once every country has adopted a replacement birth rate. Considering all these threats, what is the one investment that remains safe no matter what happens?",
+      "text_en_c1": "WHERE ARE THE SAFE INVESTMENTS? Crypto could be wiped out by a sufficiently powerful quantum computer, while gold and silver might be undermined by asteroid mining. National currencies, including the euro or any BRICS currency, could also collapse under hyperinflation. Even property may lose much of its value in the 2040s if countries across the globe adopt replacement-level birth rates. Given these overlapping risks, what is the single asset that remains genuinely safe, regardless of which catastrophe unfolds?",
+      "text_en_c2": "WHERE ARE THE SAFE INVESTMENTS? Crypto could be destroyed by a quantum computer. Gold and silver could be rendered worthless by asteroid mining. Any national currency, including the euro or the BRICS currencies, could collapse under hyperinflation. Real estate may tank in the 2040s, once every country has adopted a replacement birth rate. What, then, is the one investment that remains safe no matter what happens — whether the threat is technological, monetary, demographic, or geological?",
+      "source_url": "https://boards.4chan.org/biz/thread/63026477",
+      "source_hint": "An /biz/ thread asks which asset can remain safe through several collapse scenarios."
+    },
+    {
+      "id": "ai-crypto-fusion",
+      "category": "tech/ai",
+      "topic_zh": "AI融合技術革命",
+      "topic_en": "AI Fusion and Abundance",
+      "text_zh": "AI遲早會design到強大嘅fusion reactor。配合particle accelerators，人類可以用低成本製造任何一種element，包括gold同silver。\n\n市場一旦知道呢件事，所有metal prices都會plummet。當第一個新聞出爐，證明AI唔止識design advanced chips，仲識design fusion reactors，就更加咁。\n\n好消息係，AI可能帶嚟abundance。壞消息……就唔知啦。",
+      "text_en_b1": "AI will eventually design powerful fusion reactors. Combined with particle accelerators, humans may create any element, including gold or silver, at a fraction of the cost. All metal prices could plummet when markets understand this. The first news may reveal AI designing not only advanced chips but also fusion reactors. The good news is an era of abundance.",
+      "text_en_b2": "AI will eventually design powerful fusion reactors. When combined with particle accelerators, these systems could allow humans to manufacture any element, including gold and silver, at a fraction of today’s cost. As soon as markets grasp the implications, metal prices could plummet. The first major headline proving that AI can design not only advanced chips but also fusion reactors may accelerate that process. The good news is the possibility of abundance; the bad news is unclear.",
+      "text_en_c1": "AI will eventually be capable of designing exceptionally powerful fusion reactors. When those reactors are combined with particle accelerators, humans might manufacture any element, including gold and silver, at a fraction of today’s cost. Once markets grasp that implication, metal prices could plummet. The initial headline proving that AI can design not merely advanced chips but functioning fusion reactors would reinforce that expectation. The encouraging possibility is that AI could usher in an era of material abundance; the less reassuring consequences remain uncertain.",
+      "text_en_c2": "AI will eventually design powerful fusion reactors. Combined with particle accelerators, those reactors could enable humanity to manufacture virtually any element, including gold and silver, at a fraction of today’s cost. Once the markets grasp that implication, prices for all metals may plummet. The first reports are likely to be especially significant if they demonstrate that AI can design not merely advanced chips but also functional fusion reactors. The good news is that AI may usher in an era of profound abundance; the bad news, well, remains rather less clear.",
+      "source_url": "https://boards.4chan.org/biz/thread/63028153",
+      "source_hint": "An /biz/ post imagines AI accelerating fusion and disrupting metal prices."
+    },
+    {
+      "id": "hk-america-asia",
+      "category": "hk/news",
+      "topic_zh": "美國亞裔反彈",
+      "topic_en": "America’s Asian Backlash",
+      "text_zh": "STOP ASIAN HATE. What happened to the guy in the subway is more evidence that America is extremely biased against Asians. We need to put an end to this.",
+      "text_en_b1": "STOP ASIAN HATE. What happened to the guy in the subway is more evidence that America is extremely biased against Asians. The post argues that this discrimination needs to stop. It also points to continuing tensions around Asian identity and treatment in the country.",
+      "text_en_b2": "STOP ASIAN HATE. What happened to the man in the subway is further evidence that America remains deeply biased against Asian people. Although the post does not provide details about the incident, it treats the event as part of a wider pattern of discrimination and mistreatment. The argument is straightforward: attacks on Asian identity and safety must end, because tolerance cannot coexist with targeted hostility in a supposedly multicultural society.",
+      "text_en_c1": "STOP ASIAN HATE. What happened to the man in the subway is further evidence that the United States remains deeply biased against Asian people. Rather than treating the incident as an isolated dispute, it should be understood as part of a broader pattern of discrimination shaped by racial prejudice and continuing tensions over Asian identity and treatment in the country. Whatever the immediate circumstances were, the post argues that this hostility has to end, because tolerance and equal protection cannot depend on an individual incident being widely publicised.",
+      "text_en_c2": "STOP ASIAN HATE. What happened to the man in the subway is further evidence that America remains deeply and systematically biased against Asian people. Rather than treating the incident as an isolated lapse or an unfortunate dispute, we should confront the broader pattern of prejudice, discrimination, and continuing tensions surrounding Asian identity and treatment in the country. Whatever the circumstances, anti-Asian abuse has to stop, and that requires more than individual condemnation; it demands a collective refusal to let such hostility pass unchallenged.",
+      "source_url": "https://boards.4chan.org/pol/thread/547308085",
+      "source_hint": "A /pol/ post discusses alleged anti-Asian bias after an incident on a subway."
+    },
+    {
+      "id": "fit-zero-budget",
+      "category": "mma/fitness",
+      "topic_zh": "零成本維持訓練",
+      "topic_en": "Zero-Budget Training",
+      "text_zh": "ZERO DOLLA GAINS。求支援。",
+      "text_en_b1": "Zero-dolla gains. Help wanted. This is my gym after my membership expired. I may not renew it because this is my final year of university. I would like to return to BJJ, but I have no money or time to live like a professional athlete. My equipment includes running shoes, one 24kg kettlebell, a skipping rope, and a lumbar cushion for crunches.",
+      "text_en_b2": "ZERO-DOLLA GAINS. Help wanted. This is my gym since my membership expired, although I may not renew it because this is my final year at university. I would love to return to BJJ, but I lack both the money and the free time required to live like a professional athlete. My current equipment consists of running shoes, one 24kg kettlebell, a skipping rope, and a lumbar cushion, which I use for crunches.",
+      "text_en_c1": "ZERO-DOLLA GAINS — help wanted. This is my makeshift gym since my membership expired, and I may not renew it because this is my final year at university. Ideally, I would return to Brazilian jiu-jitsu, but I lack both the money and the free time required to live like a professional athlete. Fortunately, my current equipment consists of running shoes, one 24-kilogram kettlebell, a skipping rope, and a lumbar cushion, which I use for crunches. Recommendations are genuinely welcome.",
+      "text_en_c2": "ZERO-DOLLA GAINS. Help wanted. This is my gym after my membership expired, and I may not renew it because this is my final year at university. I would like to return to Brazilian jiu-jitsu, but I have neither the money nor the time to live like a professional athlete. My available equipment is decidedly modest: a pair of running shoes, one 24-kilogram kettlebell, a skipping rope, and a lumbar cushion for crunches. Even on that budget, I am still trying to preserve the habit of training.",
+      "source_url": "https://boards.4chan.org/fit/thread/77639653",
+      "source_hint": "A /fit/ poster asks how to preserve strength without a gym membership."
+    },
+    {
+      "id": "anime-2026-manga",
+      "category": "anime/culture",
+      "topic_zh": "2026漫画盘点",
+      "topic_en": "2026 Manga Picks",
+      "text_zh": "WSJ: Weekly Shounen Jump。2026差唔多完咗。你最鍾意2026邊本manga？對下一年有咩期望？下個anime announcement又會係咩？",
+      "text_en_b1": "WSJ: Weekly Shounen Jump. 2026 is almost over. What is your favorite manga from 2026? What are your expectations for next year? Predict the next anime announcement. The post asks readers to look back at this year’s favorites and speculate about upcoming anime adaptations.",
+      "text_en_b2": "WSJ: Weekly Shonen Jump. The year 2026 is almost over, so it is time to review the manga that defined it. Which series from this year became your favourite, and which ones disappointed you? What are your expectations for next year, whether they involve new chapters, changing creative teams, or major narrative developments? Finally, predict the next anime announcement: which popular manga should receive a television adaptation, and which studio would be the right choice?",
+      "text_en_c1": "WSJ: Weekly Shonen Jump. Since 2026 is almost over, which manga published this year has been your favourite? Looking ahead, what are you expecting from the next annual slate of series, and which upcoming anime announcement has caught your attention? The post invites readers to compare this year’s strongest releases while speculating about forthcoming adaptations. Whether your preference is an established series, a promising newcomer, or a long-awaited project, it is worth sharing both your retrospective rankings and predictions for the year ahead.",
+      "text_en_c2": "WSJ: Weekly Shōnen Jump. 2026 is almost over. Which manga published this year has remained your favourite, and what are your expectations for the year ahead? I would also like to hear your predictions for the next anime announcement: which series should receive an adaptation, and which studio would handle it best? The prompt invites readers to look back on this year’s strongest releases, debate what may come next, and speculate about the inevitable wave of upcoming anime adaptations based on the current manga landscape.",
+      "source_url": "https://boards.4chan.org/a/thread/292640710",
+      "source_hint": "An /a/ thread asks for favorite 2026 manga and predictions for the next year."
+    }
+  ]
+}
