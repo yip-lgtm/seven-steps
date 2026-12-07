@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-07",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "btc-wallet",
+      "topic_en": "Bitcoin Wallet Dump",
+      "topic_zh": "比特幣醒屍錢包",
+      "category": "trading",
+      "files": {
+        "b1": "clip-btc-wallet-b1.mp3",
+        "b2": "clip-btc-wallet-b2.mp3",
+        "c1": "clip-btc-wallet-c1.mp3",
+        "c2": "clip-btc-wallet-c2.mp3"
+      }
+    },
+    {
+      "id": "musk-buffett",
+      "topic_en": "Musk Versus Buffett",
+      "topic_zh": "馬斯克 vs 巴菲特",
+      "category": "trading",
+      "files": {
+        "b1": "clip-musk-buffett-b1.mp3",
+        "b2": "clip-musk-buffett-b2.mp3",
+        "c1": "clip-musk-buffett-c1.mp3",
+        "c2": "clip-musk-buffett-c2.mp3"
+      }
+    },
+    {
+      "id": "p256",
+      "topic_en": "P-256 Security Crisis",
+      "topic_zh": "P-256安全危機",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-p256-b1.mp3",
+        "b2": "clip-p256-b2.mp3",
+        "c1": "clip-p256-c1.mp3",
+        "c2": "clip-p256-c2.mp3"
+      }
+    },
+    {
+      "id": "hk-musk",
+      "topic_en": "Musk Political Drama",
+      "topic_zh": "Musk政治爭議",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-hk-musk-b1.mp3",
+        "b2": "clip-hk-musk-b2.mp3",
+        "c1": "clip-hk-musk-c1.mp3",
+        "c2": "clip-hk-musk-c2.mp3"
+      }
+    },
+    {
+      "id": "bench-3pl",
+      "topic_en": "Bench Press Reality",
+      "topic_zh": "三倍臥推神話",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-bench-3pl-b1.mp3",
+        "b2": "clip-bench-3pl-b2.mp3",
+        "c1": "clip-bench-3pl-c1.mp3",
+        "c2": "clip-bench-3pl-c2.mp3"
+      }
+    },
+    {
+      "id": "smash-6",
+      "topic_en": "Smash 6 Speculation",
+      "topic_zh": "Smash 6猜測",
+      "category": "anime",
+      "files": {
+        "b1": "clip-smash-6-b1.mp3",
+        "b2": "clip-smash-6-b2.mp3",
+        "c1": "clip-smash-6-c1.mp3",
+        "c2": "clip-smash-6-c2.mp3"
+      }
+    },
+    {
+      "id": "anime-year",
+      "topic_en": "Anime Year Review",
+      "topic_zh": "動漫年度回顧",
+      "category": "anime",
+      "files": {
+        "b1": "clip-anime-year-b1.mp3",
+        "b2": "clip-anime-year-b2.mp3",
+        "c1": "clip-anime-year-c1.mp3",
+        "c2": "clip-anime-year-c2.mp3"
+      }
+    }
+  ]
+}
