@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-08",
+  "source": "ai",
+  "clips": [
+    {
+      "id": "trade-btc-quantum",
+      "category": "trading",
+      "topic_zh": "比特幣量子恐慌",
+      "topic_en": "Bitcoin Quantum Panic",
+      "text_zh": "BTC突然跌，但Satoshi wallet根本未被盗。製造可以破解BTC的quantum computer要幾十億美元，而且依家根本不存在。咁班70 IQ嘅ape係咪隨時可以靠fake news dumping？真係完全信唔過呢啲錢 lol",
+      "text_en_b1": "Still, there is no proper answer to why Bitcoin went down. No Satoshi wallet was hacked, and a quantum computer capable of breaking BTC would cost billions to make and does not exist today. How can anyone trust money when 70 IQ apes may dump on fake news?",
+      "text_en_b2": "There is still no satisfactory explanation for Bitcoin’s sudden decline. No Satoshi wallet was hacked, and a quantum computer capable of breaking Bitcoin would cost billions of dollars to develop, while none exists today. So how can anyone put their money into this market when 70-IQ apes are apparently ready to dump it on the basis of fake news? Honestly, the whole system looks like a joke, although the original poster clearly finds the situation hilarious.",
+      "text_en_c1": "There is still no satisfactory explanation for Bitcoin’s sudden decline. No Satoshi wallet was hacked, and the idea that a quantum computer capable of cracking Bitcoin is imminent is, at best, wildly misleading: such a machine would cost billions to develop and does not exist today. If markets can be manipulated by fabricated claims, how seriously should anyone treat this “money”? It would hardly inspire confidence if supposedly intelligent apes could dump their holdings whenever convenient fake news appeared.",
+      "text_en_c2": "There is still no satisfactory explanation for Bitcoin’s sudden decline. No Satoshi wallet was hacked, and the quantum computer required to break Bitcoin encryption would cost billions of dollars to build; moreover, it does not exist at present. Yet prices are evidently driven by sentiment as much as fundamentals. If people with supposedly scarce intelligence can unload their holdings on the strength of fabricated headlines, how much confidence should anyone place in this money? The spectacle is absurd, if only because the underlying technological threat remains entirely theoretical.",
+      "source_url": "https://boards.4chan.org/biz/thread/63035540",
+      "source_hint": "A /biz/ post arguing that Bitcoin’s drop is irrational."
+    },
+    {
+      "id": "trade-tsla-spacex",
+      "category": "trading",
+      "topic_zh": "Tesla SpaceX合併",
+      "topic_en": "Tesla SpaceX Merger",
+      "text_zh": "Tesla同SpaceX終於唔撈埋。傳聞係Tesla想要太高嘅premium。廢柴，一開始就知呢單union唔會咁順利。TSLA又跌？靠AI續命算啦。Musk engineering照計，financial engineering就當睇唔到",
+      "text_en_b1": "Tesla and SpaceX have terminated merger talks. Rumour has it that Tesla wanted too large a premium. I wanted the TSLA-SPCX merger to happen, but we are now further away from a futuristic gigacorp. Is it over for us, Elonbros?",
+      "text_en_b2": "Tesla and SpaceX have finally ended their merger negotiations, apparently because Tesla was demanding an excessively high premium. This was predictable, because the union was never likely to go smoothly from the beginning. The merger might have produced an even more futuristic gigacorp, so now we are moving further away from that dream. Is it over for us, Elonbros? I can only hope Musk applies the same engineering standards to the deal as he does to rockets, rather than relying on financial engineering that conveniently…",
+      "text_en_c1": "Tesla and SpaceX have finally ended their merger negotiations, reportedly because Tesla demanded an excessively large premium. I had genuinely hoped the TSLA-SPCX combination would happen, since it would have brought us closer to the futuristic megacorporation that Silicon Valley endlessly fantasises about. Instead, the deal has collapsed and the prospect is now further away than ever. So, Elonbros, is it finally over for us? Apparently, even when private companies share a CEO, their corporate objectives do not necessarily align.",
+      "text_en_c2": "Tesla and SpaceX have finally abandoned their merger discussions, apparently because Tesla demanded an excessively large premium. I had genuinely hoped the combination would happen, since a union of the two companies might have brought us closer to the futuristic megacorporation that Silicon Valley endlessly promises. Instead, the deal has drifted further out of reach, leaving TSLA investors exposed to another round of disappointment. Will Elon’s engineering genius be enough to sustain the company, or has its financial engineering finally exhausted its ability to conjure miracles? Is it over for us, Elonbros?",
+      "source_url": "https://boards.4chan.org/biz/thread/63036035",
+      "source_hint": "A /biz/ thread about Tesla and SpaceX ending merger talks."
+    },
+    {
+      "id": "civil-load-path",
+      "category": "civil/structure",
+      "topic_zh": "AI工程師末日",
+      "topic_en": "AI Engineers and QA",
+      "text_zh": "Claude而家識寫晒code，software developer仲有咩存在？將來淨係留低QA developers，坐喺度test Claude build，再叫佢改。QAchads贏晒，工程師靠AI續命lol。講真，civil engineering都要靠AI算，個場仲要人",
+      "text_en_b1": "What is the point of software developers when Claude writes all the code? We could replace them with QA developers who test every Claude build and tell it what to fix next. QAchads won and are the future of software engineering.",
+      "text_en_b2": "What is the point of software developers now that Claude can write all the code? We might eventually replace them with QA developers, whose main job would be testing every Claude build and telling it what to fix next. In that scenario, the QAchads have won, and software engineering becomes a process of supervising an extremely productive machine. Meanwhile, even civil engineering increasingly depends on AI for calculations, so although the profession is changing, people are still needed on site to check the results and…",
+      "text_en_c1": "If Claude can already write virtually all the code, what purpose do software developers ultimately serve? One possibility is that they will be replaced by QA developers, whose main function would be to test every build generated by Claude and then instruct the system precisely on what needs correcting. In that model, QAchads have won, and software engineering becomes a continuous cycle of automated production followed by human supervision. Honestly, civil engineering could follow the same pattern: let AI perform the calculations while the profession remains responsible for validating the results and managing the site.",
+      "text_en_c2": "What purpose will software developers serve once Claude can write virtually all the code? We might replace them with QA developers who test each Claude-generated build, identify whatever has gone awry, and instruct the model to correct it. In that arrangement, the QAchads would prevail, and the conventional engineer would become little more than a highly paid intermediary between an AI system and its users. The economics are difficult to dispute: if machines can shoulder implementation while humans merely adjudicate quality, who will command the labour market? Even civil engineering now relies on AI-assisted calculations, although somebody still has to inspect the site.",
+      "source_url": "https://boards.4chan.org/g/thread/110541442",
+      "source_hint": "A /g/ thread predicting QA-only software development."
+    },
+    {
+      "id": "hk-musk-monarchy",
+      "category": "hk/news",
+      "topic_zh": "Musk君主制言論",
+      "topic_en": "Musk on Monarchy",
+      "text_zh": "Elon話monarchy其實被underrated。其他地方成日拆佢、查佢，甚至要nationalize SpaceX。依家講返monarchy，感覺好似政治光譜又cap咗一下。香港咁擠又咁dirty，佢講得啱唔啱都幾諷刺",
+      "text_en_b1": "Elon said that monarchy is actually underrated. Other political threads also demanded that SpaceX be investigated, nationalized, broken up, or placed under federal control. The comments show how quickly online political arguments can become extreme.",
+      "text_en_b2": "Elon has claimed that monarchy is actually underrated, which is quite ironic given how he has been treated elsewhere. Other political threads have called for SpaceX to be investigated, nationalised, broken up, or placed under federal control. The fact that these demands appear in the same online conversation makes the comment feel like another example of the political spectrum being pushed towards an extreme. Whether his argument is convincing or not, Hong Kong’s crowded and dirty circumstances make the whole discussion particularly uncomfortable.",
+      "text_en_c1": "Elon has claimed that monarchy is, in fact, underrated. That statement is especially striking given how aggressively other political threads have demanded that SpaceX be investigated, nationalised, broken up, or placed under federal control. Rather than settling into a balanced discussion, these debates tend to swing rapidly between competing extremes, leaving little room for nuance. Whether Musk’s position is defensible is another matter, but the reaction illustrates how quickly online political arguments can escalate. As usual, the irony is not entirely accidental.",
+      "text_en_c2": "Elon has declared that monarchy is underrated, a provocative observation given how readily other political factions call for SpaceX to be investigated, nationalised, broken up, or placed under federal control. The juxtaposition is striking: while America’s political debate oscillates between corporate power and state intervention, Musk has rehabilitated a form of governance routinely dismissed as archaic. Hong Kong provides an especially uncomfortable parallel. Cramped, polluted, and administratively unclean, the city makes his romanticised argument difficult to dismiss entirely. Whether he is right matters less than the speed with which online political discourse lurches from reasoned disagreement to outright extremism.",
+      "source_url": "https://boards.4chan.org/pol/thread/547398092",
+      "source_hint": "A /pol/ thread reacting to Musk’s praise of monarchy."
+    },
+    {
+      "id": "fitness-bench-3pl",
+      "category": "mma/fitness",
+      "topic_zh": "三倍臥推神話",
+      "topic_en": "Bench Press Myth",
+      "text_zh": "有人話bench 3pl個陣有full-time job、wife同kids，唔追macros、唔跟science-based program，就係識食同舉重。仲要話升咗三年以上仍然未三倍就係白fit。肥仔信今日又叫我入gym，佢可能只係想有人夾硬貨",
+      "text_en_b1": "Some guy bench presses three times his body weight while having a full-time job, wife, and kids. He does not track macros or follow a science-based program; he just eats and lifts. If you have trained for over three years and cannot bench three times, what have you been doing?",
+      "text_en_b2": "Some guy claims he can bench press three times his body weight while maintaining a full-time job, raising a wife and children. He does not bother tracking macros or following a science-based programme; he simply eats and lifts. If you have trained for more than three years but still cannot manage three times your bodyweight, what exactly have you been doing all that time? The post calls him a fat man who only told me to enter the gym today, although he may simply have…",
+      "text_en_c1": "Some guy supposedly benches three times his body weight while maintaining a full-time job and having a wife and children. He neither tracks his macros nor follows a science-based programme; according to the claim, he simply eats and lifts. If that is accurate, people who have trained for more than three years without reaching a three-times body-weight bench press must have been doing something rather questionable. Yet another “new lifter” told me to get to the gym today, although his motive may simply have been to find someone who could help move heavy objects.",
+      "text_en_c2": "Some man bench-presses three times his body weight while maintaining a full-time job, a wife, and children. He neither tracks his macros nor follows a science-based programme; he simply eats and lifts, apparently without the obsessive apparatus surrounding modern physique culture. If you have trained diligently for more than three years and still cannot approach three times your weight, what precisely have you been doing? Naturally, this invites the counterargument that genetics, favourable proportions, or unmentioned advantages explain the feat, while the fat man urging me back into the gym may simply want a spotter for his supposedly maximal set.",
+      "source_url": "https://boards.4chan.org/fit/thread/77640693",
+      "source_hint": "A /fit/ thread mocking people who do not reach three-times bodyweight bench."
+    },
+    {
+      "id": "anime-ranma-story",
+      "category": "anime/culture",
+      "topic_zh": "亂馬漫畫回顧",
+      "topic_en": "Ranma Storytime",
+      "text_zh": "有人開thread重讀《Ranma 1/2》，配合新番一齊睇。今日先講chapter 120至121。香港有冇人記得以前每集末尾都有超長預告？成日等下一集等到廢物。新版動畫如果又拖到天荒地老，咁我寧願睇舊版",
+      "text_en_b1": "Someone started a Ranma 1/2 storytime thread alongside the new anime season. Today covers chapters 120 and 121. Anons can compare the manga and anime, or experience the story in different ways at the same time.",
+      "text_en_b2": "Someone started a Ranma 1/2 storytime thread alongside the new anime season. Today covers chapters 120 and 121. Anons can compare the manga and anime, or experience the story in different ways at the same time.",
+      "text_en_c1": "Someone started a Ranma 1/2 storytime thread alongside the new anime season. Today covers chapters 120 and 121. Anons can compare the manga and anime, or experience the story in different ways at the same time.",
+      "text_en_c2": "Someone started a Ranma 1/2 storytime thread alongside the new anime season. Today covers chapters 120 and 121. Anons can compare the manga and anime, or experience the story in different ways at the same time.",
+      "source_url": "https://boards.4chan.org/a/thread/292653677",
+      "source_hint": "An /a/ thread reading chapters 120–121 of Ranma 1/2."
+    },
+    {
+      "id": "culture-anime-year",
+      "category": "anime/culture",
+      "topic_zh": "年度動漫回顧",
+      "topic_en": "Anime Year Review",
+      "text_zh": "今年anime同manga有咩大事？/a/有冇最難忘嘅thread？感覺新品唔係 Gundam 00就係Demon Slayer，Attack on Titan就係objectively better lol。等有人整理番 idént，最好埋埋Gundam迷架式",
+      "text_en_b1": "What has happened this year for anime and manga, and for /a/? Are there any big announcements or memorable threads? One anons asks for a yearly summary, including standout anime, manga, and memorable discussions.",
+      "text_en_b2": "What has happened this year in anime and manga, particularly for the /a/ board? Are there any major announcements, standout releases, or memorable discussion threads worth remembering? One anonymous user has asked for a comprehensive yearly summary covering the best anime and manga, along with a compilation of the Gundam fan community’s finest contributions. Although newcomers may dominate the scene with titles such as Gundam 00 or Demon Slayer, plenty of posters still insist that Attack on Titan is objectively better, which neatly captures the…",
+      "text_en_c1": "What has happened this year, both in anime and manga and on /a/ itself? Have there been major announcements, particularly memorable threads that deserve to be remembered beyond their moment? The standout releases seem to have been either Gundam 00 or Demon Slayer, although Attack on Titan remains objectively better, naturally. Ideally, someone should compile a definitive annual summary that gathers the most significant series, manga, and discussions in one place. Although, judging by Gundam fans’ usual behaviour, organising the list may prove to be the most contentious part of the entire project.",
+      "text_en_c2": "What major events have unfolded this year in anime and manga, and what has been happening here on /a/? Were there noteworthy announcements, unexpected controversies, or threads that deserve to be remembered? One anonymous user has requested a comprehensive annual summary covering the standout series, manga, and discussions. The current consensus seems to be that recent titles belong either to the Gundam 00 or Demon Slayer orbit, although Attack on Titan remains objectively superior, whether one judges the franchise by its narrative ambition, cultural influence, or the sheer quality of its animation. A properly organised retrospective would be most welcome, preferably complete with the obligatory Gundam fan in tow.",
+      "source_url": "https://boards.4chan.org/a/thread/292650808",
+      "source_hint": "An /a/ request for the year’s biggest anime and manga highlights."
+    }
+  ]
+}

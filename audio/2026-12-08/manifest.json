@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-08",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "trade-btc-quantum",
+      "topic_en": "Bitcoin Quantum Panic",
+      "topic_zh": "比特幣量子恐慌",
+      "category": "trading",
+      "files": {
+        "b1": "clip-trade-btc-quantum-b1.mp3",
+        "b2": "clip-trade-btc-quantum-b2.mp3",
+        "c1": "clip-trade-btc-quantum-c1.mp3",
+        "c2": "clip-trade-btc-quantum-c2.mp3"
+      }
+    },
+    {
+      "id": "trade-tsla-spacex",
+      "topic_en": "Tesla SpaceX Merger",
+      "topic_zh": "Tesla SpaceX合併",
+      "category": "trading",
+      "files": {
+        "b1": "clip-trade-tsla-spacex-b1.mp3",
+        "b2": "clip-trade-tsla-spacex-b2.mp3",
+        "c1": "clip-trade-tsla-spacex-c1.mp3",
+        "c2": "clip-trade-tsla-spacex-c2.mp3"
+      }
+    },
+    {
+      "id": "civil-load-path",
+      "topic_en": "AI Engineers and QA",
+      "topic_zh": "AI工程師末日",
+      "category": "civil/structure",
+      "files": {
+        "b1": "clip-civil-load-path-b1.mp3",
+        "b2": "clip-civil-load-path-b2.mp3",
+        "c1": "clip-civil-load-path-c1.mp3",
+        "c2": "clip-civil-load-path-c2.mp3"
+      }
+    },
+    {
+      "id": "hk-musk-monarchy",
+      "topic_en": "Musk on Monarchy",
+      "topic_zh": "Musk君主制言論",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-hk-musk-monarchy-b1.mp3",
+        "b2": "clip-hk-musk-monarchy-b2.mp3",
+        "c1": "clip-hk-musk-monarchy-c1.mp3",
+        "c2": "clip-hk-musk-monarchy-c2.mp3"
+      }
+    },
+    {
+      "id": "fitness-bench-3pl",
+      "topic_en": "Bench Press Myth",
+      "topic_zh": "三倍臥推神話",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-fitness-bench-3pl-b1.mp3",
+        "b2": "clip-fitness-bench-3pl-b2.mp3",
+        "c1": "clip-fitness-bench-3pl-c1.mp3",
+        "c2": "clip-fitness-bench-3pl-c2.mp3"
+      }
+    },
+    {
+      "id": "anime-ranma-story",
+      "topic_en": "Ranma Storytime",
+      "topic_zh": "亂馬漫畫回顧",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-anime-ranma-story-b1.mp3",
+        "b2": "clip-anime-ranma-story-b2.mp3",
+        "c1": "clip-anime-ranma-story-c1.mp3",
+        "c2": "clip-anime-ranma-story-c2.mp3"
+      }
+    },
+    {
+      "id": "culture-anime-year",
+      "topic_en": "Anime Year Review",
+      "topic_zh": "年度動漫回顧",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-culture-anime-year-b1.mp3",
+        "b2": "clip-culture-anime-year-b2.mp3",
+        "c1": "clip-culture-anime-year-c1.mp3",
+        "c2": "clip-culture-anime-year-c2.mp3"
+      }
+    }
+  ]
+}

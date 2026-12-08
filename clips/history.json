@@ -1,6 +1,103 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "days": [
+    {
+      "date": "2026-12-08",
+      "source": "ai",
+      "clips": [
+        {
+          "id": "trade-btc-quantum",
+          "category": "trading",
+          "topic_zh": "比特幣量子恐慌",
+          "topic_en": "Bitcoin Quantum Panic",
+          "text_zh": "BTC突然跌，但Satoshi wallet根本未被盗。製造可以破解BTC的quantum computer要幾十億美元，而且依家根本不存在。咁班70 IQ嘅ape係咪隨時可以靠fake news dumping？真係完全信唔過呢啲錢 lol",
+          "text_en_b1": "Still, there is no proper answer to why Bitcoin went down. No Satoshi wallet was hacked, and a quantum computer capable of breaking BTC would cost billions to make and does not exist today. How can anyone trust money when 70 IQ apes may dump on fake news?",
+          "text_en_b2": "There is still no satisfactory explanation for Bitcoin’s sudden decline. No Satoshi wallet was hacked, and a quantum computer capable of breaking Bitcoin would cost billions of dollars to develop, while none exists today. So how can anyone put their money into this market when 70-IQ apes are apparently ready to dump it on the basis of fake news? Honestly, the whole system looks like a joke, although the original poster clearly finds the situation hilarious.",
+          "text_en_c1": "There is still no satisfactory explanation for Bitcoin’s sudden decline. No Satoshi wallet was hacked, and the idea that a quantum computer capable of cracking Bitcoin is imminent is, at best, wildly misleading: such a machine would cost billions to develop and does not exist today. If markets can be manipulated by fabricated claims, how seriously should anyone treat this “money”? It would hardly inspire confidence if supposedly intelligent apes could dump their holdings whenever convenient fake news appeared.",
+          "text_en_c2": "There is still no satisfactory explanation for Bitcoin’s sudden decline. No Satoshi wallet was hacked, and the quantum computer required to break Bitcoin encryption would cost billions of dollars to build; moreover, it does not exist at present. Yet prices are evidently driven by sentiment as much as fundamentals. If people with supposedly scarce intelligence can unload their holdings on the strength of fabricated headlines, how much confidence should anyone place in this money? The spectacle is absurd, if only because the underlying technological threat remains entirely theoretical.",
+          "source_url": "https://boards.4chan.org/biz/thread/63035540",
+          "source_hint": "A /biz/ post arguing that Bitcoin’s drop is irrational."
+        },
+        {
+          "id": "trade-tsla-spacex",
+          "category": "trading",
+          "topic_zh": "Tesla SpaceX合併",
+          "topic_en": "Tesla SpaceX Merger",
+          "text_zh": "Tesla同SpaceX終於唔撈埋。傳聞係Tesla想要太高嘅premium。廢柴，一開始就知呢單union唔會咁順利。TSLA又跌？靠AI續命算啦。Musk engineering照計，financial engineering就當睇唔到",
+          "text_en_b1": "Tesla and SpaceX have terminated merger talks. Rumour has it that Tesla wanted too large a premium. I wanted the TSLA-SPCX merger to happen, but we are now further away from a futuristic gigacorp. Is it over for us, Elonbros?",
+          "text_en_b2": "Tesla and SpaceX have finally ended their merger negotiations, apparently because Tesla was demanding an excessively high premium. This was predictable, because the union was never likely to go smoothly from the beginning. The merger might have produced an even more futuristic gigacorp, so now we are moving further away from that dream. Is it over for us, Elonbros? I can only hope Musk applies the same engineering standards to the deal as he does to rockets, rather than relying on financial engineering that conveniently…",
+          "text_en_c1": "Tesla and SpaceX have finally ended their merger negotiations, reportedly because Tesla demanded an excessively large premium. I had genuinely hoped the TSLA-SPCX combination would happen, since it would have brought us closer to the futuristic megacorporation that Silicon Valley endlessly fantasises about. Instead, the deal has collapsed and the prospect is now further away than ever. So, Elonbros, is it finally over for us? Apparently, even when private companies share a CEO, their corporate objectives do not necessarily align.",
+          "text_en_c2": "Tesla and SpaceX have finally abandoned their merger discussions, apparently because Tesla demanded an excessively large premium. I had genuinely hoped the combination would happen, since a union of the two companies might have brought us closer to the futuristic megacorporation that Silicon Valley endlessly promises. Instead, the deal has drifted further out of reach, leaving TSLA investors exposed to another round of disappointment. Will Elon’s engineering genius be enough to sustain the company, or has its financial engineering finally exhausted its ability to conjure miracles? Is it over for us, Elonbros?",
+          "source_url": "https://boards.4chan.org/biz/thread/63036035",
+          "source_hint": "A /biz/ thread about Tesla and SpaceX ending merger talks."
+        },
+        {
+          "id": "civil-load-path",
+          "category": "civil/structure",
+          "topic_zh": "AI工程師末日",
+          "topic_en": "AI Engineers and QA",
+          "text_zh": "Claude而家識寫晒code，software developer仲有咩存在？將來淨係留低QA developers，坐喺度test Claude build，再叫佢改。QAchads贏晒，工程師靠AI續命lol。講真，civil engineering都要靠AI算，個場仲要人",
+          "text_en_b1": "What is the point of software developers when Claude writes all the code? We could replace them with QA developers who test every Claude build and tell it what to fix next. QAchads won and are the future of software engineering.",
+          "text_en_b2": "What is the point of software developers now that Claude can write all the code? We might eventually replace them with QA developers, whose main job would be testing every Claude build and telling it what to fix next. In that scenario, the QAchads have won, and software engineering becomes a process of supervising an extremely productive machine. Meanwhile, even civil engineering increasingly depends on AI for calculations, so although the profession is changing, people are still needed on site to check the results and…",
+          "text_en_c1": "If Claude can already write virtually all the code, what purpose do software developers ultimately serve? One possibility is that they will be replaced by QA developers, whose main function would be to test every build generated by Claude and then instruct the system precisely on what needs correcting. In that model, QAchads have won, and software engineering becomes a continuous cycle of automated production followed by human supervision. Honestly, civil engineering could follow the same pattern: let AI perform the calculations while the profession remains responsible for validating the results and managing the site.",
+          "text_en_c2": "What purpose will software developers serve once Claude can write virtually all the code? We might replace them with QA developers who test each Claude-generated build, identify whatever has gone awry, and instruct the model to correct it. In that arrangement, the QAchads would prevail, and the conventional engineer would become little more than a highly paid intermediary between an AI system and its users. The economics are difficult to dispute: if machines can shoulder implementation while humans merely adjudicate quality, who will command the labour market? Even civil engineering now relies on AI-assisted calculations, although somebody still has to inspect the site.",
+          "source_url": "https://boards.4chan.org/g/thread/110541442",
+          "source_hint": "A /g/ thread predicting QA-only software development."
+        },
+        {
+          "id": "hk-musk-monarchy",
+          "category": "hk/news",
+          "topic_zh": "Musk君主制言論",
+          "topic_en": "Musk on Monarchy",
+          "text_zh": "Elon話monarchy其實被underrated。其他地方成日拆佢、查佢，甚至要nationalize SpaceX。依家講返monarchy，感覺好似政治光譜又cap咗一下。香港咁擠又咁dirty，佢講得啱唔啱都幾諷刺",
+          "text_en_b1": "Elon said that monarchy is actually underrated. Other political threads also demanded that SpaceX be investigated, nationalized, broken up, or placed under federal control. The comments show how quickly online political arguments can become extreme.",
+          "text_en_b2": "Elon has claimed that monarchy is actually underrated, which is quite ironic given how he has been treated elsewhere. Other political threads have called for SpaceX to be investigated, nationalised, broken up, or placed under federal control. The fact that these demands appear in the same online conversation makes the comment feel like another example of the political spectrum being pushed towards an extreme. Whether his argument is convincing or not, Hong Kong’s crowded and dirty circumstances make the whole discussion particularly uncomfortable.",
+          "text_en_c1": "Elon has claimed that monarchy is, in fact, underrated. That statement is especially striking given how aggressively other political threads have demanded that SpaceX be investigated, nationalised, broken up, or placed under federal control. Rather than settling into a balanced discussion, these debates tend to swing rapidly between competing extremes, leaving little room for nuance. Whether Musk’s position is defensible is another matter, but the reaction illustrates how quickly online political arguments can escalate. As usual, the irony is not entirely accidental.",
+          "text_en_c2": "Elon has declared that monarchy is underrated, a provocative observation given how readily other political factions call for SpaceX to be investigated, nationalised, broken up, or placed under federal control. The juxtaposition is striking: while America’s political debate oscillates between corporate power and state intervention, Musk has rehabilitated a form of governance routinely dismissed as archaic. Hong Kong provides an especially uncomfortable parallel. Cramped, polluted, and administratively unclean, the city makes his romanticised argument difficult to dismiss entirely. Whether he is right matters less than the speed with which online political discourse lurches from reasoned disagreement to outright extremism.",
+          "source_url": "https://boards.4chan.org/pol/thread/547398092",
+          "source_hint": "A /pol/ thread reacting to Musk’s praise of monarchy."
+        },
+        {
+          "id": "fitness-bench-3pl",
+          "category": "mma/fitness",
+          "topic_zh": "三倍臥推神話",
+          "topic_en": "Bench Press Myth",
+          "text_zh": "有人話bench 3pl個陣有full-time job、wife同kids，唔追macros、唔跟science-based program，就係識食同舉重。仲要話升咗三年以上仍然未三倍就係白fit。肥仔信今日又叫我入gym，佢可能只係想有人夾硬貨",
+          "text_en_b1": "Some guy bench presses three times his body weight while having a full-time job, wife, and kids. He does not track macros or follow a science-based program; he just eats and lifts. If you have trained for over three years and cannot bench three times, what have you been doing?",
+          "text_en_b2": "Some guy claims he can bench press three times his body weight while maintaining a full-time job, raising a wife and children. He does not bother tracking macros or following a science-based programme; he simply eats and lifts. If you have trained for more than three years but still cannot manage three times your bodyweight, what exactly have you been doing all that time? The post calls him a fat man who only told me to enter the gym today, although he may simply have…",
+          "text_en_c1": "Some guy supposedly benches three times his body weight while maintaining a full-time job and having a wife and children. He neither tracks his macros nor follows a science-based programme; according to the claim, he simply eats and lifts. If that is accurate, people who have trained for more than three years without reaching a three-times body-weight bench press must have been doing something rather questionable. Yet another “new lifter” told me to get to the gym today, although his motive may simply have been to find someone who could help move heavy objects.",
+          "text_en_c2": "Some man bench-presses three times his body weight while maintaining a full-time job, a wife, and children. He neither tracks his macros nor follows a science-based programme; he simply eats and lifts, apparently without the obsessive apparatus surrounding modern physique culture. If you have trained diligently for more than three years and still cannot approach three times your weight, what precisely have you been doing? Naturally, this invites the counterargument that genetics, favourable proportions, or unmentioned advantages explain the feat, while the fat man urging me back into the gym may simply want a spotter for his supposedly maximal set.",
+          "source_url": "https://boards.4chan.org/fit/thread/77640693",
+          "source_hint": "A /fit/ thread mocking people who do not reach three-times bodyweight bench."
+        },
+        {
+          "id": "anime-ranma-story",
+          "category": "anime/culture",
+          "topic_zh": "亂馬漫畫回顧",
+          "topic_en": "Ranma Storytime",
+          "text_zh": "有人開thread重讀《Ranma 1/2》，配合新番一齊睇。今日先講chapter 120至121。香港有冇人記得以前每集末尾都有超長預告？成日等下一集等到廢物。新版動畫如果又拖到天荒地老，咁我寧願睇舊版",
+          "text_en_b1": "Someone started a Ranma 1/2 storytime thread alongside the new anime season. Today covers chapters 120 and 121. Anons can compare the manga and anime, or experience the story in different ways at the same time.",
+          "text_en_b2": "Someone started a Ranma 1/2 storytime thread alongside the new anime season. Today covers chapters 120 and 121. Anons can compare the manga and anime, or experience the story in different ways at the same time.",
+          "text_en_c1": "Someone started a Ranma 1/2 storytime thread alongside the new anime season. Today covers chapters 120 and 121. Anons can compare the manga and anime, or experience the story in different ways at the same time.",
+          "text_en_c2": "Someone started a Ranma 1/2 storytime thread alongside the new anime season. Today covers chapters 120 and 121. Anons can compare the manga and anime, or experience the story in different ways at the same time.",
+          "source_url": "https://boards.4chan.org/a/thread/292653677",
+          "source_hint": "An /a/ thread reading chapters 120–121 of Ranma 1/2."
+        },
+        {
+          "id": "culture-anime-year",
+          "category": "anime/culture",
+          "topic_zh": "年度動漫回顧",
+          "topic_en": "Anime Year Review",
+          "text_zh": "今年anime同manga有咩大事？/a/有冇最難忘嘅thread？感覺新品唔係 Gundam 00就係Demon Slayer，Attack on Titan就係objectively better lol。等有人整理番 idént，最好埋埋Gundam迷架式",
+          "text_en_b1": "What has happened this year for anime and manga, and for /a/? Are there any big announcements or memorable threads? One anons asks for a yearly summary, including standout anime, manga, and memorable discussions.",
+          "text_en_b2": "What has happened this year in anime and manga, particularly for the /a/ board? Are there any major announcements, standout releases, or memorable discussion threads worth remembering? One anonymous user has asked for a comprehensive yearly summary covering the best anime and manga, along with a compilation of the Gundam fan community’s finest contributions. Although newcomers may dominate the scene with titles such as Gundam 00 or Demon Slayer, plenty of posters still insist that Attack on Titan is objectively better, which neatly captures the…",
+          "text_en_c1": "What has happened this year, both in anime and manga and on /a/ itself? Have there been major announcements, particularly memorable threads that deserve to be remembered beyond their moment? The standout releases seem to have been either Gundam 00 or Demon Slayer, although Attack on Titan remains objectively better, naturally. Ideally, someone should compile a definitive annual summary that gathers the most significant series, manga, and discussions in one place. Although, judging by Gundam fans’ usual behaviour, organising the list may prove to be the most contentious part of the entire project.",
+          "text_en_c2": "What major events have unfolded this year in anime and manga, and what has been happening here on /a/? Were there noteworthy announcements, unexpected controversies, or threads that deserve to be remembered? One anonymous user has requested a comprehensive annual summary covering the standout series, manga, and discussions. The current consensus seems to be that recent titles belong either to the Gundam 00 or Demon Slayer orbit, although Attack on Titan remains objectively superior, whether one judges the franchise by its narrative ambition, cultural influence, or the sheer quality of its animation. A properly organised retrospective would be most welcome, preferably complete with the obligatory Gundam fan in tow.",
+          "source_url": "https://boards.4chan.org/a/thread/292650808",
+          "source_hint": "An /a/ request for the year’s biggest anime and manga highlights."
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "source": "ai",
@@ -4291,103 +4388,6 @@
           "text_en_c2": "Yuru Camp Rewatch has finally reached the concluding arc of season one: Campmas! Episodes eleven and twelve finally bring the Yurus together for a proper camping trip. For Rin, this is her first genuine experience of group camping; for Ena, it is her very first camping excursion of any kind. After the usual itinerary-driven chaos, excessive food, and tightly packed schedule, this instalment offers a welcome change of pace. Sit back, relax, and enjoy the proceedings, yurubros.",
           "source_url": "https://boards.4chan.org/a/thread/291783194",
           "source_hint": "The poster is rewatching Yuru Camp and reaches the Campmas episodes."
-        }
-      ]
-    },
-    {
-      "date": "2026-10-24",
-      "source": "ai",
-      "clips": [
-        {
-          "id": "biz-gold-2026",
-          "category": "trading",
-          "topic_zh": "金銀期貨預言",
-          "topic_en": "Gold Bottom Forecast",
-          "text_zh": "Retard fatigue。我係從未來穿越返嚟。呢度就係 gold 嘅底。10月31日，Trump 同 Benny 會轟炸嗰個島。Iran war 完咗，oil 會返去 $50，gold 同 silver 會由 2027年1月31日開始升。截圖保存。",
-          "text_en_b1": "Retard fatigue. I am a time traveler from the future. This is the bottom for gold. On October 31, Trump and Benny will bomb the island. The Iran war will end, oil will go back to $50, and gold and silver will start shooting up on January 31, 2027. Screenshot this.",
-          "text_en_b2": "Retard fatigue. I am a time traveller from the future, and this is where gold bottoms out. On October 31, Trump and Benny will bomb the island. Once the Iran war is over, oil will drop back to $50, while gold and silver will start shooting up from January 31, 2027. Take a screenshot and save it, because apparently I will not be around to prove it.",
-          "text_en_c1": "Retard fatigue. I have travelled back from the future, so save this screenshot before the evidence disappears. This is where gold bottoms out. On October 31, Trump and Benny will bomb the island, bringing the Iran war to an end and sending oil back to $50. Once that happens, gold and silver will begin their sharp ascent on January 31, 2027. If the timeline is accurate, the strongest buying opportunity is still ahead of us.",
-          "text_en_c2": "Retard fatigue. I have travelled back from the future to tell you that this is where gold bottoms out. On October 31, Trump and Benny will bomb the island; once the Iran war is over, oil will retreat to $50, and both gold and silver will begin their steep ascent on January 31, 2027. Save the screenshot now, because hindsight will make this prediction look disturbingly prescient. For once, the madman with a time machine may genuinely have seen beyond the current chart.",
-          "source_url": "https://boards.4chan.org/biz/thread/62811230",
-          "source_hint": "A biz post predicts the gold bottom, oil reversal, and a January 2027 precious-metals rally."
-        },
-        {
-          "id": "biz-watch-doge",
-          "category": "trading",
-          "topic_zh": "狗幣青蛙末日",
-          "topic_en": "Cartoon Frog Warning",
-          "text_zh": "你哋阻止唔到隻 cartoon frog。呢隻嘢遲早會摧毀 Dogecoin。靠，市場又畀我哋上一課。",
-          "text_en_b1": "You cannot stop the cartoon frog. This shit is going to destroy Dogecoin one day. The meme coin can keep pumping for months, but the poster is warning that its market may finally collapse. Nobody appears able to control the cartoon frog now.",
-          "text_en_b2": "You cannot stop the cartoon frog, and this shit is inevitably going to destroy Dogecoin one day. The meme coin may keep pumping for months, but the poster is basically warning that the market could finally collapse once nobody is able to control the cartoon frog. Markets have taught us this lesson before, although most of us clearly did not pay attention the first time around.",
-          "text_en_c1": "You cannot stop the cartoon frog, and sooner or later, it will destroy Dogecoin. The meme coin may keep pumping for months, but the poster warns that its market could eventually collapse. Apparently, nobody is capable of controlling the frog now; whatever momentum it has remains entirely in its own hands. It is another humbling lesson from the market: when a joke becomes an asset class, rational safeguards tend to vanish, and the people who understand that fact may be sitting on the exit.",
-          "text_en_c2": "You cannot stop the cartoon frog. This creation will, sooner or later, destroy Dogecoin. The meme coin may continue pumping for months while retail traders chase another absurd rally, but the poster is warning that its market could ultimately collapse once the joke loses its momentum. Nobody appears able to rein in the frog now; it has escaped every reasonable measure of control. As usual, the market seems determined to reward speculation until the consequences arrive, whereupon everyone will act as though the disaster had never been foreseeable.",
-          "source_url": "https://boards.4chan.org/biz/thread/62810429",
-          "source_hint": "A biz post warns that the cartoon-frog meme could eventually destroy Dogecoin."
-        },
-        {
-          "id": "civ-starlink-ukraine",
-          "category": "civil/structure",
-          "topic_zh": "星鏈軍用限制",
-          "topic_en": "Starlink Military Limits",
-          "text_zh": "Ukraine 嗰邊講，軍用 Starlink connection 仲有速度限制。Trump 就話 Elon Musk 已经解除限制，改善無人機能力。即係 infrastructure 就算再猛，都要睇 compliance。",
-          "text_en_b1": "Ukrainian President Volodymyr Zelenskyy said his country is still dealing with limits on its military-grade Starlink connection. This came one day after President Donald Trump claimed SpaceX chief Elon Musk ended speed caps affecting Ukraine's drone capabilities. Even advanced infrastructure depends on rules and access limits.",
-          "text_en_b2": "Ukrainian President Volodymyr Zelenskyy said that Ukraine is still dealing with speed limits on its military-grade Starlink connection. This came just one day after President Donald Trump claimed that SpaceX chief Elon Musk had lifted the caps affecting Ukraine's drone capabilities. Even cutting-edge infrastructure is useless if access depends entirely on compliance, since rules and restrictions can undo years of technical progress overnight.",
-          "text_en_c1": "Ukrainian President Volodymyr Zelenskyy said that Ukraine is still constrained by speed limits on its military-grade Starlink connection. His remarks came one day after President Donald Trump claimed that SpaceX chief Elon Musk had removed the caps affecting Ukraine’s drone capabilities. Even if the infrastructure is exceptionally powerful, it cannot operate independently of authorisation, compliance, and access restrictions. Advanced technology therefore remains only as useful as the political conditions in which it is deployed.",
-          "text_en_c2": "Ukrainian President Volodymyr Zelenskyy has said that Ukraine remains constrained by limits on its military-grade Starlink connection, a significant admission given how heavily the system is expected to support the war effort. The statement came one day after Donald Trump claimed that SpaceX chief Elon Musk had removed the speed caps affecting Ukraine’s drone capabilities. Musk himself had reportedly refused to activate Starlink for an offensive operation, citing company policy. Even ostensibly advanced infrastructure cannot transcend compliance rules, political boundaries, or the conditions governing access.",
-          "source_url": "https://boards.4chan.org/pol/thread/544827341",
-          "source_hint": "A post about Ukraine's military Starlink limits and Trump's claim that Elon Musk removed the speed caps."
-        },
-        {
-          "id": "ai-aging-cells",
-          "category": "tech/ai",
-          "topic_zh": "AI逆轉衰老",
-          "topic_en": "AI Reverses Aging",
-          "text_zh": "IT'S HAPPENING!!! Scientists 用 AI 逆轉 human cells 60年嘅 aging。靠，如果真係得，engineering 工作可能先俾 AI 食晒。",
-          "text_en_b1": "IT'S HAPPENING! Scientists have reversed 60 years of aging in human cells, according to the linked report. The post attributes the development to AI. The result is being presented as a major scientific breakthrough, although the short announcement does not explain the method.",
-          "text_en_b2": "IT'S HAPPENING! According to the linked report, scientists have used AI to reverse 60 years of ageing in human cells. The post attributes this development entirely to artificial intelligence and presents it as a major scientific breakthrough. Although the short announcement gives no details about the actual method, the implication is enormous: if this genuinely works, engineering and other knowledge-based jobs could be the first ones eaten up by AI.",
-          "text_en_c1": "IT’S HAPPENING! According to the linked report, scientists have used artificial intelligence to reverse 60 years of aging in human cells, and the announcement is being presented as a major scientific breakthrough. If the findings hold up under scrutiny, the implications could extend far beyond laboratory research. The short post, however, does not explain the method, the stage of experimentation, or whether the results have been replicated. Consequently, the claim is remarkable, but it should not yet be mistaken for a clinically proven treatment.",
-          "text_en_c2": "IT’S HAPPENING! Scientists have reportedly reversed 60 years of ageing in human cells, according to the linked report, and the post attributes this potentially transformative development to artificial intelligence. The announcement is being presented as a major scientific breakthrough, though the brief item does not identify the method, name the researchers, or explain what precisely was reversed. It also offers no caveats about the distance between laboratory findings and a practical treatment. Nevertheless, if the results hold up, the implications could be considerable, although one should not confuse a striking headline with settled science.",
-          "source_url": "https://boards.4chan.org/g/thread/110129280",
-          "source_hint": "A tech post links a report claiming AI reversed 60 years of aging in human cells."
-        },
-        {
-          "id": "hk-starlink-drones",
-          "category": "hk/news",
-          "topic_zh": "星鏈無人機爭議",
-          "topic_en": "Starlink Drone Dispute",
-          "text_zh": "人哋話唔好用 Starlink 發動 drone attacks，佢唔係俾呢啲用途。應該用 Starshield。之後又話 Starlink 造成問題，所以要 throttle。成件事好似 missile load path 咁，過咗某一條線就唔再照計。",
-          "text_en_b1": "The post quotes a warning not to use Starlink for drone attacks because it is not designed for that purpose. It says customers were instructed to use Starshield instead. Their Starlink service was then throttled because it was causing problems, leading to another dispute over Elon Musk.",
-          "text_en_b2": "The post quotes a warning not to use Starlink for drone attacks, because the service simply was not designed for that purpose. Instead, customers were instructed to use Starshield. Their Starlink service was then throttled after it was blamed for causing problems, which sparked another dispute involving Elon Musk. The whole situation resembles a missile load path: once you cross a certain line, the original agreement no longer seems to apply.",
-          "text_en_c1": "The post quotes a warning that Starlink should not be used to launch drone attacks because the service was not designed for that purpose; customers were instead instructed to use Starshield. Their ordinary Starlink service was subsequently throttled after it was said to be causing problems, triggering another dispute involving Elon Musk. The episode resembles a missile load path: once a system crosses a defined threshold, the rules that ordinarily govern its use no longer apply in quite the same way.",
-          "text_en_c2": "The post quotes a warning that Starlink should not be used to conduct drone attacks, because the service was never designed for that purpose; customers were instead instructed to use Starshield. Their regular Starlink service was subsequently throttled after it was said to be causing problems, precipitating yet another dispute involving Elon Musk. The episode bears a resemblance to a missile load path: once the operator crosses a defined threshold, previous assurances and commercial arrangements cease to apply. Connectivity that seems unremarkable in ordinary use can instantly become politically sensitive when it enables warfare.",
-          "source_url": "https://boards.4chan.org/pol/thread/544829240",
-          "source_hint": "A post discusses Starlink restrictions for drone use, Starshield, throttling, and another Elon controversy."
-        },
-        {
-          "id": "fit-beginner-lifting",
-          "category": "mma/fitness",
-          "topic_zh": "新手舉鐵白丸",
-          "topic_en": "Beginner Lifting Advice",
-          "text_zh": "Whitepill thread。任何人都可以開始 lifting，唔需要 prior sports experience。六個月內可以逃出 skinnyfat mode。開始 programming 好容易，咩都 work。Diet 就食多啲 protein，少 fast food、candy 同 soda。",
-          "text_en_b1": "Whitepill Thread. Hot cocoa is the best pre-workout edition. Anyone can start lifting, and you do not need any prior sports experience. You can escape skinnyfat mode in less than six months. It takes less than one year for people to notice that you lift. Beginner programming is easy, and everything works.",
-          "text_en_b2": "Whitepill Thread, hot cocoa edition, because it is the best pre-workout. Anyone can start lifting, and you do not need any prior sports experience whatsoever. You can escape skinnyfat mode in less than six months, although most people need nearly a year before others actually notice that you lift. Beginner programming is easy, and almost everything works. On the diet side, eat more protein while cutting back on fast food, candy and soda.",
-          "text_en_c1": "Whitepill Thread. Hot cocoa is the best pre-workout edition. Anyone can begin lifting; no prior sporting experience is required. With consistent training, you can escape skinnyfat mode in under six months, although it may take nearly a year for other people to notice that you lift. Beginner programming is straightforward, and most exercises work at first. You should also eat more protein while reducing your intake of fast food, candy, and soda. Progress is less mysterious when the plan is simple enough to follow.",
-          "text_en_c2": "Whitepill Thread, in its hot-cocoa pre-workout edition. Anybody can begin lifting; no prior sporting experience is required, and the initial programme is deliberately simple enough that everything works. With consistent training, you can escape skinnyfat mode in under six months, while it typically takes less than a year for other people to notice that you lift. Progress will not be linear, but the basic principle is straightforward: train regularly, eat more protein, and cut back on fast food, candy, and soda. The routine may intimidate beginners, yet beginning is considerably easier than remaining untouched.",
-          "source_url": "https://boards.4chan.org/fit/thread/77568714",
-          "source_hint": "A beginner-focused whitepill post argues that lifting, programming, and simple diet changes are enough."
-        },
-        {
-          "id": "anime-yani-neko",
-          "category": "anime/culture",
-          "topic_zh": "烟猫第二季爆煲",
-          "topic_en": "Chainsmoker Cat Cancelled",
-          "text_zh": "Yani Neko Chainsmoker Cat 冇第二季啦。Industry insider 話 popular anime 唔會出 Nyowarida。靠，咁似我又追開一部冇 ending 嘅作品。",
-          "text_en_b1": "Yani Neko, also known as Chainsmoker Cat, will not receive a second season, according to an industry insider. The popular anime was expected to continue with Nyowarida. This comes from a Japanese animation discussion board.",
-          "text_en_b2": "Yani Neko, also known as Chainsmoker Cat, is not getting a second season, according to an industry insider. The popular anime was widely expected to continue with Nyowarida, so this news has apparently upset plenty of fans. The rumour comes from a Japanese animation discussion board, which is not exactly the most reliable source in the world. Still, it feels like another series I followed without ever getting an ending.",
-          "text_en_c1": "Yani Neko, also known as Chainsmoker Cat, will not receive a second season, according to an industry insider. The popular anime had been expected to continue with Nyowarida, making its cancellation all the more disappointing for committed fans. The news originated on a Japanese animation discussion board, where it appears to have prompted a broader reaction. It feels strangely familiar, as though viewers are once again being asked to invest emotionally in a series that never receives the ending it deserves.",
-          "text_en_c2": "Yani Neko, also known as Chainsmoker Cat, will not receive a second season, according to an industry insider cited in the discussion. The popular anime was widely expected to continue with Nyowarida, making the announcement a particularly bruising disappointment for committed fans. The information appears to have originated on a Japanese animation discussion board, where it was presented with the confidence that usually accompanies leaks rather than an official studio confirmation. Somehow, this means another beloved work may end without the closure its audience deserves, because even the most durable franchises cannot always survive the business behind them.",
-          "source_url": "https://boards.4chan.org/a/thread/291765358",
-          "source_hint": "An anime post says Chainsmoker Cat will not receive a second season."
         }
       ]
     }
