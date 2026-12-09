@@ -4,21 +4,21 @@
   "model": "speech-02-hd",
   "clips": [
     {
-      "id": "btc-dump-thread",
-      "topic_en": "Why Bitcoin Dumped",
-      "topic_zh": "比特幣跌因",
+      "id": "btc-trust",
+      "topic_en": "Bitcoin Trust Crisis",
+      "topic_zh": "比特幣信任危機",
       "category": "trading",
       "files": {
-        "b1": "clip-btc-dump-thread-b1.mp3",
-        "b2": "clip-btc-dump-thread-b2.mp3",
-        "c1": "clip-btc-dump-thread-c1.mp3",
+        "b1": "clip-btc-trust-b1.mp3",
+        "b2": null,
+        "c1": null,
         "c2": null
       }
     },
     {
-      "id": "tesla-spacex-merge",
-      "topic_en": "Tesla-SpaceX Merger Talks",
-      "topic_zh": "Tesla合併風波",
+      "id": "musk-ai-bust",
+      "topic_en": "AI Boom Risks",
+      "topic_zh": "AI泡沫質疑",
       "category": "trading",
       "files": {
         "b1": null,
@@ -28,9 +28,9 @@
       }
     },
     {
-      "id": "nvidia-investigation",
-      "topic_en": "Nvidia GPU Investigation",
-      "topic_zh": "Nvidia醜聞",
+      "id": "nvidia-smuggling",
+      "topic_en": "Nvidia GPU Probe",
+      "topic_zh": "晶片走私調查",
       "category": "tech/ai",
       "files": {
         "b1": null,
@@ -41,7 +41,7 @@
     },
     {
       "id": "encryption-analog",
-      "topic_en": "Encryption Breaking Warning",
+      "topic_en": "Encryption Warning",
       "topic_zh": "加密崩潰預言",
       "category": "hk/news",
       "files": {
@@ -52,9 +52,9 @@
       }
     },
     {
-      "id": "gym-fat-cycle",
-      "topic_en": "Gym Closed, Still Fat",
-      "topic_zh": "健身停館自白",
+      "id": "gym-cut",
+      "topic_en": "Gym Closure Cut",
+      "topic_zh": "停操必須減脂",
       "category": "mma/fitness",
       "files": {
         "b1": null,
@@ -64,9 +64,9 @@
       }
     },
     {
-      "id": "anime-not-dead",
-      "topic_en": "Anime Is Not Dying",
-      "topic_zh": "動漫未死透",
+      "id": "anime-dying",
+      "topic_en": "Older Anime Dying?",
+      "topic_zh": "舊動漫冇人理",
       "category": "anime/culture",
       "files": {
         "b1": null,
@@ -76,10 +76,10 @@
       }
     },
     {
-      "id": "bench-315-timeline",
-      "topic_en": "315 Bench Timeline",
-      "topic_zh": "315槓鈴目標",
-      "category": "mma/fitness",
+      "id": "tesla-spacex-merger",
+      "topic_en": "Tesla SpaceX Merger Ends",
+      "topic_zh": "Tesla SpaceX合併告吹",
+      "category": "trading",
       "files": {
         "b1": null,
         "b2": null,
