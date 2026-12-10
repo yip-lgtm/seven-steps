@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-10",
+  "source": "ai",
+  "clips": [
+    {
+      "id": "btc-collapse",
+      "category": "trading",
+      "topic_zh": "比特幣死亡論",
+      "topic_en": "Bitcoin Is Dying",
+      "text_zh": "認真講，Bitcoin 死咗。依家即刻走都未遲。個market cap一萬億，靠乜justify？我都唔知寫咗幾年wall喺度。今個week反彈，唔過係之前跌得太癲，short covering pump而已。",
+      "text_en_b1": "But seriously, Bitcoin is dying. Get out now. It was fun while it lasted, but nobody uses Bitcoin to buy things. Its last SoV narrative is also dead. A trillion-dollar market cap has little justification now. This week's recovery is probably only a short-covering pump after a much bigger crash.",
+      "text_en_b2": "But seriously, Bitcoin is dying, so get out while you still can. It was fun while it lasted, although hardly anybody uses Bitcoin to buy things, and its last store-of-value narrative is dead too. How can a trillion-dollar market cap be justified now? This week’s rebound is probably just a short-covering pump after a much larger crash, rather than a genuine recovery.",
+      "text_en_c1": "But seriously, Bitcoin is dying, and getting out now would be the sensible decision. It was fun while it lasted, although hardly anybody uses Bitcoin to buy things. Its last remaining Store-of-Value narrative has collapsed along with the speculative mania that sustained it. A trillion-dollar market capitalisation is difficult to justify, particularly when I have spent years explaining why it deserved to exist. This week’s recovery is, in all likelihood, nothing more than a short-covering pump engineered after an exceptionally severe crash.",
+      "text_en_c2": "Seriously speaking, Bitcoin is dead. Anyone still tempted to sell now should not hesitate; the exit is available. It was entertaining while it lasted, yet hardly anybody uses Bitcoin to purchase ordinary goods, and its last vestiges of a store-of-value narrative have collapsed alongside the market. How can a trillion-dollar capitalisation possibly be justified? I have spent years filling walls with bearish posts, only for this week's rebound to look like little more than a short-covering squeeze after the preceding rout. The bounce does not alter the underlying verdict.",
+      "source_url": "https://boards.4chan.org/biz/thread/63050024",
+      "source_hint": "A /biz post arguing that Bitcoin has no strong reason to remain above a trillion-dollar valuation."
+    },
+    {
+      "id": "tsla-options",
+      "category": "trading",
+      "topic_zh": "特斯拉高波動",
+      "topic_en": "TSLA Options Volatility",
+      "text_zh": "TSLA到底wtf？最近波動大到可以食飯。買兩張call，再沽兩張naked put，跟日即沽call、買返put。大概幾日後就回到430。有人話條線似sine curve，但我真係唔知風險喺邊。",
+      "text_en_b1": "TSLA: What the fuck is going on with it, and why is it so volatile? I am thinking of buying two calls and selling two naked puts for the next day. Then I would sell the calls and buy the puts back when the price inevitably jumps to 430. Is there any risk in doing this?",
+      "text_en_b2": "TSLA: what the fuck is going on with it, and why has it become so volatile? I’m considering buying two calls and selling two naked puts for the next day, then selling the calls and buying the puts back when the price inevitably jumps to 430. Although the chart looks like a sine curve, I have no idea where the real risks are hiding. Should I even attempt this strategy?",
+      "text_en_c1": "TSLA: What the fuck is going on with it, and why has it become so violently volatile? I am considering buying two calls while selling two naked puts for the next session, then selling the calls and buying the puts back once the price inevitably rebounds to 430. The chart almost resembles a sine curve, although that observation does little to clarify where the actual risk lies. Could the options strategy itself limit my exposure, or would an unexpected move leave me owing an unlimited loss?",
+      "text_en_c2": "TSLA: what exactly is happening, and why has volatility become so extreme that one can profitably dine on it? I am considering buying two call options while selling two naked puts for the following session. Once the price inevitably rebounds to 430, I would sell the calls and buy the puts back. The trajectory resembles a sine curve, at least on paper, but I cannot identify where the genuine risk lies. Is this strategy sound, or am I quietly selling unlimited downside exposure while pretending that volatility itself is an edge?",
+      "source_url": "https://boards.4chan.org/biz/thread/63049708",
+      "source_hint": "A /biz thread about using calls and naked puts to trade TSLA's wild price swings."
+    },
+    {
+      "id": "ai-software",
+      "category": "tech/ai",
+      "topic_zh": "AI軟件論",
+      "topic_en": "Software Is Solved",
+      "text_zh": "Software已經solved。Code quality、bloat同slop可以爭，但無所謂，因為software最重要係syntax同logic正確，現代AI已經做得幾好。Vibe coding個啲personal AI project唔好講啦，反而公司已經serious moving towards AI software。",
+      "text_en_b1": "Software is solved, and you can argue about code quality, bloat, and slop forever. None of that matters because software must be syntactically correct and logically pass tests. Modern AI does that quite well. Forget personal vibe-coding projects; what matters is that companies are seriously moving toward AI software.",
+      "text_en_b2": "Software is basically solved, although you could argue about code quality, bloat, and slop forever. None of that really matters, because the essentials are syntactically correct code that passes the tests logically, and modern AI already does that quite well. Forget personal vibe-coding projects; what matters is that companies are seriously moving towards AI-generated software rather than merely experimenting with it.",
+      "text_en_c1": "Software is solved, although you can still argue endlessly about code quality, unnecessary bloat, and generated slop. None of those complaints fundamentally matters if the underlying software is syntactically valid, logically sound, and capable of passing the relevant tests. Modern AI already performs those tasks remarkably well. Forget personal vibe-coding projects, which are often dismissed as trivial demonstrations; the far more significant development is that companies are now seriously moving towards AI-generated software as a genuine engineering practice rather than an experimental curiosity.",
+      "text_en_c2": "Software is solved. One may dispute code quality, unnecessary bloat, and the prevalence of slop indefinitely, but those complaints are peripheral. What ultimately matters is whether the syntax is valid and the logic passes its tests, and modern AI already performs those tasks remarkably well. Personal projects built through 'vibe coding' are beside the point, however entertaining they may be. The consequential development is that companies are now moving in earnest toward AI-generated software, where reliability and scalability matter considerably more than romantic attachment to hand-written code.",
+      "source_url": "https://boards.4chan.org/g/thread/110554467",
+      "source_hint": "A /g post claiming modern AI has largely solved practical software development."
+    },
+    {
+      "id": "india-chips",
+      "category": "hk/news",
+      "topic_zh": "印度追晶片",
+      "topic_en": "India’s Chip Ambition",
+      "text_zh": "印度都想要build high-tech semiconductors，似台灣咁。問題係究竟有咩嘢阻住佢？Fab、設備、人才同infra，全部都唔係細工程。香港咁細地方更加唔靠得住，但呢件事幾interesting。",
+      "text_en_b1": "Indians want to build high-tech semiconductors, just like Taiwan. The BBC asks what is standing in India's way. This matters because semiconductor production needs advanced factories, equipment, reliable infrastructure, and trained engineers. It is a serious industrial challenge.",
+      "text_en_b2": "India wants to build high-tech semiconductors, much like Taiwan, and the BBC has asked what is standing in the country’s way. The main obstacle is that semiconductor production requires advanced factories, specialised equipment, reliable infrastructure, and trained engineers. Although Hong Kong is far too small to rely on for such an ambitious project, India’s attempt is still an interesting industrial challenge.",
+      "text_en_c1": "India also wants to build a high-tech semiconductor industry, ideally resembling Taiwan’s established model. The BBC asks what is actually standing in the country’s way. The obstacles are formidable, because semiconductor production requires advanced fabrication plants, specialised equipment, dependable infrastructure, and a substantial supply of trained engineers. Each of these represents a serious industrial undertaking rather than a policy that can be introduced overnight. Hong Kong would face an even less credible proposition given its size, but the broader ambition remains deeply interesting.",
+      "text_en_c2": "India, unsurprisingly, wants to build a high-tech semiconductor industry comparable to Taiwan's, and the BBC has rightly asked what stands in its way. The answer encompasses far more than capital or political ambition: advanced fabrication plants, specialised equipment, dependable infrastructure, and a large cohort of trained engineers must all be cultivated simultaneously. Each component constitutes a formidable industrial undertaking rather than a single policy problem. Even a compact territory such as Hong Kong would struggle to provide a reliable foundation, yet India's determination remains compelling precisely because the eventual prize is strategic independence.",
+      "source_url": "https://boards.4chan.org/pol/thread/547523869",
+      "source_hint": "A /pol post linking a BBC report about India's ambition to build advanced semiconductors."
+    },
+    {
+      "id": "gym-cut",
+      "category": "mma/fitness",
+      "topic_zh": "停操先減脂",
+      "topic_en": "Cutting After Gym Break",
+      "text_zh": "我間gym要到January先開，而且係第一次閒咗咁多年。以前成日淨係obsess strength，食好多，唔肯跟cut。依家諗住用bro split，練到pump and fluff，再認真track calories。至少唔好一開gym就變回廢物。",
+      "text_en_b1": "My gym is closed until January, and this is my first break in years. I have lifted for a decade, but I am still fat. I only lost fat when I tracked calories obsessively. Now I want a bro split, training for pump and fluff, then going back to tracking calories properly.",
+      "text_en_b2": "My gym is closed until January, making this the first proper break I’ve had from lifting in years. Although I’ve trained for a decade and once obsessively focused on strength, I’m still fat. I only lost it when I tracked calories obsessively. Now I’m planning a bro split, training for pump and a slightly fuller look, then tracking calories properly again so I don’t turn back into a disaster the moment the gym reopens.",
+      "text_en_c1": "My gym will not reopen until January, and this is the first extended break I have taken in years. I have lifted for a decade, yet I am still fat; whenever I lost fat, it was because I tracked calories obsessively rather than because of any special training method. Now I am planning to use a bro split, train for pump and superficial fullness, and then resume tracking calories properly. The main objective is simply to avoid becoming a useless lump the moment the gym opens again.",
+      "text_en_c2": "My gym will not reopen until January, making this the first substantial break I have taken in years. Although I have been lifting for a decade, I am still fat, and I lost body fat only when I tracked calories with almost obsessive precision. On returning, I intend to follow a bro split, train for pump and a bit of fluff, and resume conscientious calorie tracking. The priority is straightforward: do not let the excitement of reopening the door send me straight back to old habits and turn me into a useless wreck all over again.",
+      "source_url": "https://boards.4chan.org/fit/thread/77648758",
+      "source_hint": "A /fit post about losing fat and returning to structured training after a long gym break."
+    },
+    {
+      "id": "gundam-jump",
+      "category": "anime/culture",
+      "topic_zh": "漫畫單行本情報",
+      "topic_en": "Weekly Shonen Jump",
+      "text_zh": "WSJ出咗Weekly Shonen Jump。00係Ultimate Exorcist Kiyoshi，有封面同lead color pages，之後有TV anime。Ichi the Witch排第二，Akane-banashi排第三。見到00我即刻想睇，廢柴都需要啲動力。",
+      "text_en_b1": "WSJ: Weekly Shonen Jump. Number 00 is Ultimate Exorcist Kiyoshi, with the cover, lead color pages, and a TV anime adaptation. Number 01 is Ichi the Witch, and number 02 is Akane-banashi. The issue also includes Shinobi Undercover, Someone Hertz, and other series.",
+      "text_en_b2": "WSJ has revealed the contents of Weekly Shonen Jump. Number 00 is Ultimate Exorcist Kiyoshi, featuring the cover, lead colour pages, and a TV anime adaptation. Ichi the Witch comes in at number 01, followed by Akane-banashi at number 02. The issue also includes Shinobi Undercover, Someone Hertz, and other series. Honestly, seeing 00 on the cover made me want to read it immediately.",
+      "text_en_c1": "WSJ: Weekly Shonen Jump. Number 00 is Ultimate Exorcist Kiyoshi, featuring the cover, lead colour pages, and a television anime adaptation. Number 01 is Ichi the Witch, while number 02 is Akane-banashi. The issue also includes Shinobi Undercover, Someone Hertz, and several other series. When I saw that 00 was included, I immediately wanted to read it, because even the most hopeless protagonist needs a little motivation to keep going.",
+      "text_en_c2": "WSJ has revealed the contents of Weekly Shonen Jump. No. 00 is Ultimate Exorcist Kiyoshi, featuring the cover, lead colour pages, and a television anime adaptation; No. 01 is Ichi the Witch, while No. 02 is Akane-banashi. The issue also includes Shinobi Undercover, Someone Hertz, and several other serialised series. Seeing Kiyoshi occupy the premier position immediately strengthened my resolve to read it. Even a self-confessed failure needs a little momentum, and the prospect of a compelling lead story is more than sufficient to provide it.",
+      "source_url": "https://boards.4chan.org/a/thread/292737776",
+      "source_hint": "An /a thread listing the latest Weekly Shonen Jump releases and rankings."
+    },
+    {
+      "id": "kagurabachi-slot",
+      "category": "anime/culture",
+      "topic_zh": "神樂匕achi新時段",
+      "topic_en": "Kagurabachi Anime Slot",
+      "text_zh": "《KAGURABACHI》TV anime會喺April 3, 2027首播，放喺Do-Ani時段。TV Tokyo為咗佢新開每晚10:30至11:00嘅block。幾撚一條新動畫有專屬時段？製作組排開個fit先。",
+      "text_en_b1": "The TV anime KAGURABACHI will premiere on April 3, 2027, in the Do-Ani programming block. TV Tokyo has created this Saturday slot, running from 10:30 PM to 11:00 PM, specifically for the series. When was the last time a new anime received its own dedicated slot?",
+      "text_en_b2": "The KAGURABACHI TV anime will premiere on April 3, 2027, within the Do-Ani programming block. TV Tokyo has created a new Saturday slot running from 10:30 PM to 11:00 PM specifically for the series, which is quite unusual. When was the last time a brand-new anime received such a dedicated time slot? Surely the production team worked out the schedule beforehand.",
+      "text_en_c1": "The KAGURABACHI television anime will premiere on April 3, 2027, within the Do-Ani programming block. TV Tokyo has created a dedicated Saturday slot running from 10:30 PM to 11:00 PM specifically for the series. When was the last time a brand-new anime received such an exclusive timeslot? The schedule committee must have carefully examined its overall programming fit, because reserving an entire weekly slot for one title suggests an unusually confident commitment.",
+      "text_en_c2": "The television anime adaptation of KAGURABACHI will premiere on April 3, 2027, within TV Tokyo's Do-Ani programming block. In what appears to be an unusually favourable scheduling decision, the broadcaster has created a dedicated Saturday slot running from 10:30 PM until 11:00 PM specifically for the series. The question, naturally, is when a brand-new anime last secured such an exclusive berth of its own. One can debate the underlying marketing calculations, but the programme makers evidently regard KAGURABACHI as important enough to merit an entire showcase.",
+      "source_url": "https://boards.4chan.org/a/thread/292732275",
+      "source_hint": "An /a post announcing Kagurabachi's premiere date and dedicated TV Tokyo time slot."
+    }
+  ]
+}
