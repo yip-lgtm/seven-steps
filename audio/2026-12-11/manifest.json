@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-11",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "tr-oil-btc",
+      "topic_en": "Oil and BTC",
+      "topic_zh": "油價與BTC",
+      "category": "trading",
+      "files": {
+        "b1": "clip-tr-oil-btc-b1.mp3",
+        "b2": "clip-tr-oil-btc-b2.mp3",
+        "c1": "clip-tr-oil-btc-c1.mp3",
+        "c2": "clip-tr-oil-btc-c2.mp3"
+      }
+    },
+    {
+      "id": "tr-ai-dip",
+      "topic_en": "Buy AI Dip",
+      "topic_zh": "AI股趁低吸",
+      "category": "trading",
+      "files": {
+        "b1": "clip-tr-ai-dip-b1.mp3",
+        "b2": "clip-tr-ai-dip-b2.mp3",
+        "c1": "clip-tr-ai-dip-c1.mp3",
+        "c2": "clip-tr-ai-dip-c2.mp3"
+      }
+    },
+    {
+      "id": "civil-load-path",
+      "topic_en": "Strength and Safety",
+      "topic_zh": "力量與安全",
+      "category": "civil/structure",
+      "files": {
+        "b1": "clip-civil-load-path-b1.mp3",
+        "b2": "clip-civil-load-path-b2.mp3",
+        "c1": "clip-civil-load-path-c1.mp3",
+        "c2": "clip-civil-load-path-c2.mp3"
+      }
+    },
+    {
+      "id": "ai-local-llm",
+      "topic_en": "Local AI Gets Smaller",
+      "topic_zh": "本地LLM降門檻",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-ai-local-llm-b1.mp3",
+        "b2": "clip-ai-local-llm-b2.mp3",
+        "c1": "clip-ai-local-llm-c1.mp3",
+        "c2": "clip-ai-local-llm-c2.mp3"
+      }
+    },
+    {
+      "id": "hk-space-race",
+      "topic_en": "Space Race Snapshot",
+      "topic_zh": "中美太空競賽",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-hk-space-race-b1.mp3",
+        "b2": "clip-hk-space-race-b2.mp3",
+        "c1": "clip-hk-space-race-c1.mp3",
+        "c2": "clip-hk-space-race-c2.mp3"
+      }
+    },
+    {
+      "id": "mma-program",
+      "topic_en": "Fitness Program Myth",
+      "topic_zh": "健身迷思",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-mma-program-b1.mp3",
+        "b2": "clip-mma-program-b2.mp3",
+        "c1": "clip-mma-program-c1.mp3",
+        "c2": "clip-mma-program-c2.mp3"
+      }
+    },
+    {
+      "id": "anime-ai-anime",
+      "topic_en": "AI Anime Labor",
+      "topic_zh": "AI動漫救動畫師",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-anime-ai-anime-b1.mp3",
+        "b2": "clip-anime-ai-anime-b2.mp3",
+        "c1": "clip-anime-ai-anime-c1.mp3",
+        "c2": "clip-anime-ai-anime-c2.mp3"
+      }
+    }
+  ]
+}
