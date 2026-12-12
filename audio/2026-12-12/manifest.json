@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-12",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "macro-btc-last-chance",
+      "topic_en": "BTC Last Chance",
+      "topic_zh": "BTC最後上車",
+      "category": "trading",
+      "files": {
+        "b1": "clip-macro-btc-last-chance-b1.mp3",
+        "b2": "clip-macro-btc-last-chance-b2.mp3",
+        "c1": "clip-macro-btc-last-chance-c1.mp3",
+        "c2": "clip-macro-btc-last-chance-c2.mp3"
+      }
+    },
+    {
+      "id": "custom-trading-bots",
+      "topic_en": "Custom Trading Bots",
+      "topic_zh": "自製交易Bot",
+      "category": "trading",
+      "files": {
+        "b1": "clip-custom-trading-bots-b1.mp3",
+        "b2": "clip-custom-trading-bots-b2.mp3",
+        "c1": "clip-custom-trading-bots-c1.mp3",
+        "c2": "clip-custom-trading-bots-c2.mp3"
+      }
+    },
+    {
+      "id": "gpt-astra-engineering",
+      "topic_en": "GPT Astra Released",
+      "topic_zh": "GPT Astra降臨",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-gpt-astra-engineering-b1.mp3",
+        "b2": "clip-gpt-astra-engineering-b2.mp3",
+        "c1": "clip-gpt-astra-engineering-c1.mp3",
+        "c2": "clip-gpt-astra-engineering-c2.mp3"
+      }
+    },
+    {
+      "id": "hk-politics-spotlight",
+      "topic_en": "Politics Takes Spotlight",
+      "topic_zh": "政治風波燒到港人",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-hk-politics-spotlight-b1.mp3",
+        "b2": "clip-hk-politics-spotlight-b2.mp3",
+        "c1": "clip-hk-politics-spotlight-c1.mp3",
+        "c2": "clip-hk-politics-spotlight-c2.mp3"
+      }
+    },
+    {
+      "id": "nasty-barbell-cult",
+      "topic_en": "Barbell Cult Truth",
+      "topic_zh": "Barbell邪教真相",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-nasty-barbell-cult-b1.mp3",
+        "b2": "clip-nasty-barbell-cult-b2.mp3",
+        "c1": "clip-nasty-barbell-cult-c1.mp3",
+        "c2": "clip-nasty-barbell-cult-c2.mp3"
+      }
+    },
+    {
+      "id": "anime-ai-animation",
+      "topic_en": "AI Makes Anime",
+      "topic_zh": "AI整緊動畫",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-anime-ai-animation-b1.mp3",
+        "b2": "clip-anime-ai-animation-b2.mp3",
+        "c1": "clip-anime-ai-animation-c1.mp3",
+        "c2": "clip-anime-ai-animation-c2.mp3"
+      }
+    },
+    {
+      "id": "nvidia-chip-supply-chain",
+      "topic_en": "Nvidia Chip Supply Chain",
+      "topic_zh": "NVDA晶片供應鏈",
+      "category": "trading",
+      "files": {
+        "b1": "clip-nvidia-chip-supply-chain-b1.mp3",
+        "b2": "clip-nvidia-chip-supply-chain-b2.mp3",
+        "c1": "clip-nvidia-chip-supply-chain-c1.mp3",
+        "c2": "clip-nvidia-chip-supply-chain-c2.mp3"
+      }
+    }
+  ]
+}
