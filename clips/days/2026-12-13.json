@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-13",
+  "source": "ai",
+  "clips": [
+    {
+      "id": "gold-btc-last-chance",
+      "category": "trading",
+      "topic_zh": "金油BTC最後上車",
+      "topic_en": "Gold, Oil, and Bitcoin",
+      "text_zh": "油價唔係$200，因為Trump倾销SPR。等佢冇油，唔係撤出Iran，就係大家一齊死。我估計佢知MAGA蠢到會買 capitulation，之後BTC先有最後機會。唔係QE又 pump 到$10,000,000。呢個先係prop firm真正嘅學費啊，廢柴。",
+      "text_en_b1": "Oil is not $200 because Trump is dumping the SPR. When he runs out, he either leaves Iran or everyone is cooked. I expect him to know MAGA people will buy the capitulation. Then Bitcoin gets its last chance before ZIRP and QE pump it to $10,000,000. This is prop firm tuition.",
+      "text_en_b2": "Oil isn’t going to $200 because Trump is dumping the Strategic Petroleum Reserve. Once it runs dry, he’ll either withdraw from Iran or everybody is cooked. I expect he knows that MAGA supporters will buy the capitulation. Only then does Bitcoin get its final chance before ZIRP and QE pump it to $10,000,000. This is the real tuition for a prop firm.",
+      "text_en_c1": "Oil will not reach $200, because Trump is dumping the Strategic Petroleum Reserve. Once that supply is exhausted, he will either withdraw from Iran or everyone will be in serious trouble. I expect him to understand that MAGA voters will buy the capitulation, after which Bitcoin may get its final opening. If quantitative easing returns and pushes BTC to $10,000,000, the opportunity will be gone. Until then, this is the real tuition for anyone trading at a proprietary firm.",
+      "text_en_c2": "Oil will not reach $200 because Trump is releasing the Strategic Petroleum Reserve, which conveniently supplies the shortfall and buys time rather than confronting the underlying problem. Once that reserve is exhausted, his options are stark: withdraw from Iran or precipitate a crisis in which everybody suffers. I suspect he understands that MAGA voters will treat capitulation as a buying opportunity. Only then might Bitcoin get its final opening before ZIRP and QE propel it towards $10,000,000. Until that moment, this remains the prop-firm tuition nobody warns you about: an exorbitant lesson extracted from someone else’s mistake.",
+      "source_url": "https://boards.4chan.org/biz/thread/63054323",
+      "source_hint": "A trader connects oil, Iran, the SPR, QE, and a possible Bitcoin rally."
+    },
+    {
+      "id": "altcoin-100x-hunt",
+      "category": "trading",
+      "topic_zh": "下一隻百倍Altcoin",
+      "topic_en": "Hunting the Next Altcoin",
+      "text_zh": "而家altcoins bottoming，係咪有generational buying opportunity？但以前嗰批已經好似廢物。ADA同DOGE最多得2x至3x啦。下一隻新altcoin邊隻可以100x？Sarr please，CFD帳戶又畀人洗埋，救命。",
+      "text_en_b1": "Now that altcoins are bottoming, surely there are generational buying opportunities. The problem is that yesterday’s altcoins now look pretty bad. I definitely won’t get more than 2x or 3x from ADA or DOGE. Please, what is the next new altcoin that can return 100x? My CFD account is already getting wiped.",
+      "text_en_b2": "Now that altcoins are bottoming, isn’t this a generational buying opportunity? The problem is that yesterday’s altcoins now look like complete rubbish. ADA and DOGE are unlikely to give me more than 2x or 3x. Come on, which new altcoin could actually return 100x? Please, my CFD account is already getting wiped out. Somebody, give me an answer before everything is gone.",
+      "text_en_c1": "Now that altcoins are bottoming, could this be the generational buying opportunity of our time? The difficulty is that yesterday’s leading altcoins now look like rather poor investments. ADA and DOGE will probably never deliver more than 2x or 3x from here, so the obvious candidates have already missed their moment. Please identify the next new altcoin capable of returning 100x. I am not asking for financial advice; my CFD account is already being wiped out, and I need a reason not to keep watching it collapse.",
+      "text_en_c2": "With altcoins apparently forming a bottom, isn’t this a generational buying opportunity? The difficulty is that yesterday’s disruptors now look depressingly mediocre. ADA and DOGE may still deliver two or three times the original stake, but that is hardly the sort of asymmetric return people imagine when chasing the next 100x coin. So please identify the new altcoin with genuine 100x potential, preferably before the market discovers it. Meanwhile, my CFD account is being liquidated with almost embarrassing efficiency. Every attempted recovery strengthens the position, and every position strengthens my case for abandoning crypto altogether. This is hardly the disciplined risk management advertised by the exchanges.",
+      "source_url": "https://boards.4chan.org/biz/thread/63060197",
+      "source_hint": "The poster asks which new altcoin could still offer a 100x return."
+    },
+    {
+      "id": "gpt6-engineering",
+      "category": "tech/ai",
+      "topic_zh": "GPT-6真正工程年代",
+      "topic_en": "GPT-6 and Real Engineering",
+      "text_zh": "GPT 6 3 ASTRA出咗。Programming呢個技能真係玩完？依家變成識prompt，而家先至真正engineering會開始。靠AI續命，但load path呢啲我自己都要check，唔好靠AI亂砌。",
+      "text_en_b1": "GPT 6 3 ASTRA is out. It is literally over for programming as a skill. Now it is all about prompting, and real engineering can finally start. This sounds nice, but civil and structural engineering still need real checks, not just AI-generated answers.",
+      "text_en_b2": "GPT 6 3 ASTRA is out, so is programming as a skill basically finished? Now it’s all about prompting, and only now can real engineering properly begin. That sounds appealing, although AI may keep us in the game. Load paths still need checking, and civil and structural work must be verified by hand. Don’t let AI slap together something that looks plausible without checking the actual engineering.",
+      "text_en_c1": "GPT 6 3 ASTRA is out, which appears to have rendered programming as a standalone skill almost obsolete. The job now consists largely of prompting, while genuine engineering can finally begin in earnest. That sounds appealing, but it would be foolish to rely on AI-generated answers when load paths and other structural calculations still require verification. AI may extend our productivity and keep projects alive, yet it cannot replace professional checks. If we use it without independent judgement, we are merely automating the production of confidently incorrect work.",
+      "text_en_c2": "GPT 6 3 ASTRA is out, which appears to have made programming as a specialised skill rather less essential than it once was. The activity now centres on prompting, while genuine engineering can finally concentrate on architecture, constraints, verification, and the decisions that machines still cannot make responsibly. That sounds liberating, although the seductive part is easy to overstate. Civil and structural engineering remain stubbornly physical: load paths, material behaviour, safety margins, and construction tolerances must be checked rather than simply accepted because an AI generated a confident answer. AI may provide a useful second pair of eyes, but it cannot replace professional accountability. The craft is not disappearing; it is becoming what remains once routine implementation has been automated.",
+      "source_url": "https://boards.4chan.org/g/thread/110574883",
+      "source_hint": "The OP says GPT-6 makes prompting more important than programming itself."
+    },
+    {
+      "id": "musk-truck-china",
+      "category": "hk/news",
+      "topic_zh": "Musk自駕貨車論",
+      "topic_en": "Musk and Autonomous Trucks",
+      "text_zh": "Elon Musk話2027年初就會有autonomous semi trucks。同一時間，中國已經直接做緊，唔使promise咁多，delivery咗就算。工程上我信數據同現場，唔信poster。香港個地方細，AI first真係可能先cut藍領工作。",
+      "text_en_b1": "Elon Musk says we will have autonomous semi trucks by early 2027. Meanwhile, China is already delivering. They do not even promise much; they just do it. Engineering has to trust field results and data, not social-media posts. AI may affect blue-collar work first.",
+      "text_en_b2": "Elon Musk says autonomous semi-trucks will be here by early 2027. Meanwhile, China is already delivering them; they don’t need to make as many promises because they simply ship the product. In engineering, I trust field data and real-world results rather than social-media posters. AI could also hit blue-collar jobs first, especially in small places such as Hong Kong, where it may be easier to introduce.",
+      "text_en_c1": "Elon Musk claims that autonomous semi-trucks will be operating by early 2027. Meanwhile, Chinese manufacturers are already delivering them, without making nearly as many promises; in engineering, actual deployments matter more than announcements. That is why I trust field data and observable performance rather than social-media posts. Hong Kong’s compact geography may make AI-first transport particularly practical, and autonomous vehicles could begin affecting blue-collar employment sooner than workers expect. Whether the technology arrives ahead of its competitors is less important than whether it works reliably in the real world.",
+      "text_en_c2": "Elon Musk says autonomous semi-trucks will be operating by early 2027, though China is already putting them into service rather than merely staging elaborate promises. Their advantage is straightforward: they deliver, whereas a social-media launch date is merely a poster awaiting the inconvenience of reality. In engineering, field results and accumulated data deserve considerably more credibility than assertions delivered by a billionaire whose announcements routinely outrun production timelines. There is also a distinct labour-market implication. Hong Kong’s compact geography makes autonomous freight plausible sooner, and AI may displace blue-collar work before it transforms white-collar professions. The decisive question is not whether the vehicles can technically drive, but whether operators can deploy them reliably, economically, and safely amid live traffic.",
+      "source_url": "https://boards.4chan.org/pol/thread/547659615",
+      "source_hint": "The OP compares Musk's 2027 truck promise with China's current delivery record."
+    },
+    {
+      "id": "obese-lifting-zone-two",
+      "category": "mma/fitness",
+      "topic_zh": "肥胖lift有冇用",
+      "topic_en": "Lifting While Overweight",
+      "text_zh": "咁肥做lifting仲有咩用？有啲研究話obese men根本build唔到muscle，極端deficit都因為bodyfat太多而保住muscle。成個網叫人做upper lower加少少cardio，但其實zone 2先可能行到10km。肥仔信聽日又叫我返gym，worst。",
+      "text_en_b1": "Why even bother lifting while obese? The studies suggest that obese men cannot really build muscle. Even during an extreme deficit, they keep muscle because they have so much body fat. Internet advice says to do upper-lower lifting and a little cardio. Meanwhile, zone 2 cardio may help them walk 10 km.",
+      "text_en_b2": "So what’s the point of lifting while obese? Some studies suggest that obese men simply cannot build much muscle. Even during an extreme calorie deficit, they may retain muscle because they carry so much body fat. The internet tells everyone to do upper-lower splits plus a little cardio. However, zone 2 cardio is probably what will actually get them walking 10 km. I’ll believe it when I see it tomorrow.",
+      "text_en_c1": "Why bother lifting while obese if it appears to achieve so little? Some studies suggest that obese men cannot build muscle effectively, and even during an extreme calorie deficit they may preserve more muscle than expected because they possess so much body fat. Online fitness advice generally recommends upper-lower-body training alongside a little cardio. For someone who is obese, however, zone 2 cardio may be the more realistic route to walking 10 km. And if following that advice means returning to the gym tomorrow, then it is unquestionably the worst possible news.",
+      "text_en_c2": "If you are obese, is resistance training actually worth the effort? Some studies suggest that obese men have considerable difficulty building muscle, and even during an extreme calorie deficit they may preserve it largely because their existing body-fat levels make sufficient energy reserves available to the muscles. The internet nevertheless prescribes upper-lower splits and a little cardio as though one routine fits everybody. A more relevant target might be zone 2 cardio, which could gradually make a 10-kilometre walk genuinely manageable and materially improve cardiovascular fitness without demanding absurd athletic performance. Whatever the objective, the man who believes the gym will welcome him tomorrow is likely to receive the least useful advice, especially if it neglects nutrition, progressive overload, and realistic expectations.",
+      "source_url": "https://boards.4chan.org/fit/thread/77655644",
+      "source_hint": "The OP questions bodybuilding advice for obese men and promotes zone 2 cardio."
+    },
+    {
+      "id": "anime-favorite-line",
+      "category": "anime/culture",
+      "topic_zh": "動畫最愛金句",
+      "topic_en": "Favorite Anime Lines",
+      "text_zh": "貼你 favourite line from an anime or manga。Gundam 00、Demon Slayer、Attack on Titan都有，唔過想要最civil engineering嘅答案：鋼材要點承力、混凝土點樣傳load。靠AI續命都要自己揀返條線。",
+      "text_en_b1": "Post your favorite line from an anime or manga. Some choices could come from Gundam 00, Demon Slayer, or Attack on Titan. I would personally choose a line about how steel carries loads or how concrete transfers forces. Even with AI helping, the engineering answer is still better.",
+      "text_en_b2": "Post your favourite line from an anime or manga. Choices might include Gundam 00, Demon Slayer, or Attack on Titan. Personally, though, I’d choose the most civil-engineering answer possible: something about how steel carries load or how concrete transfers forces. Even if AI helps me keep the thread alive, I still have to pick the right line myself. Engineering beats anime, unfortunately.",
+      "text_en_c1": "Post your favourite line from an anime or manga. Popular candidates might include Gundam 00, Demon Slayer, or Attack on Titan, although my preferred answer would concern civil engineering: how steel carries tensile and compressive loads, or how concrete transfers forces through reinforcement. It is not especially cinematic, but structural principles provide a more defensible answer than battle speeches. Even if AI keeps us employed, we still need to select the line ourselves. Some quotations age gracefully; others can carry an entire building without collapsing.",
+      "text_en_c2": "Post your favourite line from an anime or manga. Candidates might include Gundam 00, Demon Slayer, or Attack on Titan, each of which has produced memorable declarations about conflict, humanity, survival, and the limits of ideology. Personally, however, I would favour a line concerning structural engineering: how steel carries tensile and compressive loads, or how concrete transfers forces through reinforcement and its supporting foundations. There is something unusually satisfying about quoting a principle that remains true after the drama ends. AI may prolong our working lives, and perhaps it will eventually assist with structural analysis, but choosing the line still requires an understanding of what the mechanism is doing and why it matters. A cinematic speech may move us; engineering connects that emotion to consequence.",
+      "source_url": "https://boards.4chan.org/a/thread/292771729",
+      "source_hint": "The OP invites people to post favorite lines from anime or manga."
+    },
+    {
+      "id": "lol-storage-crashes",
+      "category": "lol/esports",
+      "topic_zh": "遊戲容量與停服",
+      "topic_en": "Game Storage and Crashes",
+      "text_zh": "如果storage用唔到，點玩modern games？新game動輒要100GB以上，仲有啲被當成WoW 2.0宣傳，講明forever，最後一個月就crash and burn。今晚睇pro match之前先要確認個drive仲有位，lol。",
+      "text_en_b1": "How are we supposed to play video games if storage becomes unavailable? Modern games need more than 100GB of space. Other games are marketed like WoW 2.0 and promised to last forever, then crash and burn after one month. Check the drive before watching a pro match tonight.",
+      "text_en_b2": "How are we supposed to play modern games if storage becomes unavailable? New games often require more than 100GB. Others are advertised like WoW 2.0, with promises that they’ll last forever, only to crash and burn after one month. Before watching the pro match tonight, I need to check that the drive still has enough space. Lol, because that is apparently part of the modern gaming experience.",
+      "text_en_c1": "If storage becomes unavailable, how are modern games supposed to be played? New releases routinely require more than 100GB, while others are promoted as the equivalent of WoW 2.0 and marketed as lasting forever. Their actual lifespan, however, may end with a crash and burn after only one month. Presumably the servers will remain operational while players are left unable to install anything, although nobody appears to have considered that possibility. Before watching the professional match tonight, I should probably check how much space remains on the drive and hope that is sufficient.",
+      "text_en_c2": "If usable storage disappears, how are modern games supposed to be played? New releases routinely demand more than 100GB, and some are marketed with all the permanence of a WoW 2.0 launch, promising that the experience will last forever until the servers crash and burn a month later. Digital distribution has convenience in abundance, but convenience becomes absurd when players cannot reserve the space required to install what they have already purchased. Before watching the professional match tonight, therefore, one should check that the drive still has sufficient room. Otherwise, the evening’s entertainment may begin with a download bar and conclude, rather unfashionably, with a storage error.",
+      "source_url": "https://boards.4chan.org/v/thread/753771967",
+      "source_hint": "The OP asks how gaming can continue when modern games require huge storage."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-13",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "gold-btc-last-chance",
+      "topic_en": "Gold, Oil, and Bitcoin",
+      "topic_zh": "金油BTC最後上車",
+      "category": "trading",
+      "files": {
+        "b1": "clip-gold-btc-last-chance-b1.mp3",
+        "b2": "clip-gold-btc-last-chance-b2.mp3",
+        "c1": "clip-gold-btc-last-chance-c1.mp3",
+        "c2": "clip-gold-btc-last-chance-c2.mp3"
+      }
+    },
+    {
+      "id": "altcoin-100x-hunt",
+      "topic_en": "Hunting the Next Altcoin",
+      "topic_zh": "下一隻百倍Altcoin",
+      "category": "trading",
+      "files": {
+        "b1": "clip-altcoin-100x-hunt-b1.mp3",
+        "b2": "clip-altcoin-100x-hunt-b2.mp3",
+        "c1": "clip-altcoin-100x-hunt-c1.mp3",
+        "c2": "clip-altcoin-100x-hunt-c2.mp3"
+      }
+    },
+    {
+      "id": "gpt6-engineering",
+      "topic_en": "GPT-6 and Real Engineering",
+      "topic_zh": "GPT-6真正工程年代",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-gpt6-engineering-b1.mp3",
+        "b2": "clip-gpt6-engineering-b2.mp3",
+        "c1": "clip-gpt6-engineering-c1.mp3",
+        "c2": "clip-gpt6-engineering-c2.mp3"
+      }
+    },
+    {
+      "id": "musk-truck-china",
+      "topic_en": "Musk and Autonomous Trucks",
+      "topic_zh": "Musk自駕貨車論",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-musk-truck-china-b1.mp3",
+        "b2": "clip-musk-truck-china-b2.mp3",
+        "c1": "clip-musk-truck-china-c1.mp3",
+        "c2": "clip-musk-truck-china-c2.mp3"
+      }
+    },
+    {
+      "id": "obese-lifting-zone-two",
+      "topic_en": "Lifting While Overweight",
+      "topic_zh": "肥胖lift有冇用",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-obese-lifting-zone-two-b1.mp3",
+        "b2": "clip-obese-lifting-zone-two-b2.mp3",
+        "c1": "clip-obese-lifting-zone-two-c1.mp3",
+        "c2": "clip-obese-lifting-zone-two-c2.mp3"
+      }
+    },
+    {
+      "id": "anime-favorite-line",
+      "topic_en": "Favorite Anime Lines",
+      "topic_zh": "動畫最愛金句",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-anime-favorite-line-b1.mp3",
+        "b2": "clip-anime-favorite-line-b2.mp3",
+        "c1": "clip-anime-favorite-line-c1.mp3",
+        "c2": "clip-anime-favorite-line-c2.mp3"
+      }
+    },
+    {
+      "id": "lol-storage-crashes",
+      "topic_en": "Game Storage and Crashes",
+      "topic_zh": "遊戲容量與停服",
+      "category": "lol/esports",
+      "files": {
+        "b1": "clip-lol-storage-crashes-b1.mp3",
+        "b2": "clip-lol-storage-crashes-b2.mp3",
+        "c1": "clip-lol-storage-crashes-c1.mp3",
+        "c2": "clip-lol-storage-crashes-c2.mp3"
+      }
+    }
+  ]
+}
