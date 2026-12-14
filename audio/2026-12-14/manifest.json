@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-14",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "trade-macro-btc",
+      "topic_en": "Oil and BTC",
+      "topic_zh": "油價與BTC",
+      "category": "trading",
+      "files": {
+        "b1": "clip-trade-macro-btc-b1.mp3",
+        "b2": "clip-trade-macro-btc-b2.mp3",
+        "c1": "clip-trade-macro-btc-c1.mp3",
+        "c2": "clip-trade-macro-btc-c2.mp3"
+      }
+    },
+    {
+      "id": "trade-spacex-manip",
+      "topic_en": "SpaceX Manipulation",
+      "topic_zh": "SpaceX造價",
+      "category": "trading",
+      "files": {
+        "b1": "clip-trade-spacex-manip-b1.mp3",
+        "b2": "clip-trade-spacex-manip-b2.mp3",
+        "c1": "clip-trade-spacex-manip-c1.mp3",
+        "c2": "clip-trade-spacex-manip-c2.mp3"
+      }
+    },
+    {
+      "id": "tech-swarmlord",
+      "topic_en": "The Swarmlord",
+      "topic_zh": "AI代理人開工",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-tech-swarmlord-b1.mp3",
+        "b2": "clip-tech-swarmlord-b2.mp3",
+        "c1": "clip-tech-swarmlord-c1.mp3",
+        "c2": "clip-tech-swarmlord-c2.mp3"
+      }
+    },
+    {
+      "id": "hk-j35-pakistan",
+      "topic_en": "Pakistan Eyes J-35",
+      "topic_zh": "巴基斯坦購J-35",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-hk-j35-pakistan-b1.mp3",
+        "b2": "clip-hk-j35-pakistan-b2.mp3",
+        "c1": "clip-hk-j35-pakistan-c1.mp3",
+        "c2": "clip-hk-j35-pakistan-c2.mp3"
+      }
+    },
+    {
+      "id": "fit-skinnyfat-bulk",
+      "topic_en": "Cut or Bulk?",
+      "topic_zh": "瘦脂先定增肌",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-fit-skinnyfat-bulk-b1.mp3",
+        "b2": "clip-fit-skinnyfat-bulk-b2.mp3",
+        "c1": "clip-fit-skinnyfat-bulk-c1.mp3",
+        "c2": "clip-fit-skinnyfat-bulk-c2.mp3"
+      }
+    },
+    {
+      "id": "anime-sao-storytime",
+      "topic_en": "SAO Storytime",
+      "topic_zh": "刀Online故事會",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-anime-sao-storytime-b1.mp3",
+        "b2": "clip-anime-sao-storytime-b2.mp3",
+        "c1": "clip-anime-sao-storytime-c1.mp3",
+        "c2": "clip-anime-sao-storytime-c2.mp3"
+      }
+    },
+    {
+      "id": "lol-pragmata-playtest",
+      "topic_en": "Pragmata Playtest Fails",
+      "topic_zh": "Pragmata試玩翻車",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-lol-pragmata-playtest-b1.mp3",
+        "b2": "clip-lol-pragmata-playtest-b2.mp3",
+        "c1": "clip-lol-pragmata-playtest-c1.mp3",
+        "c2": "clip-lol-pragmata-playtest-c2.mp3"
+      }
+    }
+  ]
+}
