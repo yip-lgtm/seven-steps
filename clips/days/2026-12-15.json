@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-15",
+  "source": "ai",
+  "clips": [
+    {
+      "id": "biz-63061406",
+      "category": "trading",
+      "topic_zh": "金價一萬預言",
+      "topic_en": "Gold at Ten Thousand",
+      "text_zh": "金價應該升到一萬，依家咁嘅世界局勢就係咁。Bitcoin都玩完，冇其他選擇。",
+      "text_en_b1": "Gold should be at 10,000, the way the world is going right now. Bitcoin is also finished. There is no alternative.",
+      "text_en_b2": "Gold should be trading at 10,000, given the way the world is heading at the moment. As the broader financial system becomes increasingly unstable, people will probably be looking for a traditional store of value. Bitcoin looks to be finished too, at least for now. When every conventional option falls apart, there is simply no alternative left.",
+      "text_en_c1": "Given the way the world is going right now, gold ought to be trading at ten thousand. Every macro signal points in the same direction, and those who sit on the sidelines will end up regretting their timidity. Bitcoin, meanwhile, looks finished — there is simply no alternative left in this environment. Either you accept that the old monetary order is collapsing, or you cling to an asset class that has already priced in its own obsolescence. There is no third option, and anyone telling you otherwise is selling something.",
+      "text_en_c2": "Gold ought to be trading at 10,000, given the state of the world and the increasingly desperate direction in which everything is heading. Bitcoin, meanwhile, looks finished: after the mania, the speculation and the misplaced confidence, there appears to be no credible alternative left. The argument is blunt, almost aphoristic, but it reflects a broader mood of distrust in conventional assets and digital currencies alike. If the prevailing global conditions continue to deteriorate, precious metal may once again be treated as the refuge investors actually need, rather than merely as another speculative instrument. In this climate, 10,000 is not an absurd forecast so much as an inevitability.",
+      "source_url": "https://boards.4chan.org/biz/thread/63061406",
+      "source_hint": "A /biz/ post predicts gold at $10,000 and declares Bitcoin finished."
+    },
+    {
+      "id": "biz-63065174",
+      "category": "trading",
+      "topic_zh": "LINK月三十瘋炒",
+      "topic_en": "Link Price Prediction",
+      "text_zh": "12月31日Sergey要按掣。我感覺到嗰刻會發生，冇買到suicide stack嘅人會一路哭落去。大佬哋會用盡全力壓價，到時得識飲coke。Sergey一早計好時間，仲喺xitter留咗線索。31號，一支最猛嘅綠色蠟燭就會爆。",
+      "text_en_b1": "On December 31, Sergey is going to flip the switch. I can feel it. People who never bought a suicide stack will cry. The powerful people trying to suppress Link’s price will be busy doing coke. Sergey worked out the timing and left hidden clues in his X posts. Be prepared for a huge green candle.",
+      "text_en_b2": "On December 31, Sergey is going to flip the switch; I can genuinely feel that it is going to happen. Anyone who failed to buy a suicide stack will be crying all the way down, while the powerful figures attempting to suppress Link’s price will suddenly become too busy snorting coke to interfere. Sergey calculated the timing well in advance and left hidden clues across his X posts, so everyone should prepare for the strongest green candle possible.",
+      "text_en_c1": "On December 31, Sergey is going to flip the switch, and I can genuinely feel it coming. Anyone who never bought a suicide stack will be crying all the way down. The powerful figures who have spent months suppressing Link's price will suddenly be too busy snorting coke to care. Sergey has timed this precisely, dropping hidden clues across his X posts for those paying attention. Prepare yourself, because the single most explosive green candle in the market's history is about to land, and the people who doubted it will have nothing left to say.",
+      "text_en_c2": "On December 31, Sergey will flip the switch, and I can genuinely feel that it will happen. Anyone who failed to secure a suicide stack will spend the following months crying into their coffee while the powerful figures seek to suppress Chainlink’s price with every tool at their disposal. Sergey, for his part, has calculated the timing meticulously and scattered cryptic clues across his X posts, leaving us to decipher them before the moment arrives. Prepare for the most violent green candle in recent memory, because whatever happens on the 31st is unlikely to be anything resembling a gentle rise.",
+      "source_url": "https://boards.4chan.org/biz/thread/63065174",
+      "source_hint": "A /biz/ post predicts a Link price explosion on December 31."
+    },
+    {
+      "id": "civil-63056965",
+      "category": "civil/structure",
+      "topic_zh": "偏地生活成本",
+      "topic_en": "Cheap Land Compound",
+      "text_zh": "完美嘅compoundmaxxing玩法。買New Mexico或者其他西部嘅平地，氣候幾好，唔會太冷，暑假都唔算太難頂。圍個fence，泊部舊RV。好多地都有電，用Starlink上網，Portable A/C都行。",
+      "text_en_b1": "The perfect compound-maxxing setup. Buy cheap remote land in New Mexico or elsewhere out west. The climate is moderate, with a cool desert and no extreme cold. Set up a fence, park a cheap RV, and use the available electricity with Starlink internet and portable air conditioning.",
+      "text_en_b2": "This is the perfect compound-maxxing setup. Buy cheap land in New Mexico or somewhere else out west, where the climate is generally moderate and the desert keeps things from becoming unbearably cold, even during the summer. Put up a fence, park an old RV, and settle in. Since electricity is available in many areas, you can connect Starlink for internet and run a portable air conditioner whenever the heat becomes difficult to handle.",
+      "text_en_c1": "This is the perfect compound-maxxing setup. Buy cheap remote land in New Mexico, or somewhere else out west where the climate is temperate and the summers are punishing but survivable — cool desert nights, no brutal cold. Throw up a fence, park a cheap secondhand RV, and you are essentially set. Most of these plots already have electricity, which means Starlink internet and a portable air conditioner are both viable. The costs are minimal, the land is dirt cheap, and nobody within fifty miles cares what you are doing.",
+      "text_en_c2": "This is the perfect compound-maxxing setup, provided that the buyer knows how to make the necessary compromises. Purchase inexpensive remote land in New Mexico or somewhere else out west, where the desert climate is generally moderate and the winters, while cool, are seldom punishing. Summer heat can be difficult, but it is manageable with sensible precautions. Enclose the property with a basic fence, park a cheap used RV, and establish a self-sufficient camp. Electricity is available in many locations, Starlink can provide a reliable internet connection, and portable air conditioning makes the summer heat considerably less oppressive.",
+      "source_url": "https://boards.4chan.org/biz/thread/63056965",
+      "source_hint": "A /biz/ post about building a cheap off-grid compound on remote land."
+    },
+    {
+      "id": "tech-110608332",
+      "category": "tech/ai",
+      "topic_zh": "8GB跑本地AI",
+      "topic_en": "Local AI on 8GB",
+      "text_zh": "我用8GB GPU跑Qwen 4，有70 tok/s。唔想買$1,500個3090。超過一半gaming PC得8GB VRAM，大家卻只顧得為24GB卡優化local AI。我用最廢個8GB卡，叫Claude幫我寫Rust engine，再載入約30GB嘅quantized Qwen 4。兩日由5 tok/s搞到HTML code錄得71 tok/s，回覆真係……",
+      "text_en_b1": "I am running Qwen 4 at 70 tokens per second on an 8GB GPU. I did not want to pay $1,500 for a 3090. I asked Claude to build me a Rust engine and downloaded a quantized 30GB version of Qwen 4. After two days, it improved from 5 to 71 tokens per second on HTML code.",
+      "text_en_b2": "I am running Qwen 4 on an 8GB GPU and getting 70 tokens per second, because I had no intention of spending $1,500 on a 3090. Since more than half of gaming PCs only have 8GB of VRAM, it is strange that people focus exclusively on optimising local AI for 24GB cards. Instead, I used my supposedly useless card, asked Claude to write me a Rust engine, and loaded a quantized 30GB version of Qwen 4.",
+      "text_en_c1": "I am running Qwen 4 at seventy tokens per second on an eight-gigabyte GPU, and I had no intention of spending fifteen hundred dollars on a 3090 to achieve it. The uncomfortable truth is that more than half of gaming PCs ship with only 8GB of VRAM, yet the entire community insists on optimising local AI for twenty-four-gigabyte cards exclusively. So I took the crappiest eight-gigabyte card available, had Claude write me a Rust inference engine, and loaded a roughly thirty-gigabyte quantized build of Qwen 4. Two days later, HTML generation had jumped from five tokens per second to seventy-one.",
+      "text_en_c2": "I am running Qwen 4 on an 8GB GPU at roughly 70 tokens per second, which is more than adequate for the task and considerably cheaper than buying a 3090 for $1,500. The irony is not lost on me: most gaming PCs ship with only 8GB of VRAM, yet much of the local-AI discussion remains fixated on optimising models for 24GB cards. Using what many would dismiss as an inadequate card, I asked Claude to write me a Rust inference engine and loaded a quantized 30GB version of Qwen 4. After two days of debugging, HTML-code generation improved from five tokens per second to 71.",
+      "source_url": "https://boards.4chan.org/g/thread/110608332",
+      "source_hint": "A /g/ post reports running and optimizing Qwen 4 on low-memory hardware."
+    },
+    {
+      "id": "hk-547795955",
+      "category": "hk/news",
+      "topic_zh": "港鐵種族爭議",
+      "topic_en": "Subway Race Row",
+      "text_zh": "黃黑種族戰爭再升級。一個Asian girl喺地鐵直接搞到1488。成件事就係咁，冇乜好多解釋。",
+      "text_en_b1": "The yellow-versus-black race war is intensifying. An Asian girl went full 1488 on the subway. The post also includes a video of the incident for people to review.",
+      "text_en_b2": "The so-called yellow-versus-black race war is escalating once again. An Asian girl went full 1488 directly on the subway, turning an ordinary journey into a public confrontation. The original post gives very few explanations and simply presents the incident as it happened, almost as though no context is necessary. However, it also includes a video of the argument, allowing viewers to watch the episode and judge what really took place.",
+      "text_en_c1": "The yellow-versus-black race war is escalating once again, and this time an Asian girl went full 1488 on the subway. Rather than trying to untangle what was actually said or done, the footage speaks for itself. A video of the incident accompanies the post, and it is well worth reviewing for anyone following the thread, because whatever interpretation you bring to it, the underlying clash is unmistakable. Tensions are running hotter with every passing week, and nobody involved appears willing to de-escalate. The post itself offers little explanation.",
+      "text_en_c2": "The racial conflict between Asian and Black commuters has escalated once again, this time erupting on the subway after an Asian girl went full 1488, apparently provoking a highly charged confrontation with a Black passenger. The original post offers little substantive explanation, relying instead on the emotional immediacy of the incident and the inflammatory shorthand common to online arguments. A video of the altercation is included so that readers can examine the footage and draw their own conclusions. As with many disputes circulated online, the available context is conspicuously thin, while the racial framing is aggressively emphatic.",
+      "source_url": "https://boards.4chan.org/pol/thread/547795955",
+      "source_hint": "A /pol/ post about an Asian girl confronting someone on a subway."
+    },
+    {
+      "id": "fit-77656759",
+      "category": "mma/fitness",
+      "topic_zh": "淨係三大唔夠",
+      "topic_en": "Big Three Aren’t Enough",
+      "text_zh": "淨做powerlifting同Big 3唔夠，好多新手就係中咗呢個trap。肥到連尿尿都見唔到， jogging半里就心臟爆嘅人，仲會話淨係compound、heavy lift同食多就得。我用咗幾年powershitting，數字升咗，但成個人仍然係肥廢。",
+      "text_en_b1": "Powerlifting and the Big 3 are not enough. Many newbies fall into this trap. Obese lifters who cannot see their dick while pissing or run half a mile without cardiac arrest still say lifting heavy compounds and eating big is enough. My lifts increased, but I remained an unhealthy, obese slob.",
+      "text_en_b2": "Doing nothing except powerlifting and the Big Three is not enough, although many beginners fall into exactly this trap. Some obese lifters cannot even see their penis while urinating or run half a mile without feeling as though their heart will explode, yet they still claim that heavy compound lifts and eating more will solve everything. After several years of powerlifting, my numbers did improve, but I remained fat, unhealthy, and completely out of shape.",
+      "text_en_c1": "Powerlifting and the Big Three simply are not enough, and far too many newbies fall straight into that trap. Lifters so fat they cannot see their own genitals while urinating, or who break into a cardiac episode after jogging half a mile, still cheerfully insist that heavy compounds and eating big will sort everything out. I spent years powerlifting, and while my numbers climbed steadily, the rest of me remained an unhealthy, obese slob. Strength alone will not fix a diet that is fundamentally broken, and no amount of PRs changes that.",
+      "text_en_c2": "Powerlifting and the Big Three are not sufficient, despite the frequency with which beginners treat them as a complete formula for physical development. The trap is obvious once stated plainly: lifters so obese that they cannot see their genitals while urinating, or run half a mile without feeling as though their heart might give out, continue insisting that heavy compounds and eating more are all that matter. I spent several years powerbuilding, and although my numbers rose steadily, my overall health did not. Stronger lifts did not compensate for profound excess weight or an otherwise neglected lifestyle.",
+      "source_url": "https://boards.4chan.org/fit/thread/77656759",
+      "source_hint": "A /fit/ post argues that strength-only training does not guarantee health or a good physique."
+    },
+    {
+      "id": "anime-292829980",
+      "category": "anime/culture",
+      "topic_zh": "高达漫画家离世",
+      "topic_en": "Gundam Artist Passes",
+      "text_zh": "Kazuhisa Kondo離世。佢為Gundam Ace寫咗好多作品，包括Rebirth of Zeon、MS Senki REBOOT同Mobile Suit Gundam 0079 Side Story。多謝佢一直以來嘅貢獻。",
+      "text_en_b1": "RIP Kazuhisa Kondo. The Gundam Ace magazine announced that the manga artist passed away on December 11. He created numerous works for the magazine, including the Rebirth of Zeon series, MS Senki REBOOT, and Mobile Suit Gundam 0079 Side Story. The magazine thanked readers for their support.",
+      "text_en_b2": "Kazuhisa Kondo has passed away. Gundam Ace magazine announced that the renowned manga artist died on December 11, and the entire community was left in shock. Over the years, Kondo produced numerous works for the magazine, including Rebirth of Zeon, MS Senki REBOOT, and Mobile Suit Gundam 0079 Side Story. His dedication and undeniable contribution to Gundam will be remembered, and the magazine sincerely thanked readers for their continued support.",
+      "text_en_c1": "RIP Kazuhisa Kondo. The Gundam Ace magazine has announced that the manga artist passed away on December 11. Over the years he produced a substantial body of work for the publication, among them the Rebirth of Zeon series, MS Senki REBOOT, and Mobile Suit Gundam 0079 Side Story — titles that earned him a devoted following among readers of the franchise. The magazine concluded by thanking its readers for the support they have consistently shown. His contribution to the Gundam universe will not be forgotten, and our condolences go out to his family and colleagues.",
+      "text_en_c2": "Kazuhisa Kondo has died, leaving behind a substantial and highly valued body of work in the world of Gundam manga. Gundam Ace announced on December 11 that the artist had passed away, confirming the news to a readership that had followed his career closely. Kondo created numerous works for the magazine, among them the Rebirth of Zeon series, MS Senki REBOOT and Mobile Suit Gundam 0079 Side Story. Each title contributed distinct material to the franchise’s sprawling mythology and helped enrich its long-running appeal. The magazine also expressed its gratitude to readers for their continued support and offered condolences.",
+      "source_url": "https://boards.4chan.org/a/thread/292829980",
+      "source_hint": "An /a/ thread reports the death of Gundam manga artist Kazuhisa Kondo."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-15",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "biz-63061406",
+      "topic_en": "Gold at Ten Thousand",
+      "topic_zh": "金價一萬預言",
+      "category": "trading",
+      "files": {
+        "b1": "clip-biz-63061406-b1.mp3",
+        "b2": "clip-biz-63061406-b2.mp3",
+        "c1": "clip-biz-63061406-c1.mp3",
+        "c2": "clip-biz-63061406-c2.mp3"
+      }
+    },
+    {
+      "id": "biz-63065174",
+      "topic_en": "Link Price Prediction",
+      "topic_zh": "LINK月三十瘋炒",
+      "category": "trading",
+      "files": {
+        "b1": "clip-biz-63065174-b1.mp3",
+        "b2": "clip-biz-63065174-b2.mp3",
+        "c1": "clip-biz-63065174-c1.mp3",
+        "c2": "clip-biz-63065174-c2.mp3"
+      }
+    },
+    {
+      "id": "civil-63056965",
+      "topic_en": "Cheap Land Compound",
+      "topic_zh": "偏地生活成本",
+      "category": "civil/structure",
+      "files": {
+        "b1": "clip-civil-63056965-b1.mp3",
+        "b2": "clip-civil-63056965-b2.mp3",
+        "c1": "clip-civil-63056965-c1.mp3",
+        "c2": "clip-civil-63056965-c2.mp3"
+      }
+    },
+    {
+      "id": "tech-110608332",
+      "topic_en": "Local AI on 8GB",
+      "topic_zh": "8GB跑本地AI",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-tech-110608332-b1.mp3",
+        "b2": "clip-tech-110608332-b2.mp3",
+        "c1": "clip-tech-110608332-c1.mp3",
+        "c2": "clip-tech-110608332-c2.mp3"
+      }
+    },
+    {
+      "id": "hk-547795955",
+      "topic_en": "Subway Race Row",
+      "topic_zh": "港鐵種族爭議",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-hk-547795955-b1.mp3",
+        "b2": "clip-hk-547795955-b2.mp3",
+        "c1": "clip-hk-547795955-c1.mp3",
+        "c2": "clip-hk-547795955-c2.mp3"
+      }
+    },
+    {
+      "id": "fit-77656759",
+      "topic_en": "Big Three Aren’t Enough",
+      "topic_zh": "淨係三大唔夠",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-fit-77656759-b1.mp3",
+        "b2": "clip-fit-77656759-b2.mp3",
+        "c1": "clip-fit-77656759-c1.mp3",
+        "c2": "clip-fit-77656759-c2.mp3"
+      }
+    },
+    {
+      "id": "anime-292829980",
+      "topic_en": "Gundam Artist Passes",
+      "topic_zh": "高达漫画家离世",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-anime-292829980-b1.mp3",
+        "b2": "clip-anime-292829980-b2.mp3",
+        "c1": "clip-anime-292829980-c1.mp3",
+        "c2": "clip-anime-292829980-c2.mp3"
+      }
+    }
+  ]
+}
