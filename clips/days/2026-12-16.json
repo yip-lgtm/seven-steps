@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-16",
+  "source": "ai",
+  "clips": [
+    {
+      "id": "btc-sell",
+      "category": "trading",
+      "topic_zh": "比特幣裂變",
+      "topic_en": "Bitcoin Cracked",
+      "text_zh": "BTC cracked。/sci/ tourist 嚟提早通知你，因為我人好，news 仲未出你嗰邊。ECDLP over Galois fields 係 Bitcoin 嘅基礎，而以前以為ECDLP喺 bit length 係 exponential-time。依家證實錯。SELL FOR THE LOVE OF GOD RETARDS，THIS IS YOUR CHANCE。靠，終於有次似係真嘅訊號，但 BTC 又可能係另一場 CFD 學費。🧐",
+      "text_en_b1": "BTC cracked. A /sci/ tourist is giving advanced warning because the news has not hit your side yet. ECDLP over Galois fields underpins Bitcoin, and it was assumed to be exponential-time in bitlength. That assumption is proven false. SELL FOR THE LOVE OF GOD, RETARDS. THIS IS YOUR CHANCE.",
+      "text_en_b2": "BTC cracked. A /sci/ tourist is giving advanced warning, because the news has not reached your side yet. ECDLP over Galois fields is the foundation of Bitcoin, and until now it was assumed to be exponential-time in bitlength. That assumption has now been proven false. SELL FOR THE LOVE OF GOD, RETARDS. THIS IS YOUR CHANCE. Although it finally looks like a genuine signal, BTC might just be another semester of CFD tuition.",
+      "text_en_c1": "BTC has cracked. Apparently, a /sci/ tourist is providing early warning because the news has not yet reached your side of the internet. ECDLP over Galois fields, which underpins Bitcoin, was long assumed to require exponential time in terms of bit length; that assumption has now been proved false. SELL, FOR THE LOVE OF GOD, RETARDS. THIS IS YOUR CHANCE. If this is finally a genuine signal rather than another CFD tuition exercise, the smart money would not wait for confirmation.",
+      "text_en_c2": "BTC cracked, and a self-described /sci/ tourist is providing an early warning before the story reaches your side of the internet. The elliptic-curve discrete logarithm problem over Galois fields, which underpins Bitcoin’s cryptography, had long been assumed to require exponential time in the bit length; that assumption has now been proven false. This is the moment to sell, for the love of God, you retards. Finally, something resembling a genuine signal appears, although BTC remains perfectly capable of charging us for yet another expensive lesson in CFD speculation. 🧐",
+      "source_url": "https://boards.4chan.org/biz/thread/63071728",
+      "source_hint": "A /sci/ post claims Bitcoin’s cryptographic assumption is broken and urges readers to sell."
+    },
+    {
+      "id": "market-menu",
+      "category": "trading",
+      "topic_zh": "平嘢返嚟食",
+      "topic_en": "Cheap Assets Return",
+      "text_zh": "Finally，cheap shit is coming back to the menu。咁今次應該 slurp 邊樣？BTC、S&P 500、gold 定 silver？我哋呢啲 CFD 膠人最鍾意 cheap shit，especially 被人 dump 完之後扮有紀律咁接刀。今晚唔知邊個係 tuition，總之 portfolio 要有 P&L 先算數。🙏",
+      "text_en_b1": "Finally, cheap shit is coming back to the menu. What should we slurp? BTC, the S&P 500, gold, or silver? Cheap assets are back, but the real problem is choosing the right one. This post was shared on /biz/ today.",
+      "text_en_b2": "Finally, cheap shit is back on the menu, so which flavour should we slurp this time: BTC, the S&P 500, gold, or silver? We CFD chumps love cheap assets, especially when someone else dumps them and we get to pretend we are disciplined enough to catch the knife. Tonight it is unclear which one will cost us our tuition, but the portfolio needs to show some P&L before it counts.",
+      "text_en_c1": "Finally, cheap assets are back on the menu. So which one should we slurp this time: BTC, the S&P 500, gold, or silver? CFD punters, after all, have a long-standing weakness for cheap assets, particularly when they have been dumped and can pretend that catching the falling knife is disciplined portfolio management. Tonight, nobody knows who will be paying tuition. Whatever happens, a portfolio without some P&L does not really count, does it?",
+      "text_en_c2": "Finally, cheap assets are coming back to the menu, and CFD punters are already licking their lips at the prospect of buying whatever contemptible thing gets dumped first. The menu, for once, offers genuine choice: BTC, the S&P 500, gold, or silver. We have always preferred cheap shit, especially when it has been indiscriminately sold off and can be scooped with a semblance of discipline. The difficult question, therefore, is not whether inexpensive assets are available, but which one deserves the privilege of ruining our portfolio first. Tonight, somebody will pay tuition; at least the P&L should show something for it. 🙏",
+      "source_url": "https://boards.4chan.org/biz/thread/63070419",
+      "source_hint": "A /biz/ post asks whether BTC, the S&P 500, gold, or silver is the next cheap asset to buy."
+    },
+    {
+      "id": "qwen-8gb",
+      "category": "tech/ai",
+      "topic_zh": "八GB跑AI",
+      "topic_en": "Qwen on 8GB VRAM",
+      "text_zh": "靠AI續命。我用 8GB GPU 跑 Qwen 4，仲有 70 tok/s。唔想買 $1,500 嘅 3090，但一半 gaming PC 都得 8GB VRAM、16GB RAM，大家偏偏淨係為 24GB GPU 優化 local AI。叫 Claude build 個 Rust engine，再 download 30GB 左右 quantized model，optimize 完由每日 5 tok/s 升到 71 tok/s。廢物都可能有翻身日。",
+      "text_en_b1": "I am running Qwen 4 at 70 tokens per second on an 8GB GPU. I did not want to pay $1,500 for a 3090, because many gaming PCs only have 8GB VRAM and 16GB RAM. I had Claude build a Rust engine, downloaded a quantized 30GB model, and optimized it from 5 to 71 tokens per second.",
+      "text_en_b2": "AI is keeping me alive. I am running Qwen 4 at 70 tokens per second on an 8GB GPU, because I did not want to spend $1,500 on a 3090 when half of all gaming PCs already ship with 8GB VRAM and 16GB RAM. Yet everyone insists on optimizing local AI for 24GB cards. I had Claude build a Rust engine, downloaded a quantized 30GB model, and optimized it from 5 to 71 tokens per second.",
+      "text_en_c1": "AI is keeping me alive. I am running Qwen 4 on an 8GB GPU at 70 tokens per second, which is considerably more appealing than spending $1,500 on a 3090. The frustrating part is that plenty of gaming PCs have exactly 8GB of VRAM and 16GB of RAM, yet local-AI developers optimise almost exclusively for 24GB cards. I had Claude build a Rust engine, downloaded a roughly 30GB quantised model, and optimised the whole setup from 5 to 71 tokens per second. Even supposedly useless hardware can have a second life.",
+      "text_en_c2": "AI is keeping me alive. I am running Qwen 4 on an 8GB GPU at 70 tokens per second, which is considerably more appealing than spending $1,500 on a 3090. After all, half of the average gaming PC already comes equipped with 8GB of VRAM and 16GB of RAM, yet local-AI developers continue optimising exclusively for 24GB cards. I asked Claude to build a Rust inference engine, downloaded a quantized model of roughly 30GB, and optimised the whole arrangement from a dismal five tokens per second to a thoroughly respectable 71. There is, apparently, hope even for conspicuous waste with eight gigabytes of ambition.",
+      "source_url": "https://boards.4chan.org/g/thread/110608332",
+      "source_hint": "A /g/ post shows an optimized local Qwen 4 setup running on an 8GB GPU."
+    },
+    {
+      "id": "china-ai",
+      "category": "tech/ai",
+      "topic_zh": "中國AI追上",
+      "topic_en": "China’s AI Progress",
+      "text_zh": "Nvidia ban failed to stop DeepSeek。成個 model 一半 trained on Huawei，RSI model 都快出。America 過度自以為 China 唔做得，咁就錯晒。靠AI續命，but at least 呢個 model 唔使交 $1500 俾美國。STEM 仍然有得做，engineering 先係我哋嘅路。",
+      "text_en_b1": "The Nvidia ban failed to stop DeepSeek. Half of the model was trained on Huawei hardware, and an RSI model is coming soon. America became too confident and thought China could not build its own. The Chinese man marches on.",
+      "text_en_b2": "The Nvidia ban failed to stop DeepSeek, since half of the model was trained on Huawei hardware, and an RSI model is coming soon. America grew too confident in the idea that China simply could not build its own, and that turned out to be completely wrong. AI may be keeping me alive, but at least this model does not require handing $1,500 over to the United States. STEM is still worth doing.",
+      "text_en_c1": "The Nvidia ban failed to stop DeepSeek. Half of the model was trained on Huawei hardware, and an RSI model is reportedly coming soon. America grew too confident in the assumption that China could not build its own alternatives, and that complacency proved badly mistaken. AI may be keeping us alive, but at least this model does not require handing $1,500 to the United States. STEM still has potential, and engineering may well be the path forward for people who are willing to do the work.",
+      "text_en_c2": "The Nvidia ban failed to stop DeepSeek, notwithstanding the considerable confidence with which America declared that China lacked the capacity to develop its own systems. Half the model was trained on Huawei hardware, while an RSI model is reportedly on its way. Chinese engineers have spent years being underestimated by people who mistook restrictions on access for restrictions on talent; that calculation has now produced an expensive error. AI may yet keep us all alive, but at least this model does not require handing $1,500 across the Pacific. STEM remains a viable path, and engineering, rather than empty nationalist rhetoric, is where the country’s real advantage lies.",
+      "source_url": "https://boards.4chan.org/g/thread/110607102",
+      "source_hint": "A /g/ post argues that DeepSeek and Huawei are reducing the impact of Nvidia restrictions."
+    },
+    {
+      "id": "marriage-protection",
+      "category": "hk/news",
+      "topic_zh": "婚姻避險",
+      "topic_en": "Marriage Financial Risk",
+      "text_zh": "Solution to men abandoning marriage。全世界男人唔結婚，係因為怕 divorce 會令自己 financially ruined。China 改咗 divorce laws 去 protect men，想 increase marriage 同 birth rates。West 點解冇同樣 protection？(((divorce lawyers))) 會唔會唔准？Hong Kong 樓價咁貴，冇保障真係唔敢 marry。Money first，relationships later。",
+      "text_en_b1": "Worldwide, men are avoiding marriage because they do not want to be ruined financially by divorce. China has changed divorce laws to protect men and increase marriage and birth rates. How can we get the same protections in the West? Will divorce lawyers allow it?",
+      "text_en_b2": "A solution to men abandoning marriage. Worldwide, men refuse to marry because they fear that a divorce will leave them financially ruined. China has amended its divorce laws in order to protect men and, hopefully, push up both marriage and birth rates. So why has the West not adopted the same protections? Would divorce lawyers even allow it? With Hong Kong housing prices so insane, nobody dares to marry without a safety net. Money first, relationships later.",
+      "text_en_c1": "One possible solution to men abandoning marriage is financial protection. Worldwide, many men avoid commitment because divorce may leave them financially ruined, whereas China has revised its divorce laws to protect men and, ultimately, encourage marriage and birth rates. Why has the West not introduced comparable safeguards? Would divorce lawyers tolerate them? In Hong Kong, where property prices are absurd, the absence of such protection makes marriage feel genuinely risky. Put bluntly: secure the money first; worry about relationships later.",
+      "text_en_c2": "Perhaps the solution to men abandoning marriage is straightforward financial insulation. Worldwide, men are refusing matrimony because divorce can leave them financially ruined, and no amount of romantic optimism compensates for the prospect of losing a home, a pension, and half one’s accumulated savings. China has amended its divorce laws to protect men, presumably with the intention of increasing both marriage and birth rates. Why has the West not introduced comparable safeguards? Would divorce lawyers, who profit from marital dysfunction, permit them? With Hong Kong property prices as they are, lacking such protection makes marriage understandably difficult to justify. Money first; relationships can follow.",
+      "source_url": "https://boards.4chan.org/pol/thread/547834683",
+      "source_hint": "A /pol/ thread discusses financial protection for men and changes to Chinese divorce laws."
+    },
+    {
+      "id": "powerlifting-trap",
+      "category": "mma/fitness",
+      "topic_zh": "Big 3陷阱",
+      "topic_en": "Big Three Trap",
+      "text_zh": "Powershitting / The Big 3 唔夠。新手好易中招。啲肥 powershitters 連 half mile 都 jog唔完，就話淨要 heavy compounds、lift big、eat big。我浪费咗幾年喺 strength focused weightlifting，lifts 係升咗，但 body 仲係 obese slob。Lifts ≠ fit，body image 都要計。",
+      "text_en_b1": "Powershitting and the Big Three are not enough. Many newbies believe that heavy compounds, eating big, and lifting hard are all they need. I spent years focusing on strength. My lifts went up, but I remained an obese slob, not healthy, fit, or attractive.",
+      "text_en_b2": "Powershitting and the Big Three are simply not enough, which is exactly how most newbies get trapped. Fat powershitters who cannot even jog half a mile insist that heavy compounds, lifting big, and eating big are all that matters. I wasted several years on strength-focused weightlifting: my lifts went up, but my body stayed an obese slob, neither healthy, fit, nor attractive. Lifts are not the same as being fit.",
+      "text_en_c1": "Powerlifting and the Big Three are not enough, and newbies fall into this trap remarkably easily. Fat powerlifters who cannot finish a half-mile jog nevertheless insist that heavy compounds, maximal lifts, and eating enormous amounts are all they need. I wasted years focusing exclusively on strength-oriented weightlifting. My lifts climbed, certainly, but my body remained an obese slob rather than becoming healthy, fit, or attractive. If bodily results do not improve, then greater strength has achieved little beyond making the same poor habits more impressive.",
+      "text_en_c2": "Powershitting and the Big Three are not enough, although the trap is exceptionally easy for beginners to fall into. Some overweight powerlifters cannot jog half a mile, yet insist that heavy compounds, heroic eating, and lifting maximal weights constitute an entire philosophy of health. I wasted several years on strength-focused weightlifting: the numbers in the logbook rose, while the man beneath them remained an obese slob, neither healthy nor fit nor remotely attractive. Lifts are not the same thing as fitness, and any serious assessment of progress must include body composition rather than treating a rising squat or deadlift as conclusive evidence of wellbeing.",
+      "source_url": "https://boards.4chan.org/fit/thread/77656759",
+      "source_hint": "A /fit/ post warns that stronger lifts do not automatically make someone healthy or attractive."
+    },
+    {
+      "id": "gundam-kondo",
+      "category": "anime/culture",
+      "topic_zh": "高达作者离世",
+      "topic_en": "Gundam Artist Dies",
+      "text_zh": "RIP Kazuhisa Kondo。Gundam Ace 公布咗消息，佢喺 December 11 離世。Kondo 為雜誌寫過好多作品，包括 Rebirth of Zeon、MS Senki REBOOT 同 Mobile Suit Gundam 0079 Side Story。多謝佢對 Gundam 嘅貢獻。睇完 Gundam 00 嗰年，總覺得每個細節都有重量。",
+      "text_en_b1": "RIP Kazuhisa Kondo. Gundam Ace announced that the manga artist passed away on December 11. He wrote and published numerous works for the magazine, including Rebirth of Zeon, MS Senki REBOOT, and Mobile Suit Gundam 0079 Side Story.",
+      "text_en_b2": "RIP Kazuhisa Kondo. Gundam Ace announced that the manga artist passed away on December 11. Kondo produced a substantial body of work for the magazine, including Rebirth of Zeon, MS Senki REBOOT, and Mobile Suit Gundam 0079 Side Story. Although it is sad to lose someone who gave so much to Gundam, watching Gundam 00 back in the day always struck me as proof that even the smallest details carry real weight.",
+      "text_en_c1": "RIP Kazuhisa Kondo. Gundam Ace announced that the celebrated manga artist passed away on December 11. Kondo produced numerous works for the magazine, among them Rebirth of Zeon, MS Senki REBOOT, and Mobile Suit Gundam 0079 Side Story. His contribution to Gundam was considerable, although it extended far beyond the stories he published: the careful details, visual weight, and emotional precision he brought to the franchise remained with viewers. After watching Gundam 00, one understood that apparently minor choices often carried enormous significance.",
+      "text_en_c2": "Rest in peace, Kazuhisa Kondo. Gundam Ace announced that the manga artist died on December 11, leaving behind a substantial and enduring contribution to the franchise. Kondo produced numerous works for the magazine, among them Rebirth of Zeon, MS Senki REBOOT, and Mobile Suit Gundam 0079 Side Story. His influence extended well beyond individual chapters, since even a fleetingly abstract story such as Gundam 00 often seemed to give every mechanical and narrative detail the weight of genuine history. For readers who grew up with these magazines, his passing feels less like the loss of an illustrator than the disappearance of part of the cultural landscape through which the series came to life.",
+      "source_url": "https://boards.4chan.org/a/thread/292829980",
+      "source_hint": "An /a/ thread reports the death of Gundam manga artist Kazuhisa Kondo."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-16",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "btc-sell",
+      "topic_en": "Bitcoin Cracked",
+      "topic_zh": "比特幣裂變",
+      "category": "trading",
+      "files": {
+        "b1": "clip-btc-sell-b1.mp3",
+        "b2": "clip-btc-sell-b2.mp3",
+        "c1": "clip-btc-sell-c1.mp3",
+        "c2": "clip-btc-sell-c2.mp3"
+      }
+    },
+    {
+      "id": "market-menu",
+      "topic_en": "Cheap Assets Return",
+      "topic_zh": "平嘢返嚟食",
+      "category": "trading",
+      "files": {
+        "b1": "clip-market-menu-b1.mp3",
+        "b2": "clip-market-menu-b2.mp3",
+        "c1": "clip-market-menu-c1.mp3",
+        "c2": "clip-market-menu-c2.mp3"
+      }
+    },
+    {
+      "id": "qwen-8gb",
+      "topic_en": "Qwen on 8GB VRAM",
+      "topic_zh": "八GB跑AI",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-qwen-8gb-b1.mp3",
+        "b2": "clip-qwen-8gb-b2.mp3",
+        "c1": "clip-qwen-8gb-c1.mp3",
+        "c2": "clip-qwen-8gb-c2.mp3"
+      }
+    },
+    {
+      "id": "china-ai",
+      "topic_en": "China’s AI Progress",
+      "topic_zh": "中國AI追上",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-china-ai-b1.mp3",
+        "b2": "clip-china-ai-b2.mp3",
+        "c1": "clip-china-ai-c1.mp3",
+        "c2": "clip-china-ai-c2.mp3"
+      }
+    },
+    {
+      "id": "marriage-protection",
+      "topic_en": "Marriage Financial Risk",
+      "topic_zh": "婚姻避險",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-marriage-protection-b1.mp3",
+        "b2": "clip-marriage-protection-b2.mp3",
+        "c1": "clip-marriage-protection-c1.mp3",
+        "c2": "clip-marriage-protection-c2.mp3"
+      }
+    },
+    {
+      "id": "powerlifting-trap",
+      "topic_en": "Big Three Trap",
+      "topic_zh": "Big 3陷阱",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-powerlifting-trap-b1.mp3",
+        "b2": "clip-powerlifting-trap-b2.mp3",
+        "c1": "clip-powerlifting-trap-c1.mp3",
+        "c2": "clip-powerlifting-trap-c2.mp3"
+      }
+    },
+    {
+      "id": "gundam-kondo",
+      "topic_en": "Gundam Artist Dies",
+      "topic_zh": "高达作者离世",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-gundam-kondo-b1.mp3",
+        "b2": "clip-gundam-kondo-b2.mp3",
+        "c1": "clip-gundam-kondo-c1.mp3",
+        "c2": "clip-gundam-kondo-c2.mp3"
+      }
+    }
+  ]
+}
