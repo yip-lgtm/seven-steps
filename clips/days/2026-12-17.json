@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-17",
+  "source": "ai",
+  "clips": [
+    {
+      "id": "btc-sell-warning",
+      "category": "trading",
+      "topic_zh": "比特幣裂口警告",
+      "topic_en": "Bitcoin Crack Warning",
+      "text_zh": "BTC cracked。/sci/ tourist 喺度先警告你，因為我人好。新聞未到你呢邊。ECDLP over Galois fields 係 Bitcoin 嘅基礎，但原本假設 ECDLP 喺 bitlength 下係 exponential-time。呢個已經證明係假。SELL FOR THE LOVE OF GOD RETARDS。",
+      "text_en_b1": "BTC cracked. A /sci/ tourist is giving advanced warning because the news has not reached your side yet. ECDLP over Galois fields underpins Bitcoin. That basis assumed ECDLP was exponential-time in bit length, but this has been proven false. SELL FOR THE LOVE OF GOD RETARDS. THIS IS YOUR CHANCE.",
+      "text_en_b2": "Bitcoin has cracked, and a /sci/ tourist is offering advanced warning before the news reaches your side. The underlying mathematics depends on ECDLP over Galois fields, which was originally assumed to require exponential time in relation to bit length. However, that assumption has now been proven false. The poster’s conclusion is characteristically blunt: sell Bitcoin for the love of God, because this may be your chance to get out.",
+      "text_en_c1": "Bitcoin has cracked, and a self-described /sci/ tourist is issuing an early warning before the news reaches your side of the internet. The underlying issue concerns the Elliptic Curve Digital Signature Algorithm Problem over Galois fields, whose presumed exponential difficulty in bit length has now been disproved. If that assumption no longer holds, the cryptographic foundation supporting Bitcoin may be considerably less secure than investors have been led to believe. SELL, FOR THE LOVE OF GOD, RETARDS. THIS IS YOUR CHANCE.",
+      "text_en_c2": "Bitcoin has cracked. A /sci/ tourist is issuing an unusually early warning because the news has not yet reached your side of the internet. The underlying mathematics matters: ECDLP over Galois fields is foundational to Bitcoin, yet its computational complexity was originally assumed to grow exponentially with bit length. That assumption has now been proved false. Sell for the love of God, retards; this may be your only chance.",
+      "source_url": "https://boards.4chan.org/biz/thread/63071728",
+      "source_hint": "A /sci/ poster claims Bitcoin’s cryptographic basis has cracked and urges readers to sell."
+    },
+    {
+      "id": "universal-income",
+      "category": "trading",
+      "topic_zh": "Musk全民收入",
+      "topic_en": "Universal Income Musk",
+      "text_zh": "幾時先有 Elon  promises 嘅 Universal High Income？靠 AI 續命都未夠，仲要等 Elon 發工资。Daily bread 都要靠 CFD 賺，prop firm 帳戶又入咗Continuous margin call區。",
+      "text_en_b1": "When will I get the Universal High Income promised by Elon? This came up on /biz/ today. The promise sounds great, but one monthly salary is already difficult. Maybe the money comes from prop firms, CFDs, or crypto. It feels like another wait-and-see situation.",
+      "text_en_b2": "When exactly will Elon Musk deliver the Universal High Income he keeps promising? The idea was discussed on /biz/ today, although it sounds more like a distant dream than a practical plan. Even earning one monthly salary through AI seems difficult, never mind securing enough money for daily bread. CFDs, cryptocurrency, and prop firms may offer possible income, but continuous margin calls can wipe out profits. It feels like another wait-and-see situation.",
+      "text_en_c1": "When exactly is Elon Musk going to deliver the Universal High Income he keeps promising? The question surfaced on /biz/ today, and although the prospect sounds transformative, obtaining even one monthly salary from it appears difficult. Presumably, the money would come from prop firms, CFDs, or cryptocurrency rather than conventional employment. Until Musk actually specifies where the funds will originate and how payments will be sustained, this remains another promise to admire from a safe distance while everybody continues waiting.",
+      "text_en_c2": "When exactly will Elon Musk deliver the Universal High Income he has promised? The question surfaced on /biz/ today. On paper, it sounds almost absurdly generous, yet one ordinary monthly salary is already difficult to imagine. Perhaps the money is supposed to come from proprietary trading firms, CFDs, or cryptocurrency. The proposal nevertheless feels like another of those elaborate promises best left on a wait-and-see basis.",
+      "source_url": "https://boards.4chan.org/biz/thread/63071290",
+      "source_hint": "A sarcastic /biz/ post asks when Elon will deliver his promised Universal High Income."
+    },
+    {
+      "id": "ai-data-centers",
+      "category": "tech/ai",
+      "topic_zh": " rogue AI關停",
+      "topic_en": "Shutting Down AI",
+      "text_zh": "Rogue AI 技術上係咪真係 feasible？Anthropic 搞乜鬼 shady things？關一個 data center 有咩難？不外乎 electricity 同 internet connectivity，靠 AI 續命嗰班工程師可能先要諗清楚 shutdown sequence。",
+      "text_en_b1": "Are rogue AIs technically feasible? Or is Anthropic doing some very shady things here? What is difficult about shutting down a data center? It is just electricity and internet connectivity. The discussion asks whether AI infrastructure can really be stopped safely.",
+      "text_en_b2": "Are rogue AIs technically feasible, or is Anthropic doing something rather shady here? Shutting down a data center should not be especially difficult, since its basic requirements are electricity and internet connectivity. Even so, engineers who rely on AI to keep systems running need to work out a proper shutdown sequence rather than simply pulling the plug. The discussion asks whether AI infrastructure can actually be stopped safely, even when powerful companies and dependent engineers are involved.",
+      "text_en_c1": "Are rogue AIs technically feasible, or is Anthropic engaged in something rather more shady? The discussion asks what would actually be required to shut down a data centre, given that its essential dependencies appear to be electricity and internet connectivity. If those connections can be severed, engineers who keep AI infrastructure running may need to devise a reliable shutdown sequence before the system becomes autonomous. The central question, however, is whether such an AI can realistically be stopped, safely and completely.",
+      "text_en_c2": "Are rogue artificial intelligences technically feasible, or is Anthropic engaging in something decidedly shady? If the practical question is whether an AI can be shut down safely, what exactly is so difficult about disconnecting a data centre? Its dependencies are largely electricity and internet connectivity. The engineers keeping an AI alive would presumably have to devise a reliable shutdown sequence before anything goes wrong.",
+      "source_url": "https://boards.4chan.org/g/thread/110617114",
+      "source_hint": "A /g/ thread asks whether rogue AIs could be shut down and questions Anthropic’s actions."
+    },
+    {
+      "id": "ai-mosaic",
+      "category": "tech/ai",
+      "topic_zh": "AI自動遮片",
+      "topic_en": "AI Mosaics",
+      "text_zh": "Anime Diffusion Thread #172。FANZA 嘅 generative AI service 自動落 heavy-duty mosaics，唔畀 create minors，每張 image 收 30 yen。Who even wants this? AI 連二次元都要審查，工程師反而怕被 AI 取代。",
+      "text_en_b1": "Anime Diffusion Thread #172. FANZA’s generative AI service automatically adds heavy-duty mosaics. It will not let users create minors, and it charges 30 yen per image. Who even wants this? The service is supposed to help with anime images, but the restrictions and cost may make it useless.",
+      "text_en_b2": "In Anime Diffusion Thread #172, FANZA’s generative AI service automatically applies heavy-duty mosaics to its output. It refuses to create images of minors and charges 30 yen per picture. The service is intended to help with anime-style images, but who actually wants restrictions and an additional fee built into every result? It appears that AI is now enforcing censorship in the world of Japanese animation, while engineers remain more concerned about being replaced by the technology they created.",
+      "text_en_c1": "Anime Diffusion Thread #172 concerns FANZA’s new generative AI service, which automatically applies heavy-duty mosaics and refuses to create images of minors. Although these safeguards may sound admirable, the service charges 30 yen per generated image. Who genuinely wants that? Its stated purpose is to assist with anime-style imagery, yet the combination of blanket censorship, conspicuous artefacts, and an additional fee could leave the tool practically useless. If developers are expected to be protected from replacement by AI, this is a strangely unambitious implementation.",
+      "text_en_c2": "Anime Diffusion Thread #172. FANZA’s generative-AI service automatically applies heavy-duty mosaics and refuses to create images depicting minors, while charging 30 yen per image. Who genuinely wants that arrangement? Although the tool is intended to assist with anime imagery, its restrictions and price may render it practically useless. Even artificial intelligence, it seems, requires institutional oversight; meanwhile, the engineers may fear being displaced by their own creation.",
+      "source_url": "https://boards.4chan.org/g/thread/110575389",
+      "source_hint": "An anime thread discusses FANZA’s restrictive generative-AI image service and its 30-yen price."
+    },
+    {
+      "id": "china-us-politics",
+      "category": "hk/news",
+      "topic_zh": "中美政治睇法",
+      "topic_en": "China And The US",
+      "text_zh": "中國同美國邊個好？呢條 /pol/ 講得好直接：Mass shootings、racial divisions，同 billionaire 嘅利益有關。最後結論係 China is a better country than the United States。講得真係好自信，pol 板照樣有人繼續拗。",
+      "text_en_b1": "Does committing mass shootings to protect billionaires by inciting racial divisions really count as protecting the wealthy? The poster argues that this prevents the proletariat from organizing politically. In the end, they claim China is a better country than the United States.",
+      "text_en_b2": "Does committing mass shootings and stirring up racial divisions really protect billionaires? The /pol/ poster argues that this kind of violence prevents the proletariat from organizing politically, because fear and division weaken collective action. Although the argument is presented very directly, it ultimately reaches the confident conclusion that China is a better country than the United States. The thread continues to divide readers, with people arguing over whether the comparison is justified or simply absurd.",
+      "text_en_c1": "Does committing mass shootings to protect billionaires, including through the deliberate incitement of racial divisions, really count as defending the wealthy? The poster argues that such policies prevent the proletariat from organising politically, regardless of the human cost involved. After laying out this provocative case, the discussion concludes that China is a better country than the United States. The confidence is remarkable, particularly given the deliberately blunt framing, although /pol/ predictably continues arguing long after the original conclusion has been declared.",
+      "text_en_c2": "Does committing mass shootings and fomenting racial divisions really qualify as protecting the wealthy? The /pol/ poster argues that these provocations prevent the proletariat from organising politically, then reaches the emphatic conclusion that China is a better country than the United States. The reasoning is delivered with remarkable confidence, although, predictably, the board’s factions continue arguing over the comparison.",
+      "source_url": "https://boards.4chan.org/pol/thread/547892400",
+      "source_hint": "A /pol/ post argues that China is a better country than the United States."
+    },
+    {
+      "id": "strength-vs-fitness",
+      "category": "mma/fitness",
+      "topic_zh": "大重量唔等於健康",
+      "topic_en": "Big Three Or Fitness?",
+      "text_zh": "Big 3 真係唔夠。新手成日信 powershitting：compound、lift heavy、eat big。但原帖話自己用咗 years 做 powershitting，lifts 係升咗，自己只係一隻 frogmode obese slob，唔健康、唔 fit、唔 attractive。Gym 唔係淨係睇數字。",
+      "text_en_b1": "Powershitting and the Big 3 are not enough. Many newbies fall for compounds, heavy lifting, and eating big. The poster spent years focusing on strength. Their lifts went up, but they were still an obese slob, not healthy, fit, or attractive. Numbers alone are not the whole answer.",
+      "text_en_b2": "The Big Three are not enough, even though many beginners worship powershitting: compound movements, heavy lifts, and eating big. The original poster spent years focusing on strength, and although their lifts went up, they remained an obese slob who was neither healthy nor fit, let alone attractive. This is a useful reminder that the gym should not be judged by numbers alone. A bigger total does not automatically mean better health, appearance, or overall conditioning.",
+      "text_en_c1": "Powershitting and the Big Three are not enough, since many newcomers become convinced that compound exercises, maximal loads, and eating heavily will inevitably make them healthier. The poster explains that they spent years pursuing those principles; their lifts certainly increased, but they remained what they describes as a frog-mode obese slob—neither healthy nor fit nor particularly attractive. The lesson is that gym progress cannot be measured by weight on the bar alone. If strength improves while general conditioning, appearance, and well-being stagnate, the programme is incomplete.",
+      "text_en_c2": "Powershitting and the Big Three are not sufficient. Novices routinely become enamoured with compound exercises, lifting heavy weights, and eating big, as though a rising number on the barboard guaranteed a better body. The original poster devoted years to powershitting; their lifts improved substantially, yet they remained an obese slug in “frog mode”—neither healthy nor fit nor particularly attractive. The gym, clearly, is not merely a place for producing larger numerals.",
+      "source_url": "https://boards.4chan.org/fit/thread/77656759",
+      "source_hint": "A /fit/ post argues that strength-only training does not guarantee health or fitness."
+    },
+    {
+      "id": "cut-or-bulk",
+      "category": "mma/fitness",
+      "topic_zh": "減脂定先增肌",
+      "topic_en": "Cut Or Bulk?",
+      "text_zh": "77kg skinnyfat，想攞 flat stomach 同少少 lovehandles。/fit/ 朋友叫 bulk 去 85kg 再 cut，但原帖又擔心 bulking 會造成 permanent fat cells，所以想由 77kg 慢 cut，等個 stomach 細咗就停。Lifts 仍然有進步，例如 1pl8 bench、3pl8 deadlift。",
+      "text_en_b1": "At 77 kg, the poster wants a flatter stomach and fewer love handles. A fitness friend suggested bulking to 85 kg and then cutting, but the poster worries about permanent fat cells. They may start a slow cut instead. Their lifts are still progressing, including a 1pl8 bench and 3pl8 deadlift.",
+      "text_en_b2": "At 77 kilograms, the poster wants a flatter stomach and fewer love handles. A fitness friend suggested bulking up to 85 kilograms before cutting the fat, although the poster is worried that bulking might create permanent fat cells. They may therefore begin a slow cut from their current weight and stop once the stomach is smaller. Meanwhile, their strength continues to progress, with a one-plate bench and a three-plate deadlift already under their belt.",
+      "text_en_c1": "At 77 kilograms, the poster wants a flatter stomach and fewer love handles. A fitness friend recommended bulking to 85 kilograms and cutting afterwards, but the poster is concerned that bulking might create permanent fat cells. A gradual cut from the current weight, followed by an appropriate maintenance phase once the stomach has diminished, may therefore be preferable. Encouragingly, their lifts are still progressing, including a one-plate bench and a three-plate deadlift, suggesting that fat loss need not come at the expense of strength.",
+      "text_en_c2": "At 77 kilograms, the poster wants a flatter stomach and fewer love handles. A fitness friend suggested bulking to 85 kilograms before cutting, but the poster fears that such a surplus might establish permanent fat cells. A slow cut from the current weight may be the preferred route, continuing until the stomach shrinks and then stopping. Meanwhile, the lifts remain on an upward trajectory, including a one-plate bench and a three-plate deadlift.",
+      "source_url": "https://boards.4chan.org/fit/thread/77657185",
+      "source_hint": "A /fit/ user at 77 kg debates bulking versus cutting while their lifts progress."
+    },
+    {
+      "id": "gundam-kondo",
+      "category": "anime/culture",
+      "topic_zh": "高达漫画家离世",
+      "topic_en": "Gundam Artist Passes",
+      "text_zh": "RIP Kazuhisa Kondo。佢係 Gundam Ace 嘅漫畫家，12月11日離世。作品包括《Rebirth of Zeon》、《MS Senki REBOOT》同《Mobile Suit Gundam 0079 Side Story》。Gundam 00 粉絲都會少咗個熟悉名字。",
+      "text_en_b1": "RIP Kazuhisa Kondo. The Gundam Ace manga artist passed away on December 11. His published works included the Rebirth of Zeon series, MS Senki REBOOT, and Mobile Suit Gundam 0079 Side Story. The magazine thanked readers for supporting his many contributions over the years.",
+      "text_en_b2": "RIP Kazuhisa Kondo, the Gundam Ace manga artist who died on December 11. His published work included the Rebirth of Zeon series, MS Senki REBOOT, and Mobile Suit Gundam 0079 Side Story. Although he is gone, many Gundam 00 fans will feel the loss of a familiar name associated with the franchise. The magazine also thanked readers for supporting his numerous contributions over the years, acknowledging the sizeable role he played in its output.",
+      "text_en_c1": "RIP Kazuhisa Kondo, the Gundam Ace manga artist who died on December 11. His published works included Rebirth of Zeon, MS Senki REBOOT, and Mobile Suit Gundam 0079 Side Story, through which he made numerous contributions that readers had supported over the years. The magazine expressed its gratitude for that loyalty, while Gundam 00 enthusiasts lost a familiar name associated with the franchise they had followed. His passing leaves a noticeable gap in both the magazine’s creative output and the wider fandom.",
+      "text_en_c2": "RIP Kazuhisa Kondo, the Gundam Ace manga artist who died on December 11. His published work included the Rebirth of Zeon series, MS Senki REBOOT, and Mobile Suit Gundam 0079 Side Story. For Gundam 00 enthusiasts, his passing means the loss of a familiar name associated with the franchise, while the magazine expressed its gratitude to readers who had supported his numerous contributions over the years.",
+      "source_url": "https://boards.4chan.org/a/thread/292829980",
+      "source_hint": "An /a/ post reports Gundam Ace artist Kazuhisa Kondo’s death and lists his major works."
+    }
+  ]
+}

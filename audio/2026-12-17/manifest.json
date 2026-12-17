@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-17",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "btc-sell-warning",
+      "topic_en": "Bitcoin Crack Warning",
+      "topic_zh": "比特幣裂口警告",
+      "category": "trading",
+      "files": {
+        "b1": "clip-btc-sell-warning-b1.mp3",
+        "b2": "clip-btc-sell-warning-b2.mp3",
+        "c1": "clip-btc-sell-warning-c1.mp3",
+        "c2": "clip-btc-sell-warning-c2.mp3"
+      }
+    },
+    {
+      "id": "universal-income",
+      "topic_en": "Universal Income Musk",
+      "topic_zh": "Musk全民收入",
+      "category": "trading",
+      "files": {
+        "b1": "clip-universal-income-b1.mp3",
+        "b2": "clip-universal-income-b2.mp3",
+        "c1": "clip-universal-income-c1.mp3",
+        "c2": "clip-universal-income-c2.mp3"
+      }
+    },
+    {
+      "id": "ai-data-centers",
+      "topic_en": "Shutting Down AI",
+      "topic_zh": " rogue AI關停",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-ai-data-centers-b1.mp3",
+        "b2": "clip-ai-data-centers-b2.mp3",
+        "c1": "clip-ai-data-centers-c1.mp3",
+        "c2": "clip-ai-data-centers-c2.mp3"
+      }
+    },
+    {
+      "id": "ai-mosaic",
+      "topic_en": "AI Mosaics",
+      "topic_zh": "AI自動遮片",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-ai-mosaic-b1.mp3",
+        "b2": "clip-ai-mosaic-b2.mp3",
+        "c1": "clip-ai-mosaic-c1.mp3",
+        "c2": "clip-ai-mosaic-c2.mp3"
+      }
+    },
+    {
+      "id": "china-us-politics",
+      "topic_en": "China And The US",
+      "topic_zh": "中美政治睇法",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-china-us-politics-b1.mp3",
+        "b2": "clip-china-us-politics-b2.mp3",
+        "c1": "clip-china-us-politics-c1.mp3",
+        "c2": "clip-china-us-politics-c2.mp3"
+      }
+    },
+    {
+      "id": "strength-vs-fitness",
+      "topic_en": "Big Three Or Fitness?",
+      "topic_zh": "大重量唔等於健康",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-strength-vs-fitness-b1.mp3",
+        "b2": "clip-strength-vs-fitness-b2.mp3",
+        "c1": "clip-strength-vs-fitness-c1.mp3",
+        "c2": "clip-strength-vs-fitness-c2.mp3"
+      }
+    },
+    {
+      "id": "cut-or-bulk",
+      "topic_en": "Cut Or Bulk?",
+      "topic_zh": "減脂定先增肌",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-cut-or-bulk-b1.mp3",
+        "b2": "clip-cut-or-bulk-b2.mp3",
+        "c1": "clip-cut-or-bulk-c1.mp3",
+        "c2": "clip-cut-or-bulk-c2.mp3"
+      }
+    },
+    {
+      "id": "gundam-kondo",
+      "topic_en": "Gundam Artist Passes",
+      "topic_zh": "高达漫画家离世",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-gundam-kondo-b1.mp3",
+        "b2": "clip-gundam-kondo-b2.mp3",
+        "c1": "clip-gundam-kondo-c1.mp3",
+        "c2": "clip-gundam-kondo-c2.mp3"
+      }
+    }
+  ]
+}
