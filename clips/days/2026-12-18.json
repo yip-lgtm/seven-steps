@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-18",
+  "source": "ai",
+  "clips": [
+    {
+      "id": "btc-double-bottom",
+      "category": "trading",
+      "topic_zh": "比特幣雙底",
+      "topic_en": "Bitcoin Double Bottom",
+      "text_zh": "Bitcoin 睇落 double bottom 已經形成，個chart真係幾靚。今次唔係追高，先等confirm。成個市場就靠BTC頂住，萬一跌穿就又係一課學費。",
+      "text_en_b1": "A double bottom has clearly formed on Bitcoin. The chart shows two possible areas of support, while traders wait for confirmation before entering. Many people are still focused on crypto gains and future price targets. If the support fails, the market could become another expensive trading lesson.",
+      "text_en_b2": "Bitcoin appears to have formed a rather convincing double bottom, with the chart highlighting two potential areas of support. This time, I am not chasing a breakout; I will wait for the pattern to be confirmed before entering. Although the whole market is still relying on BTC to hold things together, another drop below support could turn this into yet another very expensive lesson for overconfident traders.",
+      "text_en_c1": "Bitcoin appears to have formed a clear double bottom, with the chart identifying two potential areas of support. This time, rather than chasing the price higher, I would wait for confirmation before committing any capital. The entire market is currently relying on BTC to hold the line; if that support fails, traders could be handed another exceptionally expensive lesson in risk management.",
+      "text_en_c2": "Bitcoin appears to have formed a rather convincing double bottom, with the chart marking two plausible zones of support. Rather than chasing the first rebound, I would wait for an unmistakable confirmation before committing any capital. Much of the broader market is still leaning on BTC to shore itself up, which makes the next test of that support all the more consequential. If it gives way, another cohort of investors may be forced to concede that the tuition has become prohibitively expensive.",
+      "source_url": "https://boards.4chan.org/biz/thread/63077167",
+      "source_hint": "A /biz post claiming Bitcoin has formed a double bottom."
+    },
+    {
+      "id": "investing-craft",
+      "category": "trading",
+      "topic_zh": "投資變成手藝",
+      "topic_en": "Investing as Craft",
+      "text_zh": "有人由2014年開始學investing，初期一路輸，但慢慢打得贏SP500同NASDAQ。之後開始拉data、研究唔同市場。40% annual return真係夢幻，睇完只可以講：又係學費。",
+      "text_en_b1": "Since around 2014, I have spent a lot of time learning how to invest and beat well-known indices such as the S&P 500 and NASDAQ. It did not work at first, and I was never especially successful. Over the last four years, however, I have actually beaten the indices. I also began pulling lots of data from different markets.",
+      "text_en_b2": "Since around 2014, I have devoted a considerable amount of time to learning how to invest and eventually outperform well-known benchmarks such as the S&P 500 and NASDAQ. At first, the results were disappointing, and I certainly was not especially successful. Over the past four years, however, I have actually beaten those indices. I also started collecting extensive data from different markets, turning investment into a craft that requires research, discipline, and plenty of costly tuition.",
+      "text_en_c1": "Since around 2014, I have devoted considerable time to learning how to invest and outperform renowned benchmarks such as the S&P 500 and NASDAQ. Initially, the results were disappointing, and I was nowhere near successful. Over the past four years, however, I have genuinely beaten those indices. Alongside improving my results, I have also begun collecting and analysing extensive data from a wide range of markets, treating investing less as speculation and more as a craft.",
+      "text_en_c2": "Since around 2014, I have devoted an enormous amount of time to learning how to invest and, eventually, how to outperform marquee benchmarks such as the S&P 500 and NASDAQ. The early years were distinctly humbling: I lost money, made poor decisions, and achieved little beyond accumulating expensive tuition. Over the past four years, however, I have genuinely beaten both indices. Alongside that progress, I began gathering and analysing substantial datasets from different markets, treating investing less as a matter of prediction than as a craft refined through disciplined practice.",
+      "source_url": "https://boards.4chan.org/biz/thread/63077943",
+      "source_hint": "A /biz post about years of learning to invest and eventually beating major indices."
+    },
+    {
+      "id": "ai-plateau-jobs",
+      "category": "tech/ai",
+      "topic_zh": "AI撞牆論",
+      "topic_en": "AI Might Plateau",
+      "text_zh": "AI 2027 timeline 又加速，Q1 2027啲預測提早應驗，搞到個timeline完全亂晒。Models平咗，但未必smart咗。AI真係可能停滯，creative industry俾人搞冇晒，jobs就照樣被steal。",
+      "text_en_b1": "The AI 2027 timeline accelerated again in August, and predictions for Q1 2027 came true much earlier. Now the timeline is completely off. Stock prices were expected to rise, but they are falling. Chinese spies stealing secrets happened earlier than expected. Models are getting cheaper, but not smarter. AI may really plateau while ruining creative work and stealing jobs.",
+      "text_en_b2": "The AI 2027 timeline accelerated again in August, as predictions originally made for Q1 2027 came true much earlier, leaving the schedule completely out of sync. Although stock prices were expected to rise, they are now falling, while Chinese spies have stolen secrets sooner than anticipated. Models are becoming cheaper, but they are not necessarily smarter. AI may genuinely be reaching a plateau, devastating creative industries and taking jobs in the process.",
+      "text_en_c1": "The AI 2027 timeline accelerated once again in August, as predictions originally assigned to Q1 2027 materialised far earlier, leaving the entire schedule thoroughly disoriented. Share prices were expected to climb, yet they are falling; reports of Chinese spies stealing secrets also occurred ahead of schedule. Although models are becoming cheaper, they are not necessarily becoming more capable. AI may genuinely be approaching a plateau, while simultaneously degrading creative work and displacing jobs.",
+      "text_en_c2": "The AI 2027 timeline accelerated once again in August, as predictions originally assigned to the first quarter of 2027 arrived far ahead of schedule. The result is a chronology in complete disarray. Share prices were expected to climb, yet they are falling; reports of Chinese spies stealing secrets likewise emerged earlier than anticipated. Meanwhile, models are becoming cheaper without becoming demonstrably more intelligent. AI may be approaching a genuine plateau, even as it degrades creative work and continues taking jobs away from people.",
+      "source_url": "https://boards.4chan.org/g/thread/110620057",
+      "source_hint": "A /g post arguing that AI development may be plateauing while jobs disappear."
+    },
+    {
+      "id": "hk-politics",
+      "category": "hk/news",
+      "topic_zh": "AI撕裂政治",
+      "topic_en": "AI and Politics",
+      "text_zh": "AI 將20th century嗰啲政治神話拆到粉碎，再散落成million bits。有人話 MUST BE STOPPED。香港咁挤咁dirty，如果連AI都話唔信，個世界真係冇乜stable。",
+      "text_en_b1": "AI is shattering old 20th-century political stories into a million bits and scattering them across the internet. Someone says this must be stopped. The post connects AI, information, and political power, but it does not give a detailed news report. It is a loud reaction to the changing role of technology.",
+      "text_en_b2": "AI is shattering the political myths of the 20th century into millions of fragments and scattering them across the internet. Someone insists that it MUST BE STOPPED, although it is unclear whether that demand comes from ordinary users, political actors, or institutions frightened by losing control of information. Hong Kong is crowded and dirty, so if even AI refuses to accept the old narratives, the world seems increasingly unstable and politics is being rewritten in real time.",
+      "text_en_c1": "AI is breaking the political myths that sustained twentieth-century societies into countless fragments, then scattering those pieces across the internet. Some insist that this process must be stopped, although stopping it would be considerably easier than restoring any coherent public narrative. The post links AI, information flows, and political power without providing a detailed account of a specific incident. Rather than reporting the news, it captures a visceral reaction to technology’s rapidly changing role.",
+      "text_en_c2": "AI is taking the political myths that shaped much of the twentieth century, breaking them into a million fragments and scattering those fragments across the internet, where they can be recombined, distorted, and deployed as weapons. The demand is blunt: this must be stopped. The post links AI, information flows, and political power without presenting a detailed news report; instead, it functions as an emphatic reaction to technology’s rapidly changing role. Hong Kong, crowded and turbulent as it is, may offer a revealing glimpse of what lies ahead if even AI ceases to command trust.",
+      "source_url": "https://boards.4chan.org/pol/thread/547925529",
+      "source_hint": "A /pol post reacting to AI breaking apart 20th-century political narratives."
+    },
+    {
+      "id": "big-three-fitness",
+      "category": "mma/fitness",
+      "topic_zh": "健身唔只Big 3",
+      "topic_en": "Beyond the Big Three",
+      "text_zh": "Powershitting / Big 3唔係全部。新手成日以為只要lift heavy、eat big就得，但有啲人連跑半mile都會cardiac arrest。死舉得重，唔代表健康。fat boy嗰班人可能有啲concept啱。",
+      "text_en_b1": "Powershitting and the Big 3 are not enough. Many newbies fall for this trap. They believe that heavy compounds, eating big, and lifting hard are all they need. But some people cannot even see their penis when they piss or jog half a mile without cardiac arrest. Bigger lifts do not automatically mean being healthier, fit, or attractive.",
+      "text_en_b2": "Powershitting and the Big 3 are not everything, although many beginners fall into the same trap: lift heavy, eat big, and assume that harder training automatically produces a better body. Some people cannot even see their penis when they urinate or jog half a mile without risking cardiac arrest. Bigger lifts do not automatically make somebody healthier, fitter, or more attractive. The so-called fat boys may have grasped an important point: general fitness should matter, not merely numbers on a barbell.",
+      "text_en_c1": "Powershitting and the Big 3 are not everything, despite the confidence with which many newcomers proclaim otherwise. They often assume that lifting heavy compounds, consuming more food, and training relentlessly will automatically make them healthy. Yet some cannot manage half a mile of jogging without risking cardiac arrest, so extraordinary strength clearly does not guarantee cardiovascular fitness, general wellbeing, or attractiveness. The so-called fat-boy crowd may, for once, have grasped a point that more extreme lifters would prefer to ignore.",
+      "text_en_c2": "Powershitting and the Big 3 are not a complete definition of physical development, despite how routinely novices treat them as one. The familiar trap is to assume that lifting heavy compounds, eating aggressively, and training hard will settle the matter automatically. Yet some people cannot see their penis when they urinate, while others suffer cardiac arrest after jogging half a mile. Loading the barbell with greater weights does not, by itself, make a person healthier, fitter, or more attractive. The fat-boy brigade may have stumbled onto at least one useful concept, however crudely it expresses them.",
+      "source_url": "https://boards.4chan.org/fit/thread/77656759",
+      "source_hint": "A /fit post arguing that strength-only training and the Big 3 are insufficient for health."
+    },
+    {
+      "id": "sonic-crossworlds",
+      "category": "anime/culture",
+      "topic_zh": "Sonic賽車聚會",
+      "topic_en": "Sonic Racing Time",
+      "text_zh": "Sonic Racing Crossworlds開跑，Bayonetta festival一啲鐘後開始。成班anons一齊等，終於有啲娛樂唔使靠AI續命lol。",
+      "text_en_b1": "Sonic Racing Crossworlds is here, and the Bayonetta festival starts in about an hour. Did you know? We can suffer together. The post invites fans to join the same event and share the experience. It is a simple gaming night, without needing another anime storytime or serious discussion.",
+      "text_en_b2": "Sonic Racing Crossworlds has finally arrived, and the Bayonetta festival will begin in about an hour. Did you know? Now we can suffer together. The post invites fans to join the same event, watch the spectacle at the same time, and share the experience as a group. It is a simple gaming night without another anime storytime or a serious discussion, and it is good to have entertainment that does not need to be kept alive by AI-generated content.",
+      "text_en_c1": "Sonic Racing Crossworlds has finally arrived, and the Bayonetta festival will begin in roughly an hour. Did you know? We can now suffer together. The announcement invites fans to join the same event, participate at the same time, and share the experience as it unfolds. It is a straightforward gaming night that requires neither another anime storytime nor a serious discussion, which probably makes it an ideal opportunity to escape heavier conversation for a while.",
+      "text_en_c2": "Sonic Racing: Crossworlds has finally arrived, while the Bayonetta festival is due to begin in roughly an hour, giving fans of both series a conveniently overlapping schedule. Did you know? We can now suffer together in near-perfect synchronicity, racing through one game before convening for the other. The post invites fellow enthusiasts to join the same event and share the experience in real time. It is, in essence, an uncomplicated gaming night, requiring neither another anime storytime nor any attempt at sustained seriousness.",
+      "source_url": "https://boards.4chan.org/v/thread/754090794",
+      "source_hint": "A /v post inviting players to Sonic Racing Crossworlds and a Bayonetta festival."
+    },
+    {
+      "id": "weekly-shonen-jump",
+      "category": "anime/culture",
+      "topic_zh": "Jump每週新刊",
+      "topic_en": "Weekly Shonen Jump",
+      "text_zh": "WSJ Weekly Shonen Jump Issue #3-4 (2027) 出咗。新one-shot同serial都有，Ichi the Witch做lead color pages，仲有One Piece、Nue's Exorcist、Kagurabachi同Shinobi Undercover。動漫情報比準時讀engineering report開心。",
+      "text_en_b1": "WSJ: Weekly Shonen Jump. Issue #3-4 (2027) includes a new one-shot and several series. Ichi the Witch leads the color pages, alongside One Piece, Nue's Exorcist, Shinobi Undercover, Roku's House of Oddities, The Ura Files, and Kagurabachi. More entries include The Thief and the Great Saint, Hizuki of the Ginza Patrol, Animal Signal, Aim For Love, and Me & Roboco.",
+      "text_en_b2": "WSJ: Weekly Shonen Jump Issue #3-4 for 2027 is out, featuring a new one-shot alongside several ongoing series. Ichi the Witch leads the color pages, while the issue also includes One Piece, Nue's Exorcist, Shinobi Undercover, Roku's House of Oddities, The Ura Files, and Kagurabachi. Further entries cover The Thief and the Great Saint, Hizuki of the Ginza Patrol, Animal Signal, Aim For Love, and Me & Roboco. Anime news has proved more satisfying than reading engineering reports on time.",
+      "text_en_c1": "WSJ: Weekly Shonen Jump, Issue #3-4 for 2027, has been released, featuring a new one-shot alongside several continuing series. Ichi the Witch leads the colour pages, with One Piece, Nue’s Exorcist, Shinobi Undercover, Roku’s House of Oddities, The Ura Files, and Kagurabachi also appearing. Further entries include The Thief and the Great Saint, Hizuki of the Ginza Patrol, Animal Signal, Aim For Love, and Me & Roboco. Anime news has rarely been more satisfying than a punctual engineering report.",
+      "text_en_c2": "Weekly Shonen Jump issue numbers three and four for 2027 have arrived, bringing a new one-shot alongside an eclectic slate of serialised series. Ichi the Witch takes the lead on the colour pages, with One Piece, Nue’s Exorcist, Shinobi Undercover, Roku’s House of Oddities, The Ura Files, and Kagurabachi among the featured titles. The listings also include The Thief and the Great Saint, Hizuki of the Ginza Patrol, Animal Signal, Aim For Love, and Me & Roboco. For once, the anime news is a far more cheerful prospect than an engineering report.",
+      "source_url": "https://boards.4chan.org/a/thread/292863578",
+      "source_hint": "A /a post listing the contents of Weekly Shonen Jump Issue #3-4 (2027)."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-18",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "btc-double-bottom",
+      "topic_en": "Bitcoin Double Bottom",
+      "topic_zh": "比特幣雙底",
+      "category": "trading",
+      "files": {
+        "b1": "clip-btc-double-bottom-b1.mp3",
+        "b2": "clip-btc-double-bottom-b2.mp3",
+        "c1": "clip-btc-double-bottom-c1.mp3",
+        "c2": "clip-btc-double-bottom-c2.mp3"
+      }
+    },
+    {
+      "id": "investing-craft",
+      "topic_en": "Investing as Craft",
+      "topic_zh": "投資變成手藝",
+      "category": "trading",
+      "files": {
+        "b1": "clip-investing-craft-b1.mp3",
+        "b2": "clip-investing-craft-b2.mp3",
+        "c1": "clip-investing-craft-c1.mp3",
+        "c2": "clip-investing-craft-c2.mp3"
+      }
+    },
+    {
+      "id": "ai-plateau-jobs",
+      "topic_en": "AI Might Plateau",
+      "topic_zh": "AI撞牆論",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-ai-plateau-jobs-b1.mp3",
+        "b2": "clip-ai-plateau-jobs-b2.mp3",
+        "c1": "clip-ai-plateau-jobs-c1.mp3",
+        "c2": "clip-ai-plateau-jobs-c2.mp3"
+      }
+    },
+    {
+      "id": "hk-politics",
+      "topic_en": "AI and Politics",
+      "topic_zh": "AI撕裂政治",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-hk-politics-b1.mp3",
+        "b2": "clip-hk-politics-b2.mp3",
+        "c1": "clip-hk-politics-c1.mp3",
+        "c2": "clip-hk-politics-c2.mp3"
+      }
+    },
+    {
+      "id": "big-three-fitness",
+      "topic_en": "Beyond the Big Three",
+      "topic_zh": "健身唔只Big 3",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-big-three-fitness-b1.mp3",
+        "b2": "clip-big-three-fitness-b2.mp3",
+        "c1": "clip-big-three-fitness-c1.mp3",
+        "c2": "clip-big-three-fitness-c2.mp3"
+      }
+    },
+    {
+      "id": "sonic-crossworlds",
+      "topic_en": "Sonic Racing Time",
+      "topic_zh": "Sonic賽車聚會",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-sonic-crossworlds-b1.mp3",
+        "b2": "clip-sonic-crossworlds-b2.mp3",
+        "c1": "clip-sonic-crossworlds-c1.mp3",
+        "c2": "clip-sonic-crossworlds-c2.mp3"
+      }
+    },
+    {
+      "id": "weekly-shonen-jump",
+      "topic_en": "Weekly Shonen Jump",
+      "topic_zh": "Jump每週新刊",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-weekly-shonen-jump-b1.mp3",
+        "b2": "clip-weekly-shonen-jump-b2.mp3",
+        "c1": "clip-weekly-shonen-jump-c1.mp3",
+        "c2": "clip-weekly-shonen-jump-c2.mp3"
+      }
+    }
+  ]
+}
