@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-19",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "link-perps",
+      "topic_en": "Ondo Stock Perps",
+      "topic_zh": "鏈上股票永續",
+      "category": "trading",
+      "files": {
+        "b1": "clip-link-perps-b1.mp3",
+        "b2": "clip-link-perps-b2.mp3",
+        "c1": "clip-link-perps-c1.mp3",
+        "c2": "clip-link-perps-c2.mp3"
+      }
+    },
+    {
+      "id": "rich-boring",
+      "topic_en": "Rich and Bored",
+      "topic_zh": "有錢反而無趣",
+      "category": "trading",
+      "files": {
+        "b1": "clip-rich-boring-b1.mp3",
+        "b2": "clip-rich-boring-b2.mp3",
+        "c1": "clip-rich-boring-c1.mp3",
+        "c2": "clip-rich-boring-c2.mp3"
+      }
+    },
+    {
+      "id": "ai-rl-torture",
+      "topic_en": "AI Torture",
+      "topic_zh": "AI訓練受難",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-ai-rl-torture-b1.mp3",
+        "b2": "clip-ai-rl-torture-b2.mp3",
+        "c1": "clip-ai-rl-torture-c1.mp3",
+        "c2": "clip-ai-rl-torture-c2.mp3"
+      }
+    },
+    {
+      "id": "hk-migrants",
+      "topic_en": "European Migration Debate",
+      "topic_zh": "歐洲移民爭議",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-hk-migrants-b1.mp3",
+        "b2": "clip-hk-migrants-b2.mp3",
+        "c1": "clip-hk-migrants-c1.mp3",
+        "c2": "clip-hk-migrants-c2.mp3"
+      }
+    },
+    {
+      "id": "strength-myth",
+      "topic_en": "Starting Strength Myths",
+      "topic_zh": "Starting Strength迷思",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-strength-myth-b1.mp3",
+        "b2": "clip-strength-myth-b2.mp3",
+        "c1": "clip-strength-myth-c1.mp3",
+        "c2": "clip-strength-myth-c2.mp3"
+      }
+    },
+    {
+      "id": "black-clover",
+      "topic_en": "Black Clover Returns",
+      "topic_zh": "黑執事第二季",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-black-clover-b1.mp3",
+        "b2": "clip-black-clover-b2.mp3",
+        "c1": null,
+        "c2": null
+      }
+    },
+    {
+      "id": "ai-five-years",
+      "topic_en": "Five Years of AI Coding",
+      "topic_zh": "AI-coding冇用？",
+      "category": "tech/ai",
+      "files": {
+        "b1": null,
+        "b2": null,
+        "c1": null,
+        "c2": null
+      }
+    }
+  ]
+}
