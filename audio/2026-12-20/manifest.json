@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-20",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "trade-alpha",
+      "topic_en": "Forty Percent Returns",
+      "topic_zh": "四十厘回報",
+      "category": "trading",
+      "files": {
+        "b1": "clip-trade-alpha-b1.mp3",
+        "b2": "clip-trade-alpha-b2.mp3",
+        "c1": "clip-trade-alpha-c1.mp3",
+        "c2": "clip-trade-alpha-c2.mp3"
+      }
+    },
+    {
+      "id": "trade-anthropic-btc",
+      "topic_en": "AI Targets Bitcoin",
+      "topic_zh": "AI搶BTC",
+      "category": "trading",
+      "files": {
+        "b1": "clip-trade-anthropic-btc-b1.mp3",
+        "b2": "clip-trade-anthropic-btc-b2.mp3",
+        "c1": "clip-trade-anthropic-btc-c1.mp3",
+        "c2": "clip-trade-anthropic-btc-c2.mp3"
+      }
+    },
+    {
+      "id": "civil-structure",
+      "topic_en": "The 3x5 Myth",
+      "topic_zh": "三乘五迷思",
+      "category": "civil/structure",
+      "files": {
+        "b1": "clip-civil-structure-b1.mp3",
+        "b2": "clip-civil-structure-b2.mp3",
+        "c1": "clip-civil-structure-c1.mp3",
+        "c2": "clip-civil-structure-c2.mp3"
+      }
+    },
+    {
+      "id": "tech-ai",
+      "topic_en": "AI Job Replacement Order",
+      "topic_zh": "AI淘汰次序",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-tech-ai-b1.mp3",
+        "b2": "clip-tech-ai-b2.mp3",
+        "c1": "clip-tech-ai-c1.mp3",
+        "c2": "clip-tech-ai-c2.mp3"
+      }
+    },
+    {
+      "id": "hk-news",
+      "topic_en": "Universal Epic Income",
+      "topic_zh": "全民Epic收入",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-hk-news-b1.mp3",
+        "b2": "clip-hk-news-b2.mp3",
+        "c1": "clip-hk-news-c1.mp3",
+        "c2": "clip-hk-news-c2.mp3"
+      }
+    },
+    {
+      "id": "mma-fitness",
+      "topic_en": "Bulking Fat Requirements",
+      "topic_zh": "健美增脂迷思",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-mma-fitness-b1.mp3",
+        "b2": "clip-mma-fitness-b2.mp3",
+        "c1": "clip-mma-fitness-c1.mp3",
+        "c2": "clip-mma-fitness-c2.mp3"
+      }
+    },
+    {
+      "id": "anime-culture",
+      "topic_en": "Hunter x Hunter Battles",
+      "topic_zh": "獵人智力Battle",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-anime-culture-b1.mp3",
+        "b2": "clip-anime-culture-b2.mp3",
+        "c1": "clip-anime-culture-c1.mp3",
+        "c2": "clip-anime-culture-c2.mp3"
+      }
+    }
+  ]
+}

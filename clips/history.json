@@ -1,6 +1,103 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "days": [
+    {
+      "date": "2026-12-20",
+      "source": "ai",
+      "clips": [
+        {
+          "id": "trade-alpha",
+          "category": "trading",
+          "topic_zh": "四十厘回報",
+          "topic_en": "Forty Percent Returns",
+          "text_zh": "40% annual return……到底應該做乜？我由2014年開始花大量時間學投資，想跑贏SP500同NASDAQ。頭一啲年份完全冇成果，但後面終於連續4年跑贏indices。當然又開始搞data，請問依家應該點做？",
+          "text_en_b1": "A 40% annual return—what should I do now? Since around 2014, I have spent years learning to invest and beat major indices like the S&P 500 and NASDAQ. It did not work at first, but I have now beaten the indices for four years. Recently, I started collecting lots of different data. What should I do next?",
+          "text_en_b2": "A 40% annual return raises an obvious question: what should I do next? I have spent a considerable amount of time learning to invest since 2014, with the aim of outperforming major indices such as the S&P 500 and NASDAQ. The early years produced hardly any results, but I have since beaten those indices for four consecutive years. Recently, I began collecting extensive data. What is the sensible next step?",
+          "text_en_c1": "A 40% annual return raises an obvious question: what should I do with it? Since around 2014, I have devoted considerable time to learning how to invest and outperform major benchmarks such as the S&P 500 and NASDAQ. The early years produced little result, but I have now beaten the indices for four consecutive years. Recently, I began collecting a large amount of data, which has naturally raised the stakes: does more information actually improve the strategy, or is it simply adding noise? I would be interested in how others approach the transition from consistent outperformance to deciding what to do next.",
+          "text_en_c2": "With a 40% annual return, what on earth am I supposed to do now? Since around 2014, I have devoted an enormous amount of time to learning how to invest and outperform benchmarks such as the S&P 500 and NASDAQ. The early years produced virtually nothing, yet I eventually managed to beat the indices for four consecutive years. Recently, I have also begun accumulating a substantial quantity of data, which naturally raises the question of what to do next. Preserve the edge, examine the process, and resist the seductive mistake of assuming that exceptional recent performance guarantees equally exceptional future returns.",
+          "source_url": "https://boards.4chan.org/biz/thread/63077943",
+          "source_hint": "An anon asks what to do after four years of beating major indices with a 40% annual return."
+        },
+        {
+          "id": "trade-anthropic-btc",
+          "category": "trading",
+          "topic_zh": "AI搶BTC",
+          "topic_en": "AI Targets Bitcoin",
+          "text_zh": "ANTHROPIC SITTING ON BTC KILLER。Lead mathematician話個定義純粹係mathematics，但佢哋驚會加快cryptographic research，所以唔敢即刻公開。靠AI續命有冇可能連BTC都郁埋？wtf。",
+          "text_en_b1": "Anthropic may be sitting on a Bitcoin killer. One lead mathematician posted that the result is pure mathematics, but Anthropic delayed publication because it could accelerate cryptographic research. They wanted to investigate the safety implications first. If AI keeps improving, crypto could face a serious new threat.",
+          "text_en_b2": "Anthropic may be sitting on a potential Bitcoin killer. One lead mathematician claimed that the result is pure mathematics, although the company reportedly delayed publication because it could accelerate cryptographic research. Anthropic wanted to investigate the safety implications before releasing it publicly. If AI continues to improve at this pace, even cryptocurrency could face a serious new threat. The original reaction was basically: what the fuck?",
+          "text_en_c1": "Anthropic may, alarmingly, be sitting on a Bitcoin killer. According to a lead mathematician who posted about the discovery, the result is pure mathematics, yet the company withheld publication because releasing it could accelerate cryptographic research. They also wanted to examine the safety implications before making the work public. If AI continues to improve at this pace, cryptocurrency could face a genuinely serious new threat. The unsettling part is not merely that AI might solve difficult problems, but that institutions capable of doing so may deliberately delay publication until they have worked out how much control to retain over the outcome.",
+          "text_en_c2": "Anthropic may be sitting on what amounts to a Bitcoin killer. According to its lead mathematician, the underlying result is pure mathematics, so the company delayed publication not because the proof is dubious, but because releasing it could accelerate cryptographic research. Before making it public, Anthropic wanted to investigate the safety implications and determine how seriously the development might affect digital security. If AI continues improving at this pace, even cryptocurrency's formidable defences may face a wholly new kind of threat. What looked like an abstract mathematical advance could therefore acquire very practical consequences for the entire crypto ecosystem.",
+          "source_url": "https://boards.4chan.org/biz/thread/63085572",
+          "source_hint": "Anthropic withholds mathematical arguments that could accelerate cryptographic research."
+        },
+        {
+          "id": "civil-structure",
+          "category": "civil/structure",
+          "topic_zh": "三乘五迷思",
+          "topic_en": "The 3x5 Myth",
+          "text_zh": "Starting Strength個3x5 scheme真係新手最大骗局。咁樣唔會點練到muscle，主要係操爆CNS、令tendon習慣ugly reps，再教你點將squat變good morning，方便攞個冇人理嘅number吹水。兩個月stall就知死。",
+          "text_en_b1": "The 3x5 set-and-rep scheme is the biggest scam sold to beginners. You will not gain much real muscle this way. It mostly fries your nervous system, conditions your tendons for ugly repetitions, and turns squats into good mornings. Then you can brag about a number that nobody cares about.",
+          "text_en_b2": "Starting Strength’s 3x5 scheme is probably the biggest scam sold to beginners. Following it will not build much muscle; instead, it mostly overloads your nervous system and conditions your tendons to perform ugly repetitions. It also transforms squats into good mornings, allowing you to brag about a number nobody actually cares about. Once your progress stalls after two months, you will know something is wrong.",
+          "text_en_c1": "Starting Strength’s 3x5 set-and-rep scheme is, in my view, the biggest scam sold to beginners. Following it will not build much muscle; instead, it mostly fries your central nervous system, teaches your tendons to tolerate ugly repetitions, and gradually turns squats into good mornings. You can then brag about a number that nobody else cares about. The scheme may create the appearance of disciplined progress, but if your weight or performance stalls after two months, that is usually a sign that the method is failing you rather than proving that you simply need to persist. Apparently, the answer to every training plateau is to suffer longer.",
+          "text_en_c2": "Starting Strength's 3x5 set-and-repetition scheme is, in my view, the greatest scam ever sold to novice lifters. It will not build much genuine muscle; instead, it mostly fries the central nervous system, accustoms the tendons to technically dreadful repetitions, and gradually transforms squats into good mornings. Once that happens, you can parade a respectable-looking number to anyone prepared to care, although almost nobody will. A two-month stall is usually sufficient to expose the absurdity. The scheme rewards ritual and numerical compliance rather than productive progression, which is precisely why so many beginners mistake stagnation for disciplined training.",
+          "source_url": "https://boards.4chan.org/fit/thread/77664299",
+          "source_hint": "A fitness thread calls the 3x5 program useless for building real muscle."
+        },
+        {
+          "id": "tech-ai",
+          "category": "tech/ai",
+          "topic_zh": "AI淘汰次序",
+          "topic_en": "AI Job Replacement Order",
+          "text_zh": "Sysops反而冇咁快死。大部分software developer會先被AI淘汰；sysops就等office成個消失先，到時robot又成熟到識做trades。AI公司到依家仲係好責任地閃開個問題。廢物。",
+          "text_en_b1": "Sysops will probably be fine. Most software developers are already less needed as AI improves. Sysops have more time because the whole office may disappear before robots catch up with those jobs. AI companies are still carefully avoiding responsibility for this outcome.",
+          "text_en_b2": "Sysops are unlikely to be among the first casualties. As AI improves, most software developers will probably become unnecessary first, whereas sysops may retain their jobs until the entire office has disappeared. By then, robots may also have become mature enough to carry out those trades. Yet AI companies continue to dodge responsibility for this outcome with remarkable care, which is deeply disappointing.",
+          "text_en_c1": "Sysops will probably be relatively safe, at least for the time being. Most software developers are already becoming less necessary as AI improves, whereas sysops may have more breathing room because the entire office could disappear before robots become capable of matching those jobs. In other words, the jobs might not be replaced by automation so much as rendered obsolete by the disappearance of the workplace itself. AI companies, meanwhile, continue to avoid responsibility for this outcome with remarkable care. Whether that avoidance is prudent caution or corporate cowardice is, of course, another question that nobody appears eager to answer.",
+          "text_en_c2": "Sysops, ironically, may be among the last technical occupations to disappear. Most software developers will probably be displaced first as AI becomes increasingly capable of producing and maintaining code. Sysops enjoy a little more breathing room because the conventional office may vanish altogether before robots become competent enough to perform their duties. By then, however, AI companies will have had ample opportunity to avoid responsibility for the consequences. Their present silence is notable and deeply self-interested: they continue to sell AI as an engine of productivity while declining to examine who bears the cost of automation, what happens to displaced workers, and how the benefits are distributed.",
+          "source_url": "https://boards.4chan.org/g/thread/110651570",
+          "source_hint": "A /g/ thread argues that AI will replace software developers before sysops."
+        },
+        {
+          "id": "hk-news",
+          "category": "hk/news",
+          "topic_zh": "全民Epic收入",
+          "topic_en": "Universal Epic Income",
+          "text_zh": "Elon Musk endorse「universal epic income」：AI同robot令日常goods同services越來越平，之後人人可以過到今日billionaire嘅生活水平。Money先啦，之後再講理想生活。🧐",
+          "text_en_b1": "Elon Musk supports the idea of “universal epic income.” He says AI and robots could make everyday goods and services so affordable that everyone eventually enjoys a living standard better than today’s billionaires. The idea raises an obvious question: what would people do with that income?",
+          "text_en_b2": "Elon Musk has endorsed the idea of “universal epic income.” According to him, AI and robots could eventually make everyday goods and services so affordable that everyone could enjoy a living standard better than that of today’s billionaires. However, that prospect raises a rather obvious question: once everybody has enough money, what will people actually do with all that income?",
+          "text_en_c1": "Elon Musk has endorsed the idea of “universal epic income.” His argument is that AI and robots could make everyday goods and services so affordable that everyone would eventually be able to enjoy a living standard better than that of today’s billionaires. On paper, that sounds like an extraordinary social advance: if production costs collapsed, the benefits could be broadly shared rather than concentrated among a handful of owners. However, the obvious question is what people would actually do with such income once the basic problem of survival had been solved. The money would presumably come first; the philosophical discussion of an ideal life could wait until later.",
+          "text_en_c2": "Elon Musk has endorsed the idea of “universal epic income.” His argument is that AI and robots will drive the cost of everyday goods and services steadily downward, eventually allowing ordinary people to enjoy a standard of living superior to that of today's billionaires. The proposition is superficially compelling, particularly because automation could theoretically make necessities radically cheaper without requiring every worker to produce more. Yet the obvious question is what people would then do with such income. More leisure? Greater creative freedom? Once money ceases to be the binding constraint, our habits, institutions and definitions of purpose may prove far more resistant to change than the technology itself.",
+          "source_url": "https://boards.4chan.org/pol/thread/548045788",
+          "source_hint": "Musk endorses universal epic income powered by cheaper AI goods and services."
+        },
+        {
+          "id": "mma-fitness",
+          "category": "mma/fitness",
+          "topic_zh": "健美增脂迷思",
+          "topic_en": "Bulking Fat Requirements",
+          "text_zh": "Bulking係咪唔使刻意加fat？我諗正常食，再加上rice同protein就得。大隻咗，fat requirement唔會自動跟住升。靠AI續命咁耐，gym至少仲有output。",
+          "text_en_b1": "Does extra fat in the diet help during a bulk? Maybe you should keep eating normally and just add rice and protein. I do not think your fat requirements automatically increase because you are adding more body mass. The basic idea is simple, but recovery still matters.",
+          "text_en_b2": "Does bulking really require deliberately eating more fat? My view is that you should keep eating normally while simply adding rice and protein. Becoming larger does not automatically raise your fat requirements, because total body mass is not the same thing as additional fat mass. The underlying principle is straightforward, although adequate recovery remains essential. That is one area where the gym may still deliver results.",
+          "text_en_c1": "Does eating extra fat actually help during a bulk, or can you simply keep your normal diet and add rice and protein? I do not think that your fat requirements automatically increase merely because you are adding body mass. At a certain point, however, the distinction between gaining muscle and gaining fat becomes much harder to ignore, and recovery still matters regardless of which approach you choose. The basic principle is straightforward: more food can support growth, but the composition of that food determines whether the result is mostly productive or disappointing. AI may keep us alive indefinitely; at the gym, thankfully, there is still some measurable output.",
+          "text_en_c2": "Does dietary fat have to rise deliberately during a bulk? My instinct is to eat normally and merely add rice and protein, because gaining body mass does not automatically mean that one's fat requirements increase in proportion. The basic principle seems straightforward, although recovery remains indispensable regardless of how the calories are distributed. A surplus may still be necessary for hypertrophy, but that does not establish every extra pound as desirable fat. The relevant variables include performance, appetite, training volume and how readily the surplus is recovered from; beyond a certain point, additional dietary fat may simply accumulate while contributing little to strength, size or health. Output at the gym matters more than scale weight.",
+          "source_url": "https://boards.4chan.org/fit/thread/77663028",
+          "source_hint": "A lifting thread asks whether bulking requires deliberately increasing dietary fat."
+        },
+        {
+          "id": "anime-culture",
+          "category": "anime/culture",
+          "topic_zh": "獵人智力Battle",
+          "topic_en": "Hunter x Hunter Battles",
+          "text_zh": "Hunter × Hunter真係冇可能再搵到更intellectual嘅battle shonen，唔係呃你。好多anime consumer連個title都讀唔啱。即使係最 intelligent 嘅H×H fans，一部分都仲係唔知成個mystery嘅答案。",
+          "text_en_b1": "Will there ever be a more intelligent battle shonen than Hunter x Hunter? This is not a joke. Many anime consumers cannot even pronounce the title correctly. Even among the smartest H x H fans, many still do not know the answers to many of the mysteries.",
+          "text_en_b2": "Will Hunter x Hunter ever be surpassed as a genuinely intellectual battle shonen? This is not a joke. Plenty of anime consumers cannot even pronounce the title correctly, which is hardly encouraging. Even among the most knowledgeable H x H fans, a considerable number still remain ignorant about the answers to many of the series’ central mysteries. Finding something smarter may be practically impossible.",
+          "text_en_c1": "Will there ever be another battle shonen as intellectually ambitious as Hunter x Hunter? This is not a joke. The series combines intricate power systems, strategic battles, moral ambiguity, and mysteries whose answers remain disputed years after publication. Even many dedicated fans still do not understand every twist, clue, or underlying mystery, let alone the title, which some anime consumers cannot even pronounce correctly. That is not necessarily a weakness; part of the show’s appeal lies in the fact that it rewards careful interpretation rather than offering simple spectacle.",
+          "text_en_c2": "Will any battle shonen ever surpass Hunter × Hunter in intellectual ambition? This is not merely rhetorical nostalgia. Countless anime consumers cannot even pronounce the title correctly, which perhaps says more about casual fandom than about the series itself. Even among its most attentive and ostensibly intelligent fans, a substantial number remain ignorant of the answers to its deepest mysteries. Hunter × Hunter distinguishes itself through a deceptively simple narrative architecture, layering strategic battles with political intrigue, moral ambiguity and philosophical questions that extend far beyond combat. Its complexity is not incidental; it is the work's central achievement, and no title has yet matched it with comparable consistency and conviction.",
+          "source_url": "https://boards.4chan.org/a/thread/292908860",
+          "source_hint": "A Hunter x Hunter thread praises the series as an unusually intelligent battle shonen."
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "source": "ai",
@@ -4304,103 +4401,6 @@
           "text_en_c2": "It’s Ranma 1/2 storytime. With the new anime season now underway, I’m going through the original manga alongside it so that anons can compare and contrast the two adaptations, clarify details that either version handles differently, or experience the story in two distinct ways at once. Translation, pacing and tone may change the texture of individual scenes, while the manga’s panels offer a visual rhythm that animation necessarily interprets rather than reproduces. Today’s instalment covers chapters 81 and 82, so we can continue the comparison from precisely where the previous discussion left off.",
           "source_url": "https://boards.4chan.org/a/thread/291982840",
           "source_hint": "The OP begins a Ranma manga storytime linked to the new anime season."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-05",
-      "source": "ai",
-      "clips": [
-        {
-          "id": "trade-macro-01",
-          "category": "trading",
-          "topic_zh": "中期選舉開盤",
-          "topic_en": "Midterm Market Bet",
-          "text_zh": "聽日中期選舉結果一出，市場會點反應？有冇人落注？我估如果係紅區勝出，市場會 pump 得好癫；如果藍區贏，就係要跌轉深。香港咁窄，走勢一出真係好難止蝕。CFD 倉又爆多幾個就慘。呢個可能係今日最重要嘅 macro bet，唔係亂炒。",
-          "text_en_b1": "Impact of the midterm results tomorrow on financial markets. Any bets? I think that if the results are red, we pump like crazy. If they are blue, we take a fucked-up dive. The market will move sharply either way, so this is the important macro bet right now.",
-          "text_en_b2": "How will financial markets react when tomorrow’s midterm results come in? I’m placing my bets: if the red states win, the market could pump like crazy, whereas a blue victory might send it into a deep dive. Because Hong Kong’s trading range is so narrow, any breakout will be difficult to stop or cut losses quickly, especially if several CFD positions get blown. This may be the most important macro bet today, not just random speculation.",
-          "text_en_c1": "How will tomorrow’s midterm results affect financial markets, and is anyone placing a bet on the outcome? My guess is that a Republican sweep would send markets into a euphoric rally, whereas a Democratic win could trigger a sharp sell-off. Hong Kong’s relatively narrow trading range may not offer much room to manoeuvre once the result emerges, and anyone holding leveraged CFD positions could be forced into liquidation. This may be the most consequential macro trade of the day rather than some random speculative move, although the direction is hardly certain.",
-          "text_en_c2": "How will financial markets react once tomorrow’s midterm results are confirmed? I’m placing my bets accordingly. If the Republicans sweep the key states, I expect a frenzied rally; should the Democrats prevail, the tape could crater without warning. Hong Kong’s market is narrow enough that any meaningful break will leave stop-loss orders scrambling for cover, and those fortunate enough to avoid a leveraged CFD liquidation may still count themselves lucky. Whatever the outcome, this is unquestionably the day’s most consequential macro wager, not merely a bout of speculative froth.",
-          "source_url": "https://boards.4chan.org/biz/thread/62851520",
-          "source_hint": "A /biz/ thread asking how tomorrow's midterm results may move financial markets."
-        },
-        {
-          "id": "trade-musk-02",
-          "category": "trading",
-          "topic_zh": "Tesla 太空星蝕",
-          "topic_en": "Tesla and SpaceX Dip",
-          "text_zh": "WTF 点解今日乜嘢都升，偏偏 SpaceX 同 Tesla 唔升？Elon 之前成日講會帶我發財，𠮶陣我更加以為 IPO 都係穩陣。依家就係 under the IPO，冇計個 prop firm 帳戶今日又畀人刮走一層皮。Tesla delivery、盈利同 Starship 消息一齊出，應驗期真係難頂。唔係唔信 Elon，係估值太撐。",
-          "text_en_b1": "WTF, why is everything up today except SpaceX and Tesla? Elon was going to make me rich. Now I am under the IPO. Tesla delivery numbers, earnings, and SpaceX launch news can all move the stock. I still believe in the company, but this valuation is difficult.",
-          "text_en_b2": "WTF, why is absolutely everything rising today except SpaceX and Tesla? Elon spent years promising he’d make me rich, so I assumed an IPO would be a safe bet. Now I’m under water on the IPO, and the prop firm account has been skinned alive again today. Tesla delivery figures, earnings, and Starship news can all affect the stock, but surviving that waiting period is brutal. I’m not anti-Elon; the valuation is simply too stretched.",
-          "text_en_c1": "Seriously, why is everything rising today except SpaceX and Tesla? Musk had spent so long promising to make me rich that I had assumed an IPO was practically risk-free. Now I’m sitting below the IPO price, and that’s before the prop firm account has been stripped of another layer. Tesla’s delivery figures, earnings, and news about Starship launches could all influence the stock, so waiting for the confirmation period is genuinely uncomfortable. I’m not abandoning my belief in the company; the problem is that its valuation has become increasingly difficult to justify.",
-          "text_en_c2": "For crying out loud, why is everything rising today except SpaceX and Tesla? Musk spent years promising to make me rich, and I had convinced myself that even the IPO was a sure thing. Now I’m sitting below the offering price, while my proprietary trading account has been skinned alive once more. Tesla’s delivery figures and earnings are landing alongside fresh Starship headlines, which makes the waiting period distinctly uncomfortable. I’m not abandoning the company, to be clear; I simply think the valuation has been stretched to breaking point.",
-          "source_url": "https://boards.4chan.org/biz/thread/62857175",
-          "source_hint": "A /biz/ post complaining that SpaceX and Tesla fell while other assets rose."
-        },
-        {
-          "id": "civil-structure-03",
-          "category": "civil/structure",
-          "topic_zh": "工程師被裁真相",
-          "topic_en": "Engineer Laid Off Again",
-          "text_zh": "Electrical engineer here. Been working for 11 years. I design products that work, and I love what I do. Yet I keep getting laid off or fired for silly reasons. Last time, it was a spelling error after I was put on a PIP. My managers told me to charge different hours, but coordinating them did not work. I was still blamed. I put myself through college because my parents refused to sign... ",
-          "text_en_b1": "Electrical engineer here. I have worked for 11 years and I design products that work. I love my job, but I keep getting laid off or fired for silly reasons. Last time, it was a spelling error after I was put on a PIP. Multiple superiors told me to charge different hours, but coordinating them did not work, so I was still blamed.",
-          "text_en_b2": "Electrical engineer here, with 11 years of experience designing products that actually work. I love my job, yet I keep getting laid off or fired for ridiculous reasons. Last time, it was a spelling mistake after I was placed on a PIP. Several managers told me to charge different hours, but coordinating those instructions did not work, and I was still blamed. I put myself through college because my parents refused to sign the necessary paperwork, although that is only part of the story.",
-          "text_en_c1": "I’m an electrical engineer with 11 years of experience, and I design products that actually work. I love my profession, yet I’ve repeatedly been laid off or fired for reasons that seem absurd. On the most recent occasion, a single spelling error led to my dismissal after I was placed on a performance improvement plan. Several managers instructed me to charge my time to different cost codes, but coordinating those assignments never worked properly, so I was blamed regardless. I put myself through college because my parents refused to sign anything, which makes these decisions particularly frustrating.",
-          "text_en_c2": "I’m an electrical engineer with eleven years of experience, designing products that genuinely work, and I love every minute of it. Nevertheless, I have been laid off or fired repeatedly, often for reasons that border on the absurd. On my last departure, the stated offence was a spelling error committed after I had been placed on a performance improvement plan. Several managers instructed me to charge different hours to different projects, but coordinating those instructions proved impossible, so I bore the blame regardless. I had put myself through college because my parents refused to sign the relevant paperwork.",
-          "source_url": "https://boards.4chan.org/biz/thread/62841134",
-          "source_hint": "An experienced engineer describes repeated layoffs and blame over billing hours and a minor spelling error."
-        },
-        {
-          "id": "tech-ai-04",
-          "category": "tech/ai",
-          "topic_zh": "AI 淘汰全人類",
-          "topic_en": "Plan After AI Replacement",
-          "text_zh": "Do you have a solid plan after LLMs replace you? Farming? Trades? 靠 AI 續命啦，連 GI report 都可能自動生成。不過 slope investigation、site supervision 同 contractor 溝通，唔係淨係識做計算就得。Automated drafting 可能快，但落去個 site 要 check 個 load path、問清楚 contractor 點做，最後仲係要有人頂住。個 plan 可能係 upgrade 自己，唔係轉去 farming。",
-          "text_en_b1": "Do you have a solid plan after LLMs replace you? Farming? Trades? Even civil engineering reports may become automated, but site supervision and contractor communication still need engineers. Someone must check the load path and make safe decisions on site.",
-          "text_en_b2": "Do you have a solid plan once LLMs replace you? Farming? Skilled trades? Relying on AI to keep civil engineering alive might work because even GI reports can now be generated automatically. However, slope investigation, site supervision, and contractor communication cannot be reduced to calculations alone. Automated drafting may be faster, but somebody still has to check the load path, clarify how the contractor intends to proceed, and make the final call on site.",
-          "text_en_c1": "Do you have a solid plan for life after large language models replace you? Will you take up farming, trades, or something else entirely? AI may already be capable of producing routine civil-engineering reports, but automated drafting is only the beginning. Slope investigations, site supervision, and communication with contractors still require professional judgement, because someone has to verify the load path, clarify how the work will be carried out, and stand behind the final decision. The practical response may therefore be to upgrade your own skills rather than retreat to farming, especially if your value lies on site rather than behind a desk.",
-          "text_en_c2": "Do you have a credible plan for the day large language models render you redundant? Would you farm? Take up a trade? Lean on AI to keep the lights burning, since even a GI report can now be generated automatically. Yet slope investigation, site supervision, and the endless negotiations with contractors cannot be reduced to producing calculations on demand. Automated drafting may well be faster, but somebody still has to verify the load path on site, interrogate the contractor’s methodology, and stand behind the final decision. The sensible plan is probably to upgrade your own capabilities, not retreat to farming.",
-          "source_url": "https://boards.4chan.org/g/thread/110229672",
-          "source_hint": "A /g/ thread asks people what they will do if large language models replace their jobs."
-        },
-        {
-          "id": "hk-news-05",
-          "category": "hk/news",
-          "topic_zh": "Elon 談中期選舉",
-          "topic_en": "Musk Breaks on Midterms",
-          "text_zh": "BREAKING：Elon 喺中期選舉後出咗聲。個 post 話「America truly is dead」，又話「America」自己投咗票，仲希望情況再差啲。香港人成日話想返美國，但連 Elon 都咁講，會唔會真係應該諗下走？不過返 Florida 都要錢，100K USD 未儲到之前，考牌同人工更加唔可以停。",
-          "text_en_b1": "BREAKING: Elon Musk breaks his silence on the aftermath of the Midterms. America truly is dead, and America voted for it. The poster says he hopes it gets worse. Meanwhile, many Hong Kong people talk about returning to America.",
-          "text_en_b2": "BREAKING: Elon Musk has finally spoken about the aftermath of the Midterms. The post claims that “America truly is dead” and that America voted for this outcome; it also says he hopes the situation gets even worse. Many Hong Kongers regularly talk about returning to America, so does his statement mean we should seriously consider leaving? Although moving to Florida still costs money, before I’ve saved 100K USD, I cannot stop preparing for the exam or keep my income running.",
-          "text_en_c1": "BREAKING: Elon Musk has finally commented on the aftermath of the US midterms. According to the post, “America truly is dead,” while America itself voted for its condition and apparently hopes it gets even worse. Many Hong Kong residents regularly talk about returning to America, but if someone as prominent as Musk says this, should they start considering the option more seriously? That said, moving to Florida still costs money, and until I have saved USD 100,000, I cannot afford to stop studying for the relevant exams or weaken my earnings prospects. The ideal move may have to wait.",
-          "text_en_c2": "BREAKING: Elon Musk has finally spoken about the aftermath of the American midterms. According to the post, “America truly is dead,” and America voted for its own demise; worse still, Musk apparently hopes the situation deteriorates further. Hong Kongers have long talked about packing up and returning to the United States, but if even Musk sounds that hopeless, perhaps we should reconsider. That said, Florida remains expensive, and until I have saved the requisite 100,000 dollars, there is no option but to keep grinding through the examinations and the endless paperwork.",
-          "source_url": "https://boards.4chan.org/pol/thread/545618381",
-          "source_hint": "A /pol/ post reacts to Elon Musk's comments after the midterm election results."
-        },
-        {
-          "id": "fitness-06",
-          "category": "mma/fitness",
-          "topic_zh": "新手健身白丸",
-          "topic_en": "Beginner Fitness Whitepill",
-          "text_zh": "Whitepill Thread：熱朱古力先係最正嘅 pre-workout。任何人都可以開始 lifting，唔需要以前做過運動。你可以 escape skinnyfat mode，six months 內做到。有人用一年左右就會留意到你開始 lift。Beginner programming 好簡單，咩都 work。Diet 都一樣：食夠 protein，少食 fast food、candy 同 soda。唔使 gym subscription，都可以有唔錯嘅 physique。",
-          "text_en_b1": "Whitepill thread: hot cocoa is the best pre-workout edition. Anyone can start lifting, and you do not need previous sports experience. You can escape skinnyfat mode in less than six months. Beginner programming is easy. Eat enough protein and avoid fast food, candy, and soda. You do not need a gym membership.",
-          "text_en_b2": "Whitepill thread: hot cocoa is the ultimate pre-workout. Anyone can start lifting, and you don’t need any previous sports experience. You can escape skinnyfat mode within six months, although some people need roughly a year before others notice that you have started lifting. Beginner programming is straightforward, and almost anything works to begin with. Diet follows the same simple rule: get enough protein and cut back on fast food, candy, and soda. You can build a decent physique without paying for a gym membership.",
-          "text_en_c1": "Whitepill thread: hot cocoa is the ultimate pre-workout. Anyone can begin lifting; you do not need a background in sport or any prior training experience. With consistent effort, you can escape skinnyfat mode in less than six months, and after roughly a year, other people may start noticing that you lift. Beginner programming is straightforward, and almost any sensible routine will work. Diet follows the same uncomplicated logic: eat enough protein, while reducing your intake of fast food, candy, and soda. A gym membership is helpful, but it is not essential if you are willing to train consistently.",
-          "text_en_c2": "Whitepill thread: hot cocoa is unquestionably the finest pre-workout ritual. Anybody can begin lifting, and no prior athletic experience is required to get started. You can realistically escape skinnyfat mode in under six months, provided you remain consistent; indeed, some people go an entire year before their acquaintances begin noticing the transformation. Beginner programming is refreshingly straightforward, and the nutritional rules are no less forgiving: eat sufficient protein, while keeping fast food, candy, and soda firmly in the rear-view mirror. A gym membership is helpful, but it is by no means an entry fee.",
-          "source_url": "https://boards.4chan.org/fit/thread/77568714",
-          "source_hint": "A /fit/ beginner whitepill thread explains simple lifting, diet, and physique expectations."
-        },
-        {
-          "id": "anime-07",
-          "category": "anime/culture",
-          "topic_zh": "冩奇毒系逆陷阱",
-          "topic_en": "Fewer Reverse Traps",
-          "text_zh": "Have there been fewer reverse traps appearing in manga and anime as time goes by? 以前成日見到，讀者以為係女主角，最後反轉變成男主或者路人。有時嗰個角根本唔係主角，只係被作者用嚟推剧情。依家好似冇咁多離套路，唔知係作者驚被罵，定係真係冇靈感。動漫文化都係一個 trend，唔代表每套都值得睇。",
-          "text_en_b1": "Have there been fewer reverse traps appearing in manga and anime as time goes by? Earlier stories often made readers think a heroine was the main character, then reversed it. Now the pattern seems less common. It may be a trend, but not every new series is worth reading.",
-          "text_en_b2": "Have manga and anime featured fewer reverse traps as time has gone by? Earlier stories frequently encouraged readers to assume that a heroine was the protagonist, only to reveal that she was actually the male lead or a nobody used to push the plot forward. Sometimes that character was not a central figure at all. Now the device seems less common, whether because authors fear criticism or because they have genuinely run out of ideas.",
-          "text_en_c1": "Have manga and anime gradually become less reliant on reverse traps? Earlier, readers were often led to believe that a heroine was the central protagonist, only for the story to reveal that she was actually the male lead or merely a minor character used to propel the plot forward. Sometimes the supposed heroine was not even the main character at all. The device now seems less common, although it is unclear whether creators fear criticism or have simply run out of inspiration. Like any broader trend within anime culture, this does not mean every new series is worth watching, and declining conventions do not automatically indicate a decline in quality.",
-          "text_en_c2": "Has anyone else noticed that reverse traps have grown rarer in manga and anime? Older series frequently misled readers into assuming a heroine was the central protagonist, only to reveal that the supposedly peripheral character was the true lead, or to consign the heroine to an anonymous supporting role. These days the convention seems less prevalent, whether because creators fear backlash or because they have genuinely run out of inspiration. Cultural trends shift, naturally, and the declining frequency of a particular device does not imply that every new series deserves your attention.",
-          "source_url": "https://boards.4chan.org/a/thread/292055503",
-          "source_hint": "An /a/ thread asks whether manga and anime contain fewer reverse traps over time."
         }
       ]
     }
