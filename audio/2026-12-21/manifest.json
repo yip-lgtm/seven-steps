@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-21",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "rich-boring",
+      "topic_en": "Rich and Bored",
+      "topic_zh": "有錢反而悶",
+      "category": "trading",
+      "files": {
+        "b1": "clip-rich-boring-b1.mp3",
+        "b2": "clip-rich-boring-b2.mp3",
+        "c1": "clip-rich-boring-c1.mp3",
+        "c2": "clip-rich-boring-c2.mp3"
+      }
+    },
+    {
+      "id": "anthropic-btc",
+      "topic_en": "Anthropic and BTC",
+      "topic_zh": "AI劍BTC",
+      "category": "trading",
+      "files": {
+        "b1": "clip-anthropic-btc-b1.mp3",
+        "b2": "clip-anthropic-btc-b2.mp3",
+        "c1": "clip-anthropic-btc-c1.mp3",
+        "c2": "clip-anthropic-btc-c2.mp3"
+      }
+    },
+    {
+      "id": "matmul-ai",
+      "topic_en": "MatMul-Free AI",
+      "topic_zh": "免矩陣AI",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-matmul-ai-b1.mp3",
+        "b2": "clip-matmul-ai-b2.mp3",
+        "c1": "clip-matmul-ai-c1.mp3",
+        "c2": "clip-matmul-ai-c2.mp3"
+      }
+    },
+    {
+      "id": "elon-alt",
+      "topic_en": "Musk's Alleged Alt",
+      "topic_zh": "Musk暗號",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-elon-alt-b1.mp3",
+        "b2": "clip-elon-alt-b2.mp3",
+        "c1": "clip-elon-alt-c1.mp3",
+        "c2": "clip-elon-alt-c2.mp3"
+      }
+    },
+    {
+      "id": "epic-ai",
+      "topic_en": "Epic AI Rules",
+      "topic_zh": "Epic封AI",
+      "category": "lol",
+      "files": {
+        "b1": "clip-epic-ai-b1.mp3",
+        "b2": "clip-epic-ai-b2.mp3",
+        "c1": "clip-epic-ai-c1.mp3",
+        "c2": "clip-epic-ai-c2.mp3"
+      }
+    },
+    {
+      "id": "starting-strength",
+      "topic_en": "Starting Strength Myths",
+      "topic_zh": "Starting Strength迷思",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-starting-strength-b1.mp3",
+        "b2": "clip-starting-strength-b2.mp3",
+        "c1": "clip-starting-strength-c1.mp3",
+        "c2": "clip-starting-strength-c2.mp3"
+      }
+    },
+    {
+      "id": "dan-da-dan",
+      "topic_en": "Dandadan Season Three",
+      "topic_zh": "丹丹人新季",
+      "category": "anime",
+      "files": {
+        "b1": "clip-dan-da-dan-b1.mp3",
+        "b2": "clip-dan-da-dan-b2.mp3",
+        "c1": "clip-dan-da-dan-c1.mp3",
+        "c2": "clip-dan-da-dan-c2.mp3"
+      }
+    }
+  ]
+}

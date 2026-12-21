@@ -1,6 +1,103 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "days": [
+    {
+      "date": "2026-12-21",
+      "source": "ai",
+      "clips": [
+        {
+          "id": "rich-boring",
+          "category": "trading",
+          "topic_zh": "有錢反而悶",
+          "topic_en": "Rich and Bored",
+          "text_zh": "有錢之後反而更加悶。以前追求啲嘢，覺得幾有成就感。而家乜都唔_special。有人話身家 millions，但唔知做咩。最後淨係返去 porn room 做老一套。以前 crypto 升到 $15M 都係咁。其他選擇一大堆，但個感覺已經唔同。",
+          "text_en_b1": "The problem with getting rich is that nobody warns you about the boredom. A poster made $15 million during the 2021 crypto run, but now everything feels pointless. More money brings more options, yet fewer things feel exciting. Real friends disappear, and people only want access or drama.",
+          "text_en_b2": "Nobody warns you that becoming rich can make boredom even harder to shake. One poster made $15 million during the 2021 crypto boom, yet he says everything now feels pointless because nothing feels special anymore. Although wealth has opened up more options, it has also made them less exciting. Real friends drift away, while others seem interested only in access, influence, or drama. So, despite all that money, he retreats to his porn room and carries on as before.",
+          "text_en_c1": "The problem with becoming rich is that nobody warns you about the boredom. One poster made $15 million during the 2021 crypto boom, yet the extraordinary rise left him feeling that everything else was utterly ordinary. More wealth simply provided more options, but the activities that once promised excitement no longer seemed to mean much. If genuine friends have drifted away and casual acquaintances now appear mainly in search of access or drama, the money itself cannot solve the underlying emptiness. As the original poster put it, after cutting off his porn-room habits, there was still no obvious answer.",
+          "text_en_c2": "Nobody warns you that becoming rich can be unexpectedly dreary. One poster, who made $15 million during the 2021 crypto boom, now finds that almost nothing registers as worthwhile. More money has brought more options, yet the old thrill of pursuit has largely evaporated; whatever once promised excitement now feels counterfeit. Real friends gradually drift away, while the remaining social circle seems interested chiefly in access, influence, or the next instalment of somebody else’s drama. The poster’s preferred retreat is a porn room, where the familiar routine requires no imagination. Even when crypto surged to $15 million, the underlying boredom remained unchanged. It is not a shortage of possessions, but a loss of meaning, that appears to be the problem.",
+          "source_url": "https://boards.4chan.org/biz/thread/63076470",
+          "source_hint": "A /biz/ poster complains that extreme wealth made everything feel empty."
+        },
+        {
+          "id": "anthropic-btc",
+          "category": "trading",
+          "topic_zh": "AI劍BTC",
+          "topic_en": "Anthropic and BTC",
+          "text_zh": "Anthropic 有位 lead mathematician 話，3 呢個數雖然係 pure mathematics，但因為可能加快 cryptographic research，所以唔會即刻 publish arguments，等佢哋先 investigate implications safely。即係 AI 已經開始碰最敏感嗰啲數學問題。",
+          "text_en_b1": "A lead mathematician at Anthropic says that the number 3 is pure mathematics, but researchers delayed publishing their arguments because they could accelerate cryptographic research. They chose caution and wanted to investigate the implications safely before releasing the work.",
+          "text_en_b2": "A lead mathematician at Anthropic has explained that the number 3 belongs to pure mathematics, but the team delayed publishing its arguments because the findings could speed up cryptographic research. Although releasing the work might have benefited the wider scientific community, they decided to proceed cautiously. Instead, the researchers want to investigate the implications and ensure that the results are handled safely before making them public, reflecting growing concern about how powerful AI systems are becoming.",
+          "text_en_c1": "A lead mathematician at Anthropic has argued that the number 3 belongs to pure mathematics and should not be treated as an ordinary discovery. Nevertheless, the researchers delayed publication of their arguments because the findings could potentially accelerate cryptographic research. Their decision reflected caution rather than secrecy: before releasing the work, they wanted to investigate its implications and ensure that such advances were handled safely. In other words, an ostensibly abstract mathematical problem had begun to intersect with one of the most sensitive areas of modern computation, prompting the team to assess the consequences before making its results public.",
+          "text_en_c2": "A lead mathematician at Anthropic has argued that the number 3 belongs to pure mathematics, yet that apparent abstraction may have immediate consequences for cryptographic research. Because a proof concerning 3 could accelerate work in an area where even small advances carry substantial implications, the researchers deliberately delayed publication. They chose to investigate the potential consequences safely before releasing their arguments, rather than allowing the result to circulate unchecked. The episode is notable not merely because an AI laboratory has encountered a sensitive mathematical problem, but because it suggests that increasingly capable systems are beginning to engage with the questions at the frontier of human knowledge, where theoretical elegance and practical security intersect uncomfortably.",
+          "source_url": "https://boards.4chan.org/biz/thread/63085572",
+          "source_hint": "An /biz/ thread links an Anthropic mathematician's comment about cryptographic research."
+        },
+        {
+          "id": "matmul-ai",
+          "category": "tech/ai",
+          "topic_zh": "免矩陣AI",
+          "topic_en": "MatMul-Free AI",
+          "text_zh": "Researchers 唔用 matrix multiplication 跑 AI inference，改用 matrix-multiplication-free language modeling，即 MatMul-free LM。Arithmetic complexity 減咗好多，主要靠 addition、subtraction 同基本 multiplication。Self-attention 亦改成 recurrent mechanism。靠AI續命呢下，engineer 有啲新題目做。",
+          "text_en_b1": "Instead of using matrix multiplication for AI inference, researchers created matrix-multiplication-free language modeling, or MatMul-free LM. It relies mostly on addition, subtraction, and basic multiplication. The team also replaced conventional self-attention with a recurrent mechanism for identifying relationships between data points.",
+          "text_en_b2": "Researchers are exploring an alternative to the matrix multiplication normally used for AI inference, developing what they call matrix-multiplication-free language modelling, or MatMul-free LM. The approach relies mainly on addition, subtraction, and basic multiplication, which can considerably reduce arithmetic complexity. In addition, the team has replaced conventional self-attention with a recurrent mechanism designed to identify relationships between data points. The result gives engineers a fresh technical problem to work on, although the practical advantages still need to be demonstrated.",
+          "text_en_c1": "Researchers have developed a matrix-multiplication-free approach to language modelling that could reshape how AI systems perform inference. Rather than relying on conventional matrix multiplication, the MatMul-free LM mainly uses addition, subtraction and basic multiplication, which substantially reduces its arithmetic complexity. The team also replaced standard self-attention with a recurrent mechanism designed to identify relationships between different data points. For engineers whose work is effectively keeping the AI industry alive, this sounds like a welcome new problem to tackle. The wider significance, however, lies in showing that useful language models may be built without the computational pattern that dominates current systems.",
+          "text_en_c2": "Researchers have proposed a language model that does not depend on matrix multiplication during inference, calling the approach matrix-multiplication-free language modeling, or MatMul-free LM. Its arithmetic burden is reduced considerably: the system relies chiefly on addition, subtraction, and basic multiplication rather than the computationally dense matrix operations common in conventional models. The team also replaces standard self-attention, which compares data points within a sequence, with a recurrent mechanism designed to identify relationships incrementally. Taken together, these changes seek to make inference more efficient by removing a major source of computational expense. For engineers working under the pressure of keeping AI systems operational, this research opens a fresh field of practical problems, offering a route around familiar hardware bottlenecks without abandoning the architecture’s core ambitions.",
+          "source_url": "https://boards.4chan.org/g/thread/110659485",
+          "source_hint": "A /g/ post describes a less computationally heavy language-model architecture."
+        },
+        {
+          "id": "elon-alt",
+          "category": "hk/news",
+          "topic_zh": "Musk暗號",
+          "topic_en": "Musk's Alleged Alt",
+          "text_zh": "傳聞 Elon 有一個 alt account，會 LARP 成 Antichrist。呢個 rumor 源自一份長 PDF，話一個男人因為沉迷落去，生活同婚姻都差啲出事。Cut off 個 addiction 後，佢重新返去 Christianity。",
+          "text_en_b1": "Elon supposedly has an alt account where he role-plays as the Antichrist. The rumor came from a lengthy PDF about a man whose obsession nearly destroyed his marriage. The account links point to Nick Hinton and a separate profile called named666.",
+          "text_en_b2": "Elon Musk is rumoured to run an alternative account in which he role-plays as the Antichrist. The story originated in a lengthy PDF describing a man whose obsession with the supposed account almost damaged his marriage and everyday life. The document also refers to Nick Hinton and a separate profile called named666. However, after the man eventually cut off his addiction, he returned to Christianity, leaving the original claims and their wider significance rather less convincing.",
+          "text_en_c1": "Elon Musk is rumoured to operate an alternative account on which he role-plays as the Antichrist. The story originated in a lengthy PDF describing a man whose obsession with the alleged account almost ruined both his personal life and his marriage. After finally cutting off that addiction, the man returned to Christianity. Although the rumour also points to Nick Hinton and a separate profile called named666, the central claim remains a striking allegation: that a figure such as Musk might publicly inhabit an identity framed around apocalyptic symbolism and online role-play.",
+          "text_en_c2": "Elon Musk is alleged to operate an anonymous alternative account in which he role-plays as the Antichrist. The rumour originates in a lengthy PDF recounting the story of a man whose online obsession almost ruined his marriage and damaged his everyday life. After he finally cut off the habit, he returned to Christianity. Although the document’s details are colourful, the alleged profile links point to Nick Hinton and to a separate account called named666, lending the story the unmistakably baroque texture of an internet conspiracy. What begins as a parable about compulsive online identity soon becomes an insinuation about one of the world’s most closely scrutinised public figures. The claim remains a rumour, but its elaborate provenance makes it especially adept at escaping ordinary scepticism.",
+          "source_url": "https://boards.4chan.org/pol/thread/548104144",
+          "source_hint": "A /pol/ post discusses an alleged Elon Musk alt account and the PDF behind the rumor."
+        },
+        {
+          "id": "epic-ai",
+          "category": "lol",
+          "topic_zh": "Epic封AI",
+          "topic_en": "Epic AI Rules",
+          "text_zh": "Epic 唔畀自家 games 用嚟 train AI。由 2027 年 1 月 21 號開始，唔可以 extract game code 或者 content 去 train generative AI，亦唔可以交去 learn from user prompts 嘅 system。Fortnite、Rocket League 同 Fall Guys 都包埋，但 upscaling 同 content classification 唔算。",
+          "text_en_b1": "Epic will prohibit its games from being used for AI training. From January 21, 2027, users cannot train generative AI on extracted game code or content, or submit it to systems learning from user prompts. The restriction covers Fortnite, Rocket League, and Fall Guys, but excludes upscaling and content classification.",
+          "text_en_b2": "Epic has announced strict restrictions on using its games to train artificial intelligence. From January 21, 2027, users will not be permitted to extract game code or content for generative-AI training, nor submit that material to systems that learn from user prompts. The policy covers Fortnite, Rocket League, and Fall Guys, while still allowing uses such as upscaling and content classification. Although these exceptions remain available, the overall aim is to prevent developers from turning Epic’s content into training data without permission.",
+          "text_en_c1": "Epic has introduced restrictions designed to prevent its games from being used to train artificial intelligence. From January 21, 2027, users will be prohibited from extracting game code or content in order to train generative models, or from submitting that material to systems that learn from user prompts. The policy covers major Epic titles, including Fortnite, Rocket League and Fall Guys. Certain applications are excluded from the prohibition, however, specifically upscaling and content classification. In effect, the company is drawing a clear boundary between using its games to improve generative AI and deploying them for more conventional, narrowly defined processing tasks.",
+          "text_en_c2": "Epic has announced that developers may not use its games to train AI models. The prohibition takes effect on January 21, 2027, and covers attempts to extract code or content from those games for generative-AI training, as well as the submission of that material to systems that learn from users’ prompts. Fortnite, Rocket League, and Fall Guys are included in the restriction. The policy nevertheless draws a distinction between prohibited training and permitted technical functions: upscaling and content classification remain outside the ban. Epic’s rules thus place a substantial boundary around the use of its proprietary environments for AI development, reflecting continuing tension between platform owners, creative industries, and companies seeking ever larger datasets with which to train increasingly capable models.",
+          "source_url": "https://boards.4chan.org/v/thread/754280224",
+          "source_hint": "A /v/ thread reports Epic's new restrictions on generative-AI training with its games."
+        },
+        {
+          "id": "starting-strength",
+          "category": "mma/fitness",
+          "topic_zh": "Starting Strength迷思",
+          "topic_en": "Starting Strength Myths",
+          "text_zh": "有人話 Starting Strength 係最差嘅 internet routine。三次 heavy squats 已經夠，upper body volume 零，再日日灌一加侖 milk，兩個月就 stall，行樓梯已經喘。咁樣想點？我寧願學结构 load path，都唔想變 melted candle。",
+          "text_en_b1": "Some lifters are calling Starting Strength the worst popular internet routine. It features three heavy squats weekly, little upper-body volume, and gallons of milk. Supporters act as if it is sacred, while beginners may stall after two months and feel winded climbing stairs.",
+          "text_en_b2": "Some lifters are dismissing Starting Strength as the worst popular routine on the internet. It asks beginners to perform three heavy squats every week, provides virtually no upper-body volume, and encourages them to drink gallons of milk. Although its supporters treat the programme as sacred, newcomers may stall after only two months and feel completely breathless when climbing stairs. Personally, I would rather learn about structural load paths than follow a routine that leaves me feeling like a melted candle.",
+          "text_en_c1": "Some lifters regard Starting Strength as the worst popular routine promoted online, arguing that its apparent simplicity masks several glaring flaws. The programme schedules three heavy squat sessions each week while providing little meaningful upper-body volume, and its supporters often prescribe gallons of milk as if the routine were sacred. Beginners may consequently stall after two months and find themselves breathless when climbing stairs. The sensible alternative, in the poster’s view, is to learn how to establish a proper structural load path rather than keep piling on weight, become a melted candle and reinforce bad training habits.",
+          "text_en_c2": "Some lifters have denounced Starting Strength as the worst popular routine ever disseminated across the internet. Its appeal rests on an austere formula: three heavy squat sessions each week, negligible upper-body volume, and the consumption of gallons of milk, with supporters treating every element as though it were sacred scripture. The arrangement can appear sensible on paper, yet it leaves beginners vulnerable to stagnation. After two months, they may have made little measurable progress, while even climbing a flight of stairs leaves them breathless. That is not an ideal foundation for strength or conditioning. The sensible alternative is to understand structural loading and the path forces travel through the body, rather than blindly adhering to a protocol that can leave a novice feeling like a melted candle.",
+          "source_url": "https://boards.4chan.org/fit/thread/77652689",
+          "source_hint": "A /fit/ thread attacks Starting Strength and its three-heavy-squats approach."
+        },
+        {
+          "id": "dan-da-dan",
+          "category": "anime",
+          "topic_zh": "丹丹人新季",
+          "topic_en": "Dandadan Season Three",
+          "text_zh": "Dandadan Season 3 會喺 2027 年 7 月播出，anime movie 就 2028 年 premiere。終於有新內容可以等。上次追 Gundam 00、Demon Slayer 同 Attack on Titan，都係靠AI續命估下時間線。",
+          "text_en_b1": "Dandadan Season 3 is scheduled to air in July 2027, while an anime movie will premiere in 2028. The announcement gives fans two new releases to look forward to. The post mainly shares the release dates without adding further details.",
+          "text_en_b2": "Dandadan Season 3 is scheduled to air in July 2027, while an anime movie is expected to premiere in 2028. Although the announcement is modest, it gives fans two new releases to look forward to after a long wait for fresh material. The post shares the release dates without adding much else, so there are no details about plots, production, or additional announcements. Nevertheless, simply having something new on the calendar is enough to keep the speculation and counting months away.",
+          "text_en_c1": "Dandadan Season 3 is scheduled to premiere in July 2027, while an anime movie is expected to follow in 2028. For fans who have been waiting impatiently for fresh material, the announcement provides not merely one but two forthcoming releases to anticipate, including the return of the television series after a lengthy gap. The original post offers the dates without adding much else, but its real appeal lies in the promise that the wait for new Dandadan content is finally approaching an end. The post also jokes about estimating future release schedules by keeping Gundam 00, Demon Slayer and Attack on Titan running in the background.",
+          "text_en_c2": "Dandadan Season 3 is scheduled to premiere in July 2027, while fans will have to wait until 2028 for the anime movie. The announcement provides two welcome additions to a franchise that has already established a substantial following, and it briefly rekindles the familiar pleasure of counting down towards new instalments. The post itself is concise, sharing the release dates without offering further information about plot developments, production details, or casting. That restraint is understandable, since speculation tends to multiply faster than reliable reporting whenever a popular series is absent from the cultural spotlight. Although a complete viewing timeline still requires some imagination, the news is chiefly encouraging: after an extended pause, there is finally fresh Dandadan material on which to set one’s expectations.",
+          "source_url": "https://boards.4chan.org/a/thread/292921066",
+          "source_hint": "An /a/ thread announces Dandadan Season 3 and a movie release."
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "source": "ai",
@@ -4304,103 +4401,6 @@
           "text_en_c2": "The poster claims that the game censored every mention of the Deku Tree’s death, despite carrying an E10 rating intended for audiences aged ten and above. Their argument is straightforward: if children that young can negotiate the game’s existing themes, there is no coherent reason to conceal this particular instance of mortality. The inconsistency becomes still more glaring because Death Mountain and the graveyard were retained rather than removed. In other words, the supposedly protective edit leaves far more explicit symbols of death readily accessible while banning discussion of a tree’s demise. The complaint is therefore not about violence in the abstract, but about editorial arbitrariness. If the setting already embraces graveyards and ominous mountains, censoring the Deku Tree appears less a meaningful safeguard than a strangely selective gesture.",
           "source_url": "https://boards.4chan.org/v/thread/751069171",
           "source_hint": "A /v/ thread criticizing censorship of the Deku Tree’s death in a game remake."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-06",
-      "source": "ai",
-      "clips": [
-        {
-          "id": "t1",
-          "category": "trading",
-          "topic_zh": "兩百萬美元存放",
-          "topic_en": "Saving $200K",
-          "text_zh": "我係SEA嘅brownoid。20萬美元喺第一世界標準睇落冇乜，但喺我哋呢度夠四代人食。Bitcoin、time deposit，定gold bars邊個最安全？真係唔知，lol。",
-          "text_en_b1": "I’m a brownoid from SEA, and $200,000 is nothing by first-world standards. Here, it could feed my family for four generations. People are telling me to buy Bitcoin, use a time deposit, or buy gold bars. I don’t know which option is safest.",
-          "text_en_b2": "I’m a brownoid from Southeast Asia, so $200,000 is nothing by first-world standards, although here it could feed my family for four generations. People keep telling me to put it into Bitcoin, a time deposit, or gold bars, and I honestly have no idea which option is safest. Each choice carries different risks, especially when the money is meant to last for decades. What would you actually do with it, lol?",
-          "text_en_c1": "I’m a brownoid from Southeast Asia, so $200,000 may sound unremarkable by first-world standards; where I’m from, however, it could keep my family fed for four generations. I’m considering Bitcoin, a time deposit, or physical gold bars, but I genuinely have no idea which option offers the best protection. Each carries risks: crypto can be brutally volatile, deposits are exposed to currency and banking risks, and bullion has storage and liquidity issues. What would you choose if your family’s financial security depended on the decision?",
-          "text_en_c2": "I’m a brownoid from Southeast Asia, and, judging by first-world standards, $200,000 isn’t especially remarkable. Here, however, it could sustain my family for four generations. Everyone keeps advising me to put it into Bitcoin, lock it away in a time deposit, or convert it into gold bars, but I genuinely have no idea which option offers the greatest security. Preservation, liquidity and returns all seem to pull in different directions, while confidence in any one system can evaporate overnight. What would you do with the money?",
-          "source_url": "https://boards.4chan.org/biz/thread/62865615",
-          "source_hint": "An anon asks how to secure $200K for the long term."
-        },
-        {
-          "id": "t2",
-          "category": "trading",
-          "topic_zh": "Tesla股價崩跌",
-          "topic_en": "Tesla Crashes",
-          "text_zh": "Tesla 無啦啦跌11%。成間公司根本就係一個meme。wtf。靠AI續命，最後又係帳面見真章。",
-          "text_en_b1": "Tesla crashed 11% for no fucking reason. The entire company is a meme. Sometimes the stock just decides to become a meme again, and the charts show why fundamentals cannot control everything.",
-          "text_en_b2": "Tesla crashed 11% for absolutely no fucking reason, because the entire company is basically a meme. Sometimes the stock just decides to become a meme again, although no amount of analysis can explain why. Even if the company tries to keep itself alive through AI, the charts eventually show the truth: fundamentals cannot control everything, and pure speculation can drag the price down overnight.",
-          "text_en_c1": "Tesla crashed 11% for no fucking reason, because the entire company is basically a meme. Sometimes the stock simply decides to become a meme again, and the charts demonstrate why fundamentals cannot control everything. Even if the business appears sound on paper, market sentiment can overwhelm logic in an instant. The ridiculous part is that AI is apparently supposed to keep the company alive, yet the moment reality arrives, the numbers have the final say. Fundamentals matter, apparently, as long as the charts feel like cooperating.",
-          "text_en_c2": "Tesla crashed by 11% for absolutely no fucking reason, because the entire company is basically a meme. Every so often, the stock remembers that fact and resumes its favourite hobby: becoming a meme again. The charts make it painfully clear that fundamentals cannot possibly explain everything. Valuation apparently rests as much on sentiment, online enthusiasm and sheer narrative momentum as it does on earnings, yet somehow the market continues pretending otherwise. A company can coast on artificial intelligence for a while, but sooner or later the numbers put the lie on trial.",
-          "source_url": "https://boards.4chan.org/biz/thread/62861785",
-          "source_hint": "A biz thread complains about Tesla’s sudden 11% crash."
-        },
-        {
-          "id": "c1",
-          "category": "civil/structure",
-          "topic_zh": "廉價結構房屋",
-          "topic_en": "Cheap Sound Housing",
-          "text_zh": "年輕人應該有cheap、abundant housing嘅選擇。Mass-scale生產小型manufactured houses同studio apartments，結構仍然sound，價錢就得盡量平。點解 regulations 唔肯咁做？原來係要keep inflating boomer property values，靠，咁撈法真係fucked up。",
-          "text_en_b1": "People should have the option of cheap, abundant housing, especially for young people. Small manufactured houses and studio apartments could be mass-produced and made structurally sound. But regulations prevent this and keep inflating boomer property values. It’s really fucked up.",
-          "text_en_b2": "People, especially young people, should have access to cheap and abundant housing. Small manufactured houses and studio apartments could be mass-produced while remaining structurally sound, so why won’t regulations allow that? Instead, the system keeps propping up boomer property values and restricting the supply of affordable homes. This arrangement is completely fucked up, because it transfers enormous wealth to older property owners while leaving younger people behind.",
-          "text_en_c1": "People, especially young people, should have access to cheap and abundant housing. Small manufactured houses and studio apartments could be mass-produced, provided they remain structurally sound and are sold for the lowest practicable price. Yet regulations prevent that kind of development and, in doing so, keep inflating older people’s property values. If the planning system were genuinely intended to increase housing supply, it would permit these simple, high-density alternatives instead of protecting scarcity. That arrangement is thoroughly fucked up, particularly for anyone who cannot afford the inflated market.",
-          "text_en_c2": "People, particularly young people, should have access to cheap and abundant housing rather than being priced out of the market altogether. Small manufactured houses and studio apartments could be mass-produced, provided they remain structurally sound and are sold for as little as possible. Why can’t regulations permit that? The obstacle is a deeply entrenched system that keeps inflating older generations’ property values and treats scarcity as preferable to construction. The result is grotesque: abundant land and abundant labour are converted into unaffordable boxes while established owners rake in the gains. It is comprehensively fucked up.",
-          "source_url": "https://boards.4chan.org/biz/thread/62865045",
-          "source_hint": "The OP argues for cheaper mass-produced housing and criticizes regulations."
-        },
-        {
-          "id": "ai1",
-          "category": "tech/ai",
-          "topic_zh": "AI後工作方案",
-          "topic_en": "Plan After AI",
-          "text_zh": "如果LLM真係replace你，你之後有咩solid plan？Farming？Trades？講真，工程、site work同專業牌都可能被AI夾擊。到時再算，ok。",
-          "text_en_b1": "Do you have a solid plan after LLMs replace you? Farming? Trades? This question landed in the tech section tonight, and there are no clear answers. Engineering and site work may change too, so having a practical backup would be smart.",
-          "text_en_b2": "Do you have a solid plan for after LLMs replace you at work? Maybe farming or trades? The question appeared in the tech section tonight, and there were no clear answers, although everyone seemed to have suggestions. Engineering, site work, and jobs requiring professional qualifications could all be affected by AI, while practical work may remain harder to automate. Having a realistic backup plan would therefore be sensible, even if you hope it never becomes necessary.",
-          "text_en_c1": "What is your solid plan if large language models eventually replace you? Farming, trades, or something else entirely? The question appeared in the tech section tonight, and there are no definitive answers. Engineering and site work may also be reshaped by AI, since routine technical tasks and skilled labour can both be automated or delegated to machines. If your current profession depends on knowledge that can be generated at scale, waiting until displacement is imminent would be a mistake. A practical backup, developed while you still have time and income, would be considerably wiser.",
-          "text_en_c2": "Suppose large language models really do replace you at work. What, exactly, is your solid plan? Farming? Skilled trades? The question appeared in the tech section tonight, and there were no clear answers, because even supposedly secure paths are exposed. Engineering may be automated, site work may be reshaped by robotics, and professional certification can no longer guarantee that a trade will remain untouched. Of course, one could defer the problem and work it out when the disruption actually arrives, but that would be rather convenient. A practical backup, cultivated while one still has time and income, would be considerably wiser.",
-          "source_url": "https://boards.4chan.org/g/thread/110229672",
-          "source_hint": "A tech thread asks what people will do after LLM replacement."
-        },
-        {
-          "id": "hk1",
-          "category": "hk/news",
-          "topic_zh": "AI股價泡沫",
-          "topic_en": "AI Market Hype",
-          "text_zh": "點解要理股票market crash？AI-related business根本冇direct profit from AI，AI只係hype machine。SpaceX更加用Starlink legitimate profit養自己，再包裝成AI business，估值先可以到trillion dollars。股票本來係means for an end，AI business個end反而係stock valuation，market cap同AI冇半個銀仔關係，膠膠吶。",
-          "text_en_b1": "Why care about the stock market crash? AI-related businesses lack direct profit from AI. AI is just a hype machine. SpaceX uses legitimate Starlink profit to present itself as an AI company worth a trillion dollars. For AI businesses, the stock valuation becomes the actual end.",
-          "text_en_b2": "Why should anyone care about a stock market crash when many AI-related businesses generate no direct profit from AI? AI has become little more than a hype machine. SpaceX, for example, uses legitimate profits from Starlink to present itself as an AI business and justify a trillion-dollar valuation. This turns the usual relationship inside out: the stock valuation becomes the end, whereas the market cap has virtually nothing to do with AI itself. Pretty ridiculous, honestly.",
-          "text_en_c1": "Why should anyone care about a stock-market crash when AI-related businesses generate no direct profit from AI? AI is merely a hype machine. SpaceX, for example, uses legitimate profits from Starlink to present itself as an AI company capable of reaching a trillion-dollar valuation. Stocks are supposed to be a means to an end, but for many supposed AI businesses, the end is the stock valuation itself. If market capitalisation has no meaningful connection to AI revenue or performance, then investors are effectively paying for a narrative rather than a functioning enterprise.",
-          "text_en_c2": "Why should anyone care about a stock-market crash when many AI-related businesses generate no direct profit from AI itself? AI has become little more than a hype machine, capable of attaching an extraordinary valuation to companies whose economics have little obvious connection to the technology. SpaceX offers the clearest example: legitimate Starlink profits support the business, while the enterprise is repackaged as an AI company so its valuation can reach a trillion dollars. Stocks are ordinarily merely a means of financing an enterprise, but for many AI businesses the share price has become the destination itself. Market capitalisation and artificial intelligence are connected by approximately half a cent.",
-          "source_url": "https://boards.4chan.org/pol/thread/545694031",
-          "source_hint": "The OP claims AI companies rely more on market valuation than direct AI profits."
-        },
-        {
-          "id": "f1",
-          "category": "mma/fitness",
-          "topic_zh": "新手健身白丸",
-          "topic_en": "Beginner Fitness Thread",
-          "text_zh": "Whitepill thread：hot cocoa係最佳pre-workout。任何人都可以開始lifting，唔需要prior sports experience。少過六個月可以逃出skinnyfat mode；一個少人會notice你lift。Beginner programming其實piss easy，咩都work。Diet一樣容易，eat some protein，avoid fast food、candy同soda。",
-          "text_en_b1": "Hot cocoa is the best pre-workout edition. Anyone can start lifting without prior sports experience. You can escape skinnyfat mode in less than six months, and people may notice within one year. Beginner programming is easy: eat some protein and avoid fast food, candy, and soda.",
-          "text_en_b2": "Whitepill thread: hot cocoa is the best pre-workout. Anyone can start lifting without prior sports experience, and after less than six months, you can escape skinnyfat mode; people may start noticing that you lift within a year. Beginner programming is piss easy, since almost anything works at first. The diet is just as straightforward: eat some protein, and cut back on fast food, candy, and soda.",
-          "text_en_c1": "Hot cocoa is the best pre-workout edition. Anyone can begin lifting without any prior sporting experience, and fewer than six months of consistent training should be enough to escape skinnyfat mode; within a year, people may notice the difference. Beginner programming is pleasantly easy, and virtually any sensible routine will produce results. Diet is no more complicated: eat some protein, avoid fast food, candy, and soda, and stay reasonably consistent. You do not need an elite trainer, a complicated split, or perfect discipline; you merely need to start and remain accountable.",
-          "text_en_c2": "Whitepill thread: hot cocoa is the finest pre-workout. Anyone can begin lifting without the slightest prior sporting experience, and beginner programming is, frankly, piss easy; almost anything works provided you remain consistent. In under six months, you can begin escaping skinnyfat mode, although most people will need nearly a year before they actually notice the change. Diet is equally straightforward: eat sufficient protein, avoid fast food, candy and soda, and stop overcomplicating what is fundamentally a basic routine. The initial barrier is largely psychological rather than physical, so begin modestly and build from there.",
-          "source_url": "https://boards.4chan.org/fit/thread/77568714",
-          "source_hint": "A beginner-focused fitness thread promotes lifting, simple diet, and consistency."
-        },
-        {
-          "id": "a1",
-          "category": "anime/culture",
-          "topic_zh": "乱馬故事時間",
-          "topic_en": "Ranma Storytime",
-          "text_zh": "Ranma 1/2 storytime。趁新anime season出咗，一齊storytime manga，方便anon比較同理解，或者同時用唔同方式體驗個story。今日係chapter 81至82。",
-          "text_en_b1": "Ranma 1/2 storytime. I’m going through the manga alongside the new anime season so anons can compare and contrast, or experience the story in several different ways at the same time. Today: chapters 81 and 82.",
-          "text_en_b2": "Ranma 1/2 storytime. Since the new anime season has started, I’m going through the manga alongside it so anons can compare and contrast the two versions, or experience the story in different ways at the same time. It is a convenient format because one adaptation may handle the material differently from the other, although both are worth following. Today’s chapters are 81 and 82, so get ready for another chaotic batch of scenes.",
-          "text_en_c1": "It’s Ranma 1/2 storytime. I’m going through the manga alongside the new anime season, which gives anons a chance to compare the two adaptations, understand the story more fully, or experience the same narrative through different media at once. The pacing, humour, and visual presentation may vary considerably between versions, but the underlying material remains the same. For anyone starting with the anime or catching up with the original series, this provides a useful reference without implying that one approach is necessarily superior. Today’s chapters are 81 and 82.",
-          "text_en_c2": "It’s Ranma 1/2 storytime. With the new anime season now underway, I’m going through the original manga alongside it so that anons can compare and contrast the two adaptations, clarify details that either version handles differently, or experience the story in two distinct ways at once. Translation, pacing and tone may change the texture of individual scenes, while the manga’s panels offer a visual rhythm that animation necessarily interprets rather than reproduces. Today’s instalment covers chapters 81 and 82, so we can continue the comparison from precisely where the previous discussion left off.",
-          "source_url": "https://boards.4chan.org/a/thread/291982840",
-          "source_hint": "The OP begins a Ranma manga storytime linked to the new anime season."
         }
       ]
     }
