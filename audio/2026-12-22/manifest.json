@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-22",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "biz-anthropic-btc",
+      "topic_en": "Anthropic Sits On BTC Killer",
+      "topic_zh": "Anthropic坐實BTC殺手",
+      "category": "trading",
+      "files": {
+        "b1": "clip-biz-anthropic-btc-b1.mp3",
+        "b2": "clip-biz-anthropic-btc-b2.mp3",
+        "c1": "clip-biz-anthropic-btc-c1.mp3",
+        "c2": "clip-biz-anthropic-btc-c2.mp3"
+      }
+    },
+    {
+      "id": "biz-getting-rich-lonely",
+      "topic_en": "Getting Rich Is Lonely",
+      "topic_zh": "有錢之後嘅孤獨",
+      "category": "trading",
+      "files": {
+        "b1": "clip-biz-getting-rich-lonely-b1.mp3",
+        "b2": "clip-biz-getting-rich-lonely-b2.mp3",
+        "c1": "clip-biz-getting-rich-lonely-c1.mp3",
+        "c2": "clip-biz-getting-rich-lonely-c2.mp3"
+      }
+    },
+    {
+      "id": "g-matmul-free",
+      "topic_en": "Matrix Multiplication Free AI",
+      "topic_zh": "矩陣乘法冇晒",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-g-matmul-free-b1.mp3",
+        "b2": "clip-g-matmul-free-b2.mp3",
+        "c1": "clip-g-matmul-free-c1.mp3",
+        "c2": "clip-g-matmul-free-c2.mp3"
+      }
+    },
+    {
+      "id": "pol-ai-unemployment",
+      "topic_en": "AI Causes Hyper Unemployment",
+      "topic_zh": "AI造成hyper-unemployment",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-pol-ai-unemployment-b1.mp3",
+        "b2": "clip-pol-ai-unemployment-b2.mp3",
+        "c1": "clip-pol-ai-unemployment-c1.mp3",
+        "c2": "clip-pol-ai-unemployment-c2.mp3"
+      }
+    },
+    {
+      "id": "fit-3x5-scam",
+      "topic_en": "The 3x5 Scam",
+      "topic_zh": "3x5係最大骗局",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-fit-3x5-scam-b1.mp3",
+        "b2": "clip-fit-3x5-scam-b2.mp3",
+        "c1": "clip-fit-3x5-scam-c1.mp3",
+        "c2": "clip-fit-3x5-scam-c2.mp3"
+      }
+    },
+    {
+      "id": "v-star-ocean",
+      "topic_en": "Star Ocean 7 Wishes",
+      "topic_zh": "Star Ocean 7期望",
+      "category": "lol",
+      "files": {
+        "b1": "clip-v-star-ocean-b1.mp3",
+        "b2": "clip-v-star-ocean-b2.mp3",
+        "c1": "clip-v-star-ocean-c1.mp3",
+        "c2": "clip-v-star-ocean-c2.mp3"
+      }
+    },
+    {
+      "id": "a-learn-japanese",
+      "topic_en": "Regret Learning Japanese",
+      "topic_zh": "學日文之後嘅 regrets",
+      "category": "anime",
+      "files": {
+        "b1": "clip-a-learn-japanese-b1.mp3",
+        "b2": "clip-a-learn-japanese-b2.mp3",
+        "c1": "clip-a-learn-japanese-c1.mp3",
+        "c2": "clip-a-learn-japanese-c2.mp3"
+      }
+    }
+  ]
+}
