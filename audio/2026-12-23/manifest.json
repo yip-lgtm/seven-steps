@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-23",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "trade-macro-rich",
+      "topic_en": "Rich and Bored",
+      "topic_zh": "有錢反而悶",
+      "category": "trading",
+      "files": {
+        "b1": "clip-trade-macro-rich-b1.mp3",
+        "b2": "clip-trade-macro-rich-b2.mp3",
+        "c1": "clip-trade-macro-rich-c1.mp3",
+        "c2": "clip-trade-macro-rich-c2.mp3"
+      }
+    },
+    {
+      "id": "trade-anthropic-btc",
+      "topic_en": "Anthropic Warns on Crypto",
+      "topic_zh": "AI搶BTC升浪",
+      "category": "trading",
+      "files": {
+        "b1": "clip-trade-anthropic-btc-b1.mp3",
+        "b2": "clip-trade-anthropic-btc-b2.mp3",
+        "c1": "clip-trade-anthropic-btc-c1.mp3",
+        "c2": "clip-trade-anthropic-btc-c2.mp3"
+      }
+    },
+    {
+      "id": "civil-soil-nailing",
+      "topic_en": "Why Structural Methods Work",
+      "topic_zh": "結構唔係死背",
+      "category": "civil/structure",
+      "files": {
+        "b1": "clip-civil-soil-nailing-b1.mp3",
+        "b2": "clip-civil-soil-nailing-b2.mp3",
+        "c1": "clip-civil-soil-nailing-c1.mp3",
+        "c2": "clip-civil-soil-nailing-c2.mp3"
+      }
+    },
+    {
+      "id": "tech-qwen-local",
+      "topic_en": "Local AI Coding Is Here",
+      "topic_zh": "本地AI寫game",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-tech-qwen-local-b1.mp3",
+        "b2": "clip-tech-qwen-local-b2.mp3",
+        "c1": "clip-tech-qwen-local-c1.mp3",
+        "c2": "clip-tech-qwen-local-c2.mp3"
+      }
+    },
+    {
+      "id": "hk-x-verification",
+      "topic_en": "X Age Verification Backlash",
+      "topic_zh": "X轉個驗證都係spam",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-hk-x-verification-b1.mp3",
+        "b2": "clip-hk-x-verification-b2.mp3",
+        "c1": "clip-hk-x-verification-c1.mp3",
+        "c2": "clip-hk-x-verification-c2.mp3"
+      }
+    },
+    {
+      "id": "fit-3x5-scam",
+      "topic_en": "The 3x5 Program Myth",
+      "topic_zh": "3x5新手骗局",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-fit-3x5-scam-b1.mp3",
+        "b2": "clip-fit-3x5-scam-b2.mp3",
+        "c1": "clip-fit-3x5-scam-c1.mp3",
+        "c2": "clip-fit-3x5-scam-c2.mp3"
+      }
+    },
+    {
+      "id": "anime-ranma-storytime",
+      "topic_en": "Ranma Storytime Begins",
+      "topic_zh": "乱马动画开讲",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-anime-ranma-storytime-b1.mp3",
+        "b2": "clip-anime-ranma-storytime-b2.mp3",
+        "c1": "clip-anime-ranma-storytime-c1.mp3",
+        "c2": "clip-anime-ranma-storytime-c2.mp3"
+      }
+    }
+  ]
+}

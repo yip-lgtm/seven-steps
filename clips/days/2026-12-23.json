@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-23",
+  "source": "ai",
+  "clips": [
+    {
+      "id": "trade-macro-rich",
+      "category": "trading",
+      "topic_zh": "有錢反而悶",
+      "topic_en": "Rich and Bored",
+      "text_zh": "有錢之後反而唔開心。唔係冇錢，而係依家啲嘢好無聊。之前成日望住啲成功人士，估唔到原來真係有錢會咁厭世。身邊個個都淨係想利用你，或者拉你落去啲 reality drama。以前 porn 都有動力，而家乜都冇晒衝勁。2021 crypto run 嗰年賺咗 15 million USD，轉頭又變返廢物，lol。",
+      "text_en_b1": "The problem with getting rich is that nobody warned you about how boring it can become. You have money, but real friends disappear. Everyone uses you or pulls you into real-life drama. Nothing gives you the same satisfaction anymore. Even porn feels different. The poster says they made $15 million during the 2021 crypto run.",
+      "text_en_b2": "Nobody warned you that becoming rich can make life incredibly dull. The problem is not a lack of money, but the fact that genuine friends often disappear once you have it. People around you may try to use you or drag you into their reality drama, while nothing else seems to provide the same satisfaction. Even porn feels different. According to the poster, they made $15 million during the 2021 crypto run, only for it to turn into worthless money again. LOL.",
+      "text_en_c1": "Nobody warned me that wealth could be so profoundly dull. The issue isn’t a lack of money; it’s that everything else loses its urgency once financial worries disappear. Genuine friends tend to vanish, while those who remain may want to exploit your wealth or drag you into petty real-life drama. Even pornography, which once provided at least some motivation, no longer offers the same appeal. The poster says they made $15 million during the 2021 crypto run, only for the gains to turn worthless again. Ha, what a peculiar form of depression.",
+      "text_en_c2": "Nobody warns you that wealth may be spectacularly dull once it is no longer an abstraction. The poster had long envied successful people, apparently assuming that money would automatically deliver fulfilment; instead, it appears to have hollowed out the pleasure that once came from anticipation. Friends disappear, or become transactional, while everyone else is keen either to exploit the poster or drag them into reality television-style drama. Even pornography, previously a reliable source of motivation, no longer stirs much interest. During the 2021 cryptocurrency boom, the poster made $15 million, only for the gains to evaporate almost immediately. The accompanying verdict is characteristically laconic: lol.",
+      "source_url": "https://boards.4chan.org/biz/thread/63076470",
+      "source_hint": "A /biz/ post about the emptiness and isolation of suddenly becoming rich."
+    },
+    {
+      "id": "trade-anthropic-btc",
+      "category": "trading",
+      "topic_zh": "AI搶BTC升浪",
+      "topic_en": "Anthropic Warns on Crypto",
+      "text_zh": "ANTHROPIC 坐喺 BTC killer 上面。首席數學家出咗份聲明，話某啲數學定義雖然純粹係 math，但可能加快 cryptographic research，所以先唔急住公開，等佢哋再查下安全影響。靠 AI 續命，而家連 crypto research 都要受管制，wtf。BTC 會唔會真係有危險？",
+      "text_en_b1": "ANTHROPIC may be sitting on a BTC killer. Its lead mathematician posted that, while the definition is pure mathematics, it could accelerate cryptographic research. They were being cautious and withholding the arguments while investigating their implications. The poster says Anthropic is sitting on a BTC killer.",
+      "text_en_b2": "ANTHROPIC may be sitting on a genuine BTC killer, according to the poster. Its lead mathematician published a statement explaining that although the definition was pure mathematics, it could significantly accelerate cryptographic research. Rather than releasing the arguments immediately, Anthropic chose to remain cautious while it investigated the potential security implications. The idea that AI is keeping the crypto scene alive is already strange, but now even cryptographic research may require regulation. Could Bitcoin really be in danger?",
+      "text_en_c1": "Anthropic may be sitting on what could become a Bitcoin killer. According to its lead mathematician, although the relevant definitions are purely mathematical, they might substantially accelerate cryptographic research. Rather than publishing the arguments immediately, the company is withholding them while it investigates their broader implications and potential safety risks. That sounds prudent in principle, although it raises an uncomfortable question: if AI development now depends on sustaining itself, even fundamental research may eventually require permission. Could this genuinely threaten BTC, or is the poster simply overstating the case?",
+      "text_en_c2": "Anthropic may, as the poster puts it, be sitting on a Bitcoin killer, although the claim requires considerably more scepticism than the provocative formulation suggests. According to its lead mathematician, a definition that is, at its core, purely mathematical could substantially accelerate research into cryptography. Rather than publishing the relevant arguments immediately, the company is exercising caution while it examines the implications for security. The irony is pointed: if artificial intelligence is already sustaining itself through continuous development, even fundamental cryptographic research is apparently becoming subject to deliberate restraint. The poster’s response is characteristically blunt—wtf—and the real question is whether Bitcoin is genuinely endangered.",
+      "source_url": "https://boards.4chan.org/biz/thread/63085572",
+      "source_hint": "An Anthropic mathematician reportedly withheld arguments because they could accelerate cryptographic research."
+    },
+    {
+      "id": "civil-soil-nailing",
+      "category": "civil/structure",
+      "topic_zh": "結構唔係死背",
+      "topic_en": "Why Structural Methods Work",
+      "text_zh": "有冇人真正理解 civil engineering 點解咁多 method？Soil nailing、drainage、underground utilities，全部唔係背 formula 就得。load path 點樣由 beam 去 column，再落到 foundation，成套 load path 都要 check。Factor of safety 唔係裝飾，係工程生命。靠 AI 續命可以考牌，但個圖要自己睇。",
+      "text_en_b1": "Civil and structural engineering cannot be reduced to memorizing formulas. Soil nailing, drainage, underground utilities, beams, columns, and foundations must work as one load path. Factor of safety is not decoration; it protects the structure and the people near it. The method only makes sense when you understand why it is used and how it is checked.",
+      "text_en_b2": "Civil and structural engineering cannot be reduced to memorizing formulas, even though there are so many methods to consider. Soil nailing, drainage, underground utilities, beams, columns, and foundations must operate together as one continuous load path. You need to understand how the load travels from a beam into a column and eventually down to the foundation, because every part must be checked. The factor of safety is not decoration; it protects the structure and everyone nearby.",
+      "text_en_c1": "Civil and structural engineering cannot be reduced to memorising formulas and reproducing them under exam conditions. Soil nailing, drainage, underground utilities, beams, columns, and foundations must operate as a coherent load path, transferring forces from one structural element to the next until they reach the ground. A factor of safety is not decorative paperwork; it provides the margin that protects both the structure and everyone near it. Methods are worth learning only if you understand why they are used, how they are checked, and what happens if those assumptions fail.",
+      "text_en_c2": "Civil and structural engineering cannot be reduced to the mechanical memorisation of formulas, much as language cannot be reduced to vocabulary alone. Soil nailing, drainage, underground utilities, beams, columns, and foundations form an interconnected load path; it is not enough to calculate each component in isolation, because one must understand how forces travel from a beam into its columns and ultimately down to the foundation. The factor of safety is emphatically not decorative, either. It is the margin that protects the structure and everyone in its vicinity from an unforeseen failure. Artificial intelligence can help candidates survive the examination, but it cannot interpret the diagram on their behalf.",
+      "source_url": "https://boards.4chan.org/biz/thread/63088782",
+      "source_hint": "A /biz/ discussion about choosing practical things over expensive status symbols."
+    },
+    {
+      "id": "tech-qwen-local",
+      "category": "tech/ai",
+      "topic_zh": "本地AI寫game",
+      "topic_en": "Local AI Coding Is Here",
+      "text_zh": "Local models 已經可以 vibe coding。Anon 用新 Qwen4 做 benchmark，話約等於一年前 Claude 嘅 coding level。Picrel 似然只靠一句 prompt，喺 RX 9060 XT、Ryzen 5 9500F、32GB DDR5 上面跑接近兩小時，27 tokens per second。AI 開始由「靠 AI 續命」變成真係自己整 game。",
+      "text_en_b1": "Vibe coding with local models is now feasible. An anon benchmarked Qwen4 and says it performs near Claude's coding level from one year ago. Picrel was made from one prompt using an RX 9060 XT, Ryzen 5 9500F, and 32GB DDR5. It took almost two hours at 27 tokens per second.",
+      "text_en_b2": "Vibe coding with local AI models is now a realistic option, rather than something reserved for massive computing systems. An anonymous user benchmarked Qwen4 and reported that its coding performance was roughly equivalent to Claude’s level one year earlier. Picrel was apparently created from a single prompt while running on an RX 9060 XT, Ryzen 5 9500F, and 32GB DDR5. The process took almost two hours and generated 27 tokens per second, suggesting that AI is shifting from simply extending people’s work to actually producing…",
+      "text_en_c1": "Vibe coding with local models is now genuinely feasible, rather than merely a provocative slogan. An anonymous benchmarker tested Qwen4 and reported performance close to Claude’s coding level from roughly a year ago. Picrel, apparently produced from a single prompt, ran on an RX 9060 XT and Ryzen 5 9500F with 32GB DDR5, although completion took almost two hours at 27 tokens per second. This is hardly instantaneous, but it suggests that capable local models are beginning to shift from tools people rely on into tools that can build things independently.",
+      "text_en_c2": "Vibe coding with fully local models is no longer merely a theoretical proposition. An anonymous user benchmarked Qwen4 and reported performance close to Claude’s coding ability roughly one year earlier, a striking result given the modest consumer hardware involved. Picrel was produced from a single prompt on a machine fitted with an RX 9060 XT, a Ryzen 5 9500F, and 32GB of DDR5 memory. Generation took almost two hours, proceeding at 27 tokens per second, so speed was hardly revolutionary; nevertheless, the underlying implication is significant. AI-assisted development is beginning to shift from a crutch used to keep an existing career alive towards a genuine means of creating software independently.",
+      "source_url": "https://boards.4chan.org/g/thread/110677712",
+      "source_hint": "An /g/ benchmark of Qwen4 and a Minecraft-like game generated from one prompt."
+    },
+    {
+      "id": "hk-x-verification",
+      "category": "hk/news",
+      "topic_zh": "X轉個驗證都係spam",
+      "topic_en": "X Age Verification Backlash",
+      "text_zh": "Musk 之前話 X 會移除 engagement metrics，views 已經冇晒。依家又要求觀看 restricted content 要開 account，仲要 age verification。搞到一班用戶覺得成個 X 越改越差。香港都一樣，verification 本身已經夠煩，仲逼人交更多資料。",
+      "text_en_b1": "Elon Musk says X plans to remove engagement metrics from the main feed, and Views have already been removed. Now users are complaining about account requirements and age verification for restricted content. The original post angrily says X keeps getting worse with each new restriction.",
+      "text_en_b2": "Elon Musk previously said that X would remove engagement metrics, and Views have already disappeared from the platform. Now, however, users must have an account and complete age verification before watching restricted content. This has triggered another wave of complaints because many people believe that X becomes less useful with every new restriction. The original post argues that the platform is steadily getting worse.",
+      "text_en_c1": "Elon Musk previously claimed that X would remove engagement metrics, and Views have already disappeared from the platform. Now, however, users are complaining that accessing restricted content requires both an account and age verification. Each additional restriction makes the service less convenient, prompting many users to conclude that X is deteriorating with every update. The backlash is particularly understandable in Hong Kong, where verification is already irritating enough without requiring people to surrender yet more personal information merely to view ordinary material.",
+      "text_en_c2": "X’s succession of restrictions has proved maddeningly adept at generating its own backlash. Elon Musk previously announced that engagement metrics would be removed from the main feed, while the separate Views metric has already disappeared. Now users who wish to view restricted material must possess an account and complete age verification, prompting complaints that the platform is deteriorating with every new restriction. The original poster’s objection is not merely that X has become more cumbersome, but that each ostensibly safety-conscious measure compounds the inconvenience. The reaction has been particularly strong in Hong Kong, where verification is already irritating enough without requiring users to surrender yet more personal information.",
+      "source_url": "https://boards.4chan.org/pol/thread/548201171",
+      "source_hint": "A /pol/ complaint about X adding age verification for restricted content."
+    },
+    {
+      "id": "fit-3x5-scam",
+      "category": "mma/fitness",
+      "topic_zh": "3x5新手骗局",
+      "topic_en": "The 3x5 Program Myth",
+      "text_zh": "3x5 set/rep scheme 真係新手最大 scam。做唔係真係零 muscle growth，只係操 CNS、操 tendon 適應 ugly reps，再學識將 squat 變 good morning，方便報個冇人理嘅數字。好多 3x5  disciple 睇落似 melted candle。肥仔信每日叫你入 gym，但 program 都揀錯就更加廢。",
+      "text_en_b1": "The 3x5 set-and-rep scheme is the biggest scam sold to beginners online. It does not build much real muscle. It mostly fries the CNS, conditions the tendons, and trains you to turn a squat into a good morning for an impressive number nobody cares about. Many beginners following it still look like melted candles.",
+      "text_en_b2": "The 3x5 set-and-rep scheme is arguably the biggest scam sold to beginners online. Following it does not produce much real muscle growth; instead, it mainly fatigues the central nervous system and conditions the tendons to tolerate ugly repetitions. It also teaches you to turn a squat into a good morning so that you can report an impressive number that nobody actually cares about. Many disciples of the program still look like melted candles.",
+      "text_en_c1": "The 3x5 set-and-rep scheme may be the most consequential scam sold to beginners online, because it promises simple numbers while delivering questionable results. It builds little muscle directly; instead, it fatigues the central nervous system, conditions the tendons, and teaches you to convert a squat into something resembling a good-morning so you can report an impressive figure that nobody actually cares about. Many disciples still resemble melted candles despite their devotion to the programme. A chubby influencer may encourage daily gym attendance, but choosing the wrong programme makes that advice even more useless.",
+      "text_en_c2": "The 3x5 set-and-rep scheme is arguably the most consequential scam routinely sold to novice lifters online. Far from producing substantial muscular growth, it subjects the central nervous system to relentless strain and gradually accustoms the tendons to taxing repetitions. Its real achievement is pedagogical, though not in any beneficial sense: it teaches beginners to transform a squat into a good morning so that they can submit an impressive-looking figure that nobody actually cares about. Even those who adhere faithfully to the programme may still resemble melted candles, an image that captures its grim results. The poster additionally suggests that a fat man exhorting followers to enter the gym every day is scarcely credible, while selecting the wrong programme makes matters worse still.",
+      "source_url": "https://boards.4chan.org/fit/thread/77664299",
+      "source_hint": "A /fit/ thread argues that 3x5 training is bad beginner advice."
+    },
+    {
+      "id": "anime-ranma-storytime",
+      "category": "anime/culture",
+      "topic_zh": "乱马动画开讲",
+      "topic_en": "Ranma Storytime Begins",
+      "text_zh": "Ranma 1/2 開 storytime。配合新一季 anime，anons 可以一齊比較 manga 同動畫，或者用唔同方式體驗故事。今日係 chapter 109 至 110。舊番有時似多咗無謂笑位，不過睇返都幾有 nostalgic。Gundam 00 同 Demon Slayer 放一邊先。",
+      "text_en_b1": "Ranma 1/2 storytime is starting alongside the new anime season. Anons can compare the manga with the animation or experience the story in several ways at once. Today's installment covers chapters 109 and 110, with the full text of those chapters posted for discussion.",
+      "text_en_b2": "Ranma 1/2 storytime is beginning alongside the new anime season, giving anons the chance to compare the manga with the animation or experience the story through several approaches at once. Today’s installment covers chapters 109 and 110, with the full chapter texts posted for discussion. Although the old series sometimes appears to include extra jokes that add little to the story, revisiting it still feels quite nostalgic. Gundam 00 and Demon Slayer can be set aside for now.",
+      "text_en_c1": "A Ranma 1/2 storytime is beginning alongside the new anime season, giving anons an opportunity to compare the manga with the animation or experience the story in different ways. Today’s instalment covers chapters 109 and 110, with the complete text of both chapters available for discussion. Although the older adaptation sometimes appears to contain unnecessary comic beats, revisiting it still carries considerable nostalgia. Gundam 00 and Demon Slayer can be set aside for the moment, because the discussion here is firmly focused on Ryoma’s peculiar romantic predicament.",
+      "text_en_c2": "Ranma 1/2 storytime is underway, timed to coincide with the arrival of the new anime season and offering readers several ways to engage with the material. Anons can compare the original manga with its animated adaptation, or experience the narrative in parallel through both media. Today’s instalment covers chapters 109 and 110, with the complete text of those chapters posted for discussion. The poster also observes that the older adaptation sometimes appears to have padded the story with gratuitous gags, although revisiting it remains pleasantly nostalgic. Gundam 00 and Demon Slayer can wait their turn; for the moment, Ranma 1/2 has the floor.",
+      "source_url": "https://boards.4chan.org/a/thread/292909544",
+      "source_hint": "An /a/ storytime post covering Ranma 1/2 chapters 109 and 110."
+    }
+  ]
+}
