@@ -1,6 +1,103 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "days": [
+    {
+      "date": "2026-12-24",
+      "source": "ai",
+      "clips": [
+        {
+          "id": "c1-soxl-leverage",
+          "category": "trading",
+          "topic_zh": "SOXL溝油",
+          "topic_en": "SOXL Leverage Call",
+          "text_zh": "有人話：依家即刻 full port 加槓桿入 SOXL，唔做就 NGMI。半導體波動咁猛，溝油上落好快，我 prop firm 個戶口本身已經係學費，再溝油就真係連學費都蝕埋。睇住佢哋喊，我照計自己個 factor of safety 邊個先爆。",
+          "text_en_b1": "Remember to full port with leverage into SOXL right now, or you're NGMI. Somebody on /biz/ posted this tonight. SOXL is leveraged semis, so it moves fast in both directions. My own account is already tuition, so I'm just watching and calculating which side breaks first.",
+          "text_en_b2": "Someone on /biz/ said tonight that we should go all-in with leverage on SOXL immediately, because if we don’t, we’re NGMI. The problem is that SOXL magnifies semiconductor volatility, so it can swing violently in either direction. Since the money in my proprietary-firm account is already tuition, adding leverage would be asking to lose that too. I’ll watch the chaos and work out which side blows up first.",
+          "text_en_c1": "The /biz/ poster was advising everyone to go all-in with leverage on SOXL immediately, with the memorable ultimatum, “Do it, or NGMI.” Since SOXL magnifies semiconductor volatility, it can move sharply in either direction. My own brokerage account is already tuition money, so I will remain on the sidelines and calculate which side is more likely to capitulate first. Although watching the loss pile up is uncomfortable, it is considerably preferable to learning that lesson personally.",
+          "text_en_c2": "The prevailing wisdom tonight is that one should go all in on leveraged SOXL immediately, with any hesitation apparently qualifying as NGMI. A poster on /biz/ duly advocated the full-port allocation, and SOXL, being a leveraged semiconductor ETF, can move violently in either direction. My own account, however, has already been reduced to little more than tuition money, so allocating that money to the trade would mean surrendering the funds that keep me enrolled. I can afford to watch the circus unfold from a safe distance and calculate which side’s margin requirements collapse first.",
+          "source_url": "https://boards.4chan.org/biz/thread/63093975",
+          "source_hint": "/biz/ OP telling people to go all-in leveraged on SOXL."
+        },
+        {
+          "id": "c2-spacex-stocks",
+          "category": "trading",
+          "topic_zh": "SpaceX持股走唔走",
+          "topic_en": "SpaceX Stock Exit",
+          "text_zh": "有人話自己隻 SpaceX stock 賺咗 1000 蚊，問應唔應該即刻賣。他信 SpaceX long term 會好，但估到之後仲有 100 至 120 蚊嘅回落。我冇 SpaceX 個 access，淨係睇 TSLA 同 Musk 嘅 news 食飯。1000 蚊走先算啦，唔好問我呢個係唔係 tuition。",
+          "text_en_b1": "I'm like 1,000 dollars up on my SpaceX stocks. Should I sell now? What's your advice, /biz/iggers? I do believe in the long-term success of SpaceX, but I also think there will be downs around the 100 to 120 range still. Somebody posted this on /biz/ tonight.",
+          "text_en_b2": "I’m up 1,000 dollars on my SpaceX shares, so should I sell them now? I do believe SpaceX will succeed in the long run, but I also expect the stock to fall back into the 100-to-120-dollar range at some point. Since I don’t have access to SpaceX itself, I’m basically trading on TSLA news and whatever Musk is saying. I’d take the 1,000 dollars and run; don’t ask whether this is tuition money.",
+          "text_en_c1": "I am roughly $1,000 ahead on my SpaceX shares and am trying to decide whether to sell immediately. Although I remain confident in the company’s long-term prospects, I also expect a further decline to around $100–$120 before the trend resumes. I do not have privileged access to SpaceX, so my view is based on little more than Tesla-related news and whatever Musk happens to post. Taking the $1,000 profit now seems prudent; nobody needs to ask whether this is merely tuition money.",
+          "text_en_c2": "I am roughly 1,000 dollars ahead on my SpaceX shares and am considering whether to realise the gain immediately. Although I remain persuaded by the company’s long-term prospects, I also anticipate further drawdowns, perhaps into the 100-to-120-dollar range, before the broader ascent resumes. Since I have no direct access to SpaceX, my assessment rests largely on Tesla-related developments and whatever news Musk happens to generate on any given morning. Still, a thousand dollars in realised profit is a thousand dollars no longer exposed to market volatility, and I would take it without looking back.",
+          "source_url": "https://boards.4chan.org/biz/thread/63096428",
+          "source_hint": "/biz/ OP up about 1,000 on SpaceX stock, asking whether to sell."
+        },
+        {
+          "id": "c3-gzclp",
+          "category": "mma/fitness",
+          "topic_zh": "GZCLP 調整",
+          "topic_en": "GZCLP Tier 2 Programming",
+          "text_zh": "有人更新自己由大重量 lift 轉去 GZCLP 嘅 Tier 2，問要點改。Program 係 Deadlift、Squat、OHP 同 Bench。Day 1 係 T1 Squat、T2 Bench、T3 Lat Pulldowns，T1 用 85% 5RM，T2 用 65 到 70%。佢話新手做 T2 好難受。fb 肥仔信今日又叫我約 gym，我懶。",
+          "text_en_b1": "I'm updating my Tier 2 lifts from traditional big lifts to something manageable in GZCLP. Advise needed. The main lifts are deadlift, squat, OHP and bench. Day 1 is squat, bench press and lat pulldowns, with Tier 1 at 85% of 5RM and Tier 2 at 65 to 70%. As a beginner the Tier 2 work feels rough.",
+          "text_en_b2": "I’m switching my Tier 2 lifts from the standard heavy compounds to something more manageable in GZCLP, and I could use some advice. The program includes the deadlift, squat, overhead press and bench press. On Day 1, I perform a Tier 1 squat at 85% of my five-rep max, followed by Tier 2 bench and lat pulldowns at 65–70%. Honestly, Tier 2 work feels brutal when you’re a beginner.",
+          "text_en_c1": "I am moving from conventional heavy lifts to a more manageable GZCLP Tier 2 programme and would value some advice on the transition. The main movements are the deadlift, squat, overhead press and bench press. On Day 1, I will perform Tier 1 squats, Tier 2 bench presses and lat pulldowns, using 85% of my five-repetition maximum for the first and 65–70% for the second. As a beginner, the Tier 2 work is proving particularly demanding. The fattest man on Facebook has invited me to the gym again; naturally, I am reluctant to go.",
+          "text_en_c2": "I am revising my Tier 2 programme in GZCLP, replacing the traditional heavy compound lifts with movements I can manage consistently, and advice would be welcome. The routine centres on the deadlift, squat, overhead press and bench press. On Day 1, the prescribed sequence is a Tier 1 squat at 85 per cent of my five-rep max, followed by Tier 2 bench at 65 to 70 per cent, with tier-three lat pulldowns thereafter. Although the programme makes sense on paper, the Tier 2 work feels distinctly punishing for a beginner, particularly when it displaces movements with which I have established familiarity.",
+          "source_url": "https://boards.4chan.org/fit/thread/77670448",
+          "source_hint": "/fit/ OP asking for advice on switching his Tier 2 work to GZCLP."
+        },
+        {
+          "id": "c4-anthropic-btc",
+          "category": "trading",
+          "topic_zh": "Anthropic盯住BTC",
+          "topic_en": "Anthropic Math on Crypto",
+          "text_zh": "有人貼：Anthropic 有個數學家 post 咗 BTC killer 嘅嘢。原文講，雖然定義本身只係純數學，但佢哋驚呢樣嘢會加快 cryptographic research，所以出 was cautious，先唔 publish arguments。睇完我有啲寒。AI 對加密貨幣嘅研究，可能就係下一個 alpha。",
+          "text_en_b1": "Anthropic is sitting on a BTC killer. The lead mathematician at Anthropic posted this on X. While the definition is pure mathematics, they had some concern it could accelerate cryptographic research, so they were erring on the side of caution and did not release the arguments until they could investigate the implications safely.",
+          "text_en_b2": "Anthropic may be sitting on a BTC killer, because one of its mathematicians posted about the subject on X. Although the definition itself is pure mathematics, the team was concerned that publishing it could accelerate cryptographic research. They therefore chose to play it safe and withheld the arguments while they investigated the implications. After reading the post, I felt a chill: AI research into cryptocurrency could be the next source of alpha.",
+          "text_en_c1": "Apparently, Anthropic is sitting on a potential Bitcoin killer. One of its mathematicians posted the work on X, explaining that although the definition is purely mathematical, the team was concerned it might accelerate research into cryptography. Consequently, they chose to err on the side of caution and withheld the arguments until they could examine the implications safely. The whole episode left me somewhat uneasy: if AI can make progress in cryptocurrency research, the resulting advantage may represent the next major source of alpha.",
+          "text_en_c2": "Anthropic may be sitting on a genuine Bitcoin killer, according to a post from one of its lead mathematicians on X. The underlying definition is, in the first instance, a purely mathematical construct, yet the team was sufficiently concerned that publishing the relevant arguments might accelerate research into cryptography that it chose to proceed cautiously and withheld them until their implications could be examined safely. That institutional restraint alone is revealing. If AI advances the mathematics of encryption as effectively as it is already transforming software development, the next durable source of alpha may lie in whichever laboratory first understands what that capability has made possible.",
+          "source_url": "https://boards.4chan.org/biz/thread/63085572",
+          "source_hint": "/biz/ OP about an Anthropic mathematician withholding crypto-related research."
+        },
+        {
+          "id": "c5-qwen-minecraft",
+          "category": "tech/ai",
+          "topic_zh": "8GB GPU砌Minecraft",
+          "topic_en": "Qwen 4 Minecraft on 8GB",
+          "text_zh": "有人用 Rust engine 優化 Qwen 4，喺 8GB 舊 GPU 上面用 1500 字 prompt 叫佢 rebuild Minecraft 喺一個 HTML file 入面，仲要 playable，有 flyover scene。佢話連聲音都有，webm 係實際 gameplay。Qwen 4 喺 benchmark 排過 Opus 4.8 同 GPT 5.5。靠 AI 續命，呢啲就係我哋嘅未來？",
+          "text_en_b1": "Be me building a Rust engine optimized to run Qwen 4 on an old 8GB GPU. Qwen 4 now ranks higher than Opus 4.8 and GPT 5.5. Push it with a detailed 1500-word prompt, telling it to rebuild Minecraft in a single HTML file and make it playable, with a flyover scene at the start. It does, lol, and it even made the sound.",
+          "text_en_b2": "Picture someone building a Rust engine optimised to run Qwen 4 on an old GPU with only 8GB of memory. Qwen 4 apparently ranks above Opus 4.8 and GPT 5.5 in benchmarks, although that obviously doesn’t tell the whole story. Using a detailed 1,500-word prompt, the user asked it to rebuild Minecraft in a single HTML file as a playable game with an opening flyover. It even generated sound, and the WebM shows actual gameplay.",
+          "text_en_c1": "Imagine building a Rust engine specifically optimised to run Qwen 4 on an ageing 8GB GPU. Apparently, Qwen 4 now ranks above Opus 4.8 and GPT 5.5 on the relevant benchmark. Using a detailed 1,500-word prompt, I instructed it to rebuild Minecraft within a single HTML file, making the result playable and opening it with an aerial flyover scene. Astonishingly, it succeeded, complete with sound effects; the accompanying WebM contains the actual gameplay. If this is how AI is extending our lives, perhaps this peculiar future is already upon us.",
+          "text_en_c2": "Imagine building a Rust engine optimised to run Qwen 4 on an ageing eight-gigabyte GPU. The poster claims that Qwen 4 now outranks Opus 4.8 and GPT 5.5 on the relevant benchmarks, so they fed it a 1,500-word prompt instructing it to rebuild Minecraft within a single HTML file and produce a playable game, complete with an opening fly-over sequence. Astonishingly, it succeeded, even generating sound effects; the accompanying WebM contains actual gameplay rather than a scripted montage. Whether this represents technological progress or an elaborate demonstration remains debatable, but it is difficult to dismiss as wholly inconsequential.",
+          "source_url": "https://boards.4chan.org/g/thread/110684066",
+          "source_hint": "/g/ OP running Qwen 4 to rebuild Minecraft in HTML on an 8GB GPU."
+        },
+        {
+          "id": "c6-spacex-death",
+          "category": "hk/news",
+          "topic_zh": "SpaceX員工之死",
+          "topic_en": "SpaceX Worker Death",
+          "text_zh": "有人講：一個 SpaceX 技術員因為長期關節痛，喺七月被逼死。佢傳被要求每星期做 80 個鐘，請假睇醫生嘅要求被拒，最後由佢阿媽入聯邦法院控告 Musk。留言話「咁後生唔應該自己振作啲」，話 Elon 想要多啲印度人所以唔 care。睇到有啲唔舒服。",
+          "text_en_b1": "A young SpaceX technician died by suicide in July after he was allegedly pressured to work up to 80 hours a week, and his pleas for time off to see a doctor were ignored. His mother filed a federal lawsuit. The poster calls him a stupid kid who should have picked himself up by his bootstraps harder.",
+          "text_en_b2": "A SpaceX technician died by suicide in July after allegedly being pressured to work as many as 80 hours a week. Although he repeatedly asked for time off to see a doctor, his requests were denied. His mother later filed a federal lawsuit against Elon Musk. The poster described him as a foolish young man who should have tried harder to pull himself together, while suggesting that Musk wanted more Indians and therefore didn’t care. Reading it left me uneasy.",
+          "text_en_c1": "A young SpaceX technician reportedly died by suicide in July after being pressured to work as many as 80 hours per week. His requests for time off to see a doctor were allegedly ignored, whereupon his mother filed a lawsuit in federal court against Musk. One commentator described the victim as a foolish young man who should have pulled himself together through harder bootstrapping, apparently reflecting a view that Elon wanted more Indians and therefore did not care. Reading the exchange made me feel distinctly uncomfortable.",
+          "text_en_c2": "According to the poster, a young SpaceX technician died by suicide in July after allegedly being pressed to work as many as 80 hours a week, with his requests for medical leave repeatedly denied. His mother subsequently brought a federal lawsuit against the company. What makes the account especially uncomfortable is the response it attracted: one commenter described the deceased as a stupid kid who should have pulled himself together harder, while another suggested that Elon Musk would not care because he wants more Indians. Whether the allegations are disputed or the comments are representative of anything beyond anonymous hostility, their sheer callousness is difficult to reconcile with basic human decency.",
+          "source_url": "https://boards.4chan.org/pol/thread/548236560",
+          "source_hint": "/pol/ OP on a SpaceX employee's death and the resulting lawsuit."
+        },
+        {
+          "id": "c7-attack-on-titan",
+          "category": "anime/culture",
+          "topic_zh": " overrided 番劇",
+          "topic_en": "Overrated Anime Take",
+          "text_zh": "有人話呢部係史上最overrated嘅作品，差唔多冇得比。每一季都係差唔多嘅場景，後期硬塞政治內容，離開喪屍末日變成時空爛片。只有Eren迷信佢好深。我覺得佢講緊Attack on Titan。有啲位真係離譜。",
+          "text_en_b1": "This is the most overrated piece of media ever produced, and it's not even close. Season after season of scenes that are nearly identical to each other, terribly shoehorned political writing later on when it departs from being a zombie apocalypse to some nonsensical contrived time-travel stuff. Only Eren worshippers think it's really deep.",
+          "text_en_b2": "This is probably the most overrated piece of media ever made, and it isn’t even close. For season after season, the scenes are nearly interchangeable, while the later episodes shoehorn political ideas into the story with little subtlety. Instead of remaining a zombie apocalypse, it turns into a nonsensical, contrived time-travel mess. Apparently only Eren worshippers believe that it possesses any real depth, although some sections are genuinely ridiculous.",
+          "text_en_c1": "This is, without any serious competition, the most overrated work of media ever produced. Each season repeats nearly the same set of scenes before abruptly abandoning the zombie-apocalypse premise in favour of political allegory and a contrived, nonsensical time-travel narrative. Even when the political material is forced into the script, it rarely integrates naturally with what precedes it. Apparently, only those who worship Eren recognise its supposed profundity. I assume the poster is referring to Attack on Titan, although several of its narrative decisions are, to put it mildly, absurd.",
+          "text_en_c2": "The poster unequivocally labels this the most overrated work of media ever produced, and says the verdict is emphatically not close. Their case rests on the claim that successive seasons recycle almost identical scenes while grafting political commentary onto the narrative with conspicuous clumsiness. Once the story abandons its zombie-apocalypse framework in favour of contrived time travel, the result becomes, in the poster’s view, an incoherent mess with few redeeming qualities. Only those who worship Eren are said to recognise the supposed profundity. The critique is certainly overstated, but its central objection is not without merit: the political allegory frequently overwhelms the character drama it is meant to illuminate.",
+          "source_url": "https://boards.4chan.org/a/thread/292946184",
+          "source_hint": "/a/ OP calling an anime (Attack on Titan) the most overrated media ever."
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "source": "ai",
@@ -4318,102 +4415,6 @@
           "text_en_c2": "Today’s most peculiar prompt is to recast the premise of an anime or manga as an episode of The Twilight Zone. The chosen example is Ataru Moroboshi, a young man who considers himself the world’s greatest lothario. In his own estimation, every encounter confirms his charm, sophistication and romantic supremacy. To his family, associates and—according to the disputed account—his friends, however, he is merely perfunctory, irritating and relentlessly pestiferous. The premise works because its central conflict lies not between competing heroes, but between Ataru’s self-delusion and everyone else’s bewildered recognition of the truth. It surfaced on /a/ tonight.",
           "source_url": "https://boards.4chan.org/a/thread/292159223",
           "source_hint": "An /a/ thread rewriting anime premises as Twilight Zone episodes, using Ataru Moroboshi as the example."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-09",
-      "source": "ai",
-      "clips": [
-        {
-          "id": "trade-tsla-11",
-          "category": "trading",
-          "topic_zh": "Tesla跌一成",
-          "topic_en": "Tesla Drops 11%",
-          "text_zh": "Tesla無啦啦跌咗11%。成間公司根本係一個meme。冇乜原因，跌就係跌。睇完真係好自然。",
-          "text_en_b1": "Tesla crashed 11% for no fucking reason. The entire company is a meme. No clear catalyst explains the drop, so investors are treating the movement like another meme-stock sell-off rather than a change in the company’s basic business.",
-          "text_en_b2": "Tesla crashed 11% for no fucking reason. The whole company is basically a meme, so naturally the stock price follows the same pattern: when it falls, it simply falls. There was no clear catalyst or meaningful change in the company’s underlying business to explain the movement, which made investors treat it like another meme-stock sell-off rather than a reaction to anything fundamentally serious.",
-          "text_en_c1": "Tesla has crashed 11% for no fucking reason. The entire company, quite frankly, has become a meme. There is no clear catalyst behind the decline—no earnings disaster, product failure, or major strategic reversal that would readily explain such a move. Investors therefore appear to be treating the sell-off as another meme-stock episode rather than as a reassessment of Tesla’s underlying business. Watching it happen feels strangely natural, although that normality does not make the valuation any more defensible.",
-          "text_en_c2": "Tesla plunged 11%, with no apparent catalyst to explain the rout. Rather than reacting to any meaningful deterioration in the company’s underlying business, investors appear to have treated the move as a familiar meme-stock sell-off. That interpretation makes grimly logical sense: if the entire enterprise is regarded as a joke, even an inexplicable decline requires no elaborate explanation. The share price fell because it fell, which is precisely what one might expect when fundamentals have been overshadowed by the belief that the company itself is, in the market’s collective judgement, something of a joke.",
-          "source_url": "https://boards.4chan.org/biz/thread/62861785",
-          "source_hint": "A /biz/ poster reacts to Tesla’s 11% crash."
-        },
-        {
-          "id": "trade-chip-1250",
-          "category": "trading",
-          "topic_zh": "晶片股新高",
-          "topic_en": "AMD and Nvidia Higher",
-          "text_zh": "AMD升級去1250，Intel就更加冇得輸啦。NVDA又創新高。Old guy had an affair，隻係business news而已lol。",
-          "text_en_b1": "Old guy had an affair. Wow. AMD’s 1250 upgrade sent Intel down toward $200, while NVDA reached a new all-time high. The post frames semiconductors as a rotation trade: AMD gains, Intel loses, and Nvidia keeps leading.",
-          "text_en_b2": "Old guy had an affair. Wow. AMD’s 1250 upgrade sent Intel sliding toward $200, while NVDA reached another new all-time high. Apparently, this is just business news now. The semiconductor market is playing out like a rotation trade: AMD takes the gains, Intel absorbs the losses, and Nvidia continues leading the sector despite the guy’s personal scandal.",
-          "text_en_c1": "The old guy had an affair. Wow. AMD’s upgrade to 1250 sent Intel sliding towards $200, while NVDA pushed on to another all-time high. It is hardly earth-shattering business news, although the market has reacted as though the semiconductor sector were undergoing a full rotation: AMD gains ground, Intel loses it, and Nvidia continues to lead the pack. Taken together, these moves suggest that investors are chasing momentum rather than examining each company’s fundamentals in detail.",
-          "text_en_c2": "The old man has been caught in an affair, but that little business scandal apparently matters less than the semiconductor rout. AMD was upgraded to 1,250, leaving Intel with little chance of avoiding defeat, while NVDA reached another all-time high. The price action neatly depicts a rotation trade: capital is leaving the laggard, AMD is benefiting from renewed optimism, and Nvidia continues to command the sector. So much for the old guy’s extracurricular entanglements; for once, the relevant headline concerns market leadership rather than domestic misconduct.",
-          "source_url": "https://boards.4chan.org/biz/thread/62876984",
-          "source_hint": "A /biz/ post compares AMD, Intel, and Nvidia after an upgrade and new highs."
-        },
-        {
-          "id": "eng-vacuum-data",
-          "category": "tech/ai",
-          "topic_zh": "Musk真空爭議",
-          "topic_en": "Musk Vacuum Debate",
-          "text_zh": "Musk又出嚟 chimp 啦。有人指出真空係insulator，對data centers唔好，佢就鬧人。咁我哋係咪真係應該信晒個tech sector同H-1B政策？",
-          "text_en_b1": "Musk chimps out at a man pointing out that the vacuum of space is an insulator, which is bad for data centers. The poster asks whether our tech sector and H-1B immigration policies should really depend on someone who reacts this badly to basic facts and logic.",
-          "text_en_b2": "Musk chimps out at a man who points out that the vacuum of space is an insulator, which makes it a pretty bad choice for data centers. Musk then attacks the person instead of addressing the argument. The poster wonders whether we should really trust the tech sector and H-1B immigration policy when their loudest defender reacts so badly to basic facts, logic, and criticism.",
-          "text_en_c1": "Musk is chimping out again after a man correctly pointed out that a vacuum is an insulator, which is rather inconvenient for data centres. Rather than engage with the basic physics, he attacks the person raising it. This is precisely why the poster questions whether the technology sector, and even H-1B immigration policy, should be left to the mercy of someone who responds to elementary facts and logic with such aggressive hostility. If this is how he handles criticism, how much confidence should we really place in his judgment?",
-          "text_en_c2": "Musk has once again descended into chimpanzee-like behaviour, this time after someone pointed out that a vacuum is an insulator, an awkward fact for data centres whose servers need their own carefully managed thermal environment. Instead of considering the argument, he resorted to abuse. The poster consequently raises a broader question: should the technology sector, and the H-1B immigration policy that sustains so much of it, really rest on the judgment of someone who responds to elementary physics with such conspicuous hostility? The implication is that neither technological strategy nor public policy should be entrusted to a notoriously volatile dispute with reality.",
-          "source_url": "https://boards.4chan.org/g/thread/110239688",
-          "source_hint": "A /g/ thread attacks Musk’s response about vacuum insulation and data centers."
-        },
-        {
-          "id": "hk-tsla-toyota",
-          "topic_zh": "Tesla對比Toyota",
-          "topic_en": "Tesla Versus Toyota",
-          "text_zh": "Tesla咁sell死Toyota做咩？Toyota去年賺多過Tesla六倍，但Tesla市值仲高過之後37間car makers加埋。單睇股價根本唔合理。",
-          "text_en_b1": "Why does Tesla compete so hard with Toyota? Toyota made six times more profit than Tesla last year, but Tesla’s stock is still worth more than the next 37 automakers combined. The poster questions why investors give Tesla such a huge valuation.",
-          "text_en_b2": "Why is Tesla competing with Toyota so aggressively? Toyota earned six times more profit than Tesla last year, yet Tesla’s market value remains higher than that of the next 37 automakers combined. Looking at the share prices alone, the valuation makes very little sense. The poster therefore questions why investors continue assigning Tesla such an enormous premium despite the financial gap.",
-          "text_en_c1": "Why is Tesla competing with Toyota so aggressively? Toyota earned six times more profit than Tesla last year, yet Tesla’s market capitalisation remains higher than that of the next 37 automakers combined. On earnings alone, the valuation looks irrational; if the figures are being compared on a consistent basis, it is difficult to defend. The poster’s point is not necessarily that Tesla cannot succeed, but that investors appear willing to overlook its comparatively modest profitability in pursuit of growth, narrative, and technological prestige.",
-          "text_en_c2": "Why is Tesla competing with Toyota so fiercely when the financial fundamentals appear so lopsided? Toyota earned six times Tesla’s profit last year, yet Tesla’s market value remains higher than that of the next 37 automakers combined. Taken at face value, the comparison makes the valuation assigned to Tesla look wildly irrational. Unless, of course, investors are pricing in something other than present-day earnings—perhaps autonomy, energy storage, software, or Tesla’s perceived technological identity—and regard Toyota as a comparatively conventional manufacturer. The poster, however, sees the disparity simply as the market embracing a valuation that cannot plausibly be reconciled with established automotive economics.",
-          "source_url": "https://boards.4chan.org/pol/thread/545895149",
-          "source_hint": "A /pol/ thread compares Tesla’s valuation with Toyota’s profit."
-        },
-        {
-          "id": "fit-strong-test",
-          "category": "mma/fitness",
-          "topic_zh": "力量終極測試",
-          "topic_en": "The Ultimate Strength Test",
-          "text_zh": "1/2/3/4/5就係终极力量測試。1個plate OHP做4下，2個plate bench做3下，3個plate squat做2下，4個plate deadlift做1下，5個strict pull ups。",
-          "text_en_b1": "1/2/3/4/5 is the ultimate test of whether someone is strong: one-plate overhead press for four reps, two-plate bench press for three reps, three-plate squat for two reps, four-plate deadlift for one rep, and five strict pull-ups.",
-          "text_en_b2": "The 1/2/3/4/5 challenge is the ultimate test of whether somebody is genuinely strong: one-plate overhead press for four reps, two-plate bench press for three reps, three-plate squat for two reps, four-plate deadlift for one rep, and five strict pull-ups. Each exercise uses a heavier plate while the required repetitions decline, so the final stages demand serious strength, balance, and technical control.",
-          "text_en_c1": "The 1/2/3/4/5 challenge is presented as the ultimate test of whether somebody is genuinely strong. Complete a one-plate overhead press for four repetitions, a two-plate bench press for three, a three-plate squat for two, a four-plate deadlift for one, and five strict pull-ups. It is a demanding sequence because each exercise demands both technical control and substantial absolute strength. Although the standards sound straightforward, the combined challenge is severe: failing at any stage could expose weaknesses that a conventional lift would otherwise conceal.",
-          "text_en_c2": "The 1/2/3/4/5 protocol is billed as the ultimate strength test, although it demands considerably more than conventional gym proficiency. The lifter must complete four repetitions of an overhead press with one plate, three reps of the bench press with two plates, two reps of a squat with three plates, a single deadlift rep with four plates, and five strict pull-ups. Each successive station combines increasing load with decreasing repetitions, culminating in an especially demanding sequence of explosive and technical movements. Success therefore requires not merely raw force, but the mobility, coordination, balance, and sheer grit needed to preserve strict form under increasingly punishing circumstances.",
-          "source_url": "https://boards.4chan.org/fit/thread/77605719",
-          "source_hint": "A /fit/ post proposes a five-part strength test with exact lifts and reps."
-        },
-        {
-          "id": "anime-anime-boom",
-          "category": "anime/culture",
-          "topic_zh": "動漫全球爆紅",
-          "topic_en": "Anime Goes Global",
-          "text_zh": "The World Can’t Get Enough Anime。日本經濟冇乜好消息，但喺New York Comic Con，anime已經霸晒成個event。大家都愛Japan同anime，成功成為Japan其中一個出口。",
-          "text_en_b1": "The world can’t get enough anime. Japan’s economic prospects have offered little good news, but at New York Comic Con, anime was everywhere. Attendees said they love both anime and Japan, showing how the industry has become a major cultural export.",
-          "text_en_b2": "The world can’t get enough anime. Japan’s economic prospects have provided little good news, but at New York Comic Con, anime was absolutely everywhere. Attendees repeatedly said how much they love both anime and Japan, demonstrating that the industry has become a major cultural export. Although the country faces economic difficulties, its popular culture is clearly winning over international audiences.",
-          "text_en_c1": "The world cannot get enough anime. While Japan’s economic prospects have provided little cause for optimism, anime has taken over New York Comic Con, with the medium seemingly dominating the entire event. Attendees repeatedly made clear that they love both anime and Japan, demonstrating that the industry has become a major cultural export. Its success is particularly striking given the wider economic context: even when domestic indicators remain bleak, Japanese animation continues to command enormous international enthusiasm and commercial reach.",
-          "text_en_c2": "The world cannot get enough of anime. Although Japan’s economic prospects have offered little in the way of encouraging news, anime was omnipresent at New York Comic Con, dominating the event to an almost overwhelming degree. Attendees repeatedly expressed their affection for both anime and Japan itself, suggesting that the relationship has moved well beyond casual entertainment. The convention offered vivid evidence of anime’s cultural reach, but its commercial significance is just as important: Japanese animation has become a major export, carrying Japanese culture and creative influence far beyond the country’s borders while the broader economy struggles to generate comparably durable sources of international revenue.",
-          "source_url": "https://boards.4chan.org/a/thread/292141680",
-          "source_hint": "An /a/ thread discusses anime’s popularity at New York Comic Con and Japan’s cultural export strength."
-        },
-        {
-          "id": "anime-usogui-final",
-          "category": "anime/culture",
-          "topic_zh": "勇者大結局",
-          "topic_en": "Usogui Storytime Finale",
-          "text_zh": "Usogui Storytime FINAL，Volume 1/2。今個禮拜weekly drawn manga完结啦。TIME TO FINISH IT YOU GAMBLERS，唔好再爭住入去，睇晒佢先。",
-          "text_en_b1": "Usogui Storytime FINAL, Volume 1/2. It is time to finish the weekly drawn manga. The thread is giving readers one last chance to complete the series, with a loud warning for the regulars who always arrive late.",
-          "text_en_b2": "Usogui Storytime FINAL, Volume 1/2. This week brings the conclusion of the weekly drawn manga, so it is time to finish the series properly. The thread is giving regular readers one last opportunity to complete it, although the loud warning makes it clear that anyone who always arrives late should not complain when spoilers finally appear. Read the whole thing before posting, you gamblers.",
-          "text_en_c1": "Usogui Storytime FINAL, Volume 1/2. This week, the weekly drawn manga reaches its conclusion, so now is the time to finish it. The thread is granting regular readers one final opportunity to complete the series before it disappears into the usual cycle of posts that arrive late and derail everyone else’s enjoyment. The warning is delivered loudly: you regulars who always turn up late should stop rushing in, settle down, and read the whole thing first.",
-          "text_en_c2": "Usogui Storytime has reached its FINAL, Volume 1/2, and the weekly drawn manga is now complete. The thread grants regular readers one last opportunity to finish the series before it disappears into the archive, accompanied by the emphatic instruction to get on with it, you gamblers. The warning is clearly aimed at familiar visitors who invariably arrive late, browse the final instalment, and then complain that the discussion continued without them. Whether they appreciate the artistry or merely enjoy the ritual of keeping score, regulars are being summoned one final time to read the ending properly before the story concludes for good.",
-          "source_url": "https://boards.4chan.org/a/thread/292147119",
-          "source_hint": "An /a/ thread announces the final volume of its weekly Usogui storytime."
         }
       ]
     }

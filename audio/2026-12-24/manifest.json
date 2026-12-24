@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-24",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "c1-soxl-leverage",
+      "topic_en": "SOXL Leverage Call",
+      "topic_zh": "SOXL溝油",
+      "category": "trading",
+      "files": {
+        "b1": "clip-c1-soxl-leverage-b1.mp3",
+        "b2": "clip-c1-soxl-leverage-b2.mp3",
+        "c1": "clip-c1-soxl-leverage-c1.mp3",
+        "c2": "clip-c1-soxl-leverage-c2.mp3"
+      }
+    },
+    {
+      "id": "c2-spacex-stocks",
+      "topic_en": "SpaceX Stock Exit",
+      "topic_zh": "SpaceX持股走唔走",
+      "category": "trading",
+      "files": {
+        "b1": "clip-c2-spacex-stocks-b1.mp3",
+        "b2": "clip-c2-spacex-stocks-b2.mp3",
+        "c1": "clip-c2-spacex-stocks-c1.mp3",
+        "c2": "clip-c2-spacex-stocks-c2.mp3"
+      }
+    },
+    {
+      "id": "c3-gzclp",
+      "topic_en": "GZCLP Tier 2 Programming",
+      "topic_zh": "GZCLP 調整",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-c3-gzclp-b1.mp3",
+        "b2": "clip-c3-gzclp-b2.mp3",
+        "c1": "clip-c3-gzclp-c1.mp3",
+        "c2": "clip-c3-gzclp-c2.mp3"
+      }
+    },
+    {
+      "id": "c4-anthropic-btc",
+      "topic_en": "Anthropic Math on Crypto",
+      "topic_zh": "Anthropic盯住BTC",
+      "category": "trading",
+      "files": {
+        "b1": "clip-c4-anthropic-btc-b1.mp3",
+        "b2": "clip-c4-anthropic-btc-b2.mp3",
+        "c1": "clip-c4-anthropic-btc-c1.mp3",
+        "c2": "clip-c4-anthropic-btc-c2.mp3"
+      }
+    },
+    {
+      "id": "c5-qwen-minecraft",
+      "topic_en": "Qwen 4 Minecraft on 8GB",
+      "topic_zh": "8GB GPU砌Minecraft",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-c5-qwen-minecraft-b1.mp3",
+        "b2": "clip-c5-qwen-minecraft-b2.mp3",
+        "c1": "clip-c5-qwen-minecraft-c1.mp3",
+        "c2": "clip-c5-qwen-minecraft-c2.mp3"
+      }
+    },
+    {
+      "id": "c6-spacex-death",
+      "topic_en": "SpaceX Worker Death",
+      "topic_zh": "SpaceX員工之死",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-c6-spacex-death-b1.mp3",
+        "b2": "clip-c6-spacex-death-b2.mp3",
+        "c1": "clip-c6-spacex-death-c1.mp3",
+        "c2": "clip-c6-spacex-death-c2.mp3"
+      }
+    },
+    {
+      "id": "c7-attack-on-titan",
+      "topic_en": "Overrated Anime Take",
+      "topic_zh": " overrided 番劇",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-c7-attack-on-titan-b1.mp3",
+        "b2": "clip-c7-attack-on-titan-b2.mp3",
+        "c1": "clip-c7-attack-on-titan-c1.mp3",
+        "c2": "clip-c7-attack-on-titan-c2.mp3"
+      }
+    }
+  ]
+}
