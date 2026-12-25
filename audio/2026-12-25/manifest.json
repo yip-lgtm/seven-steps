@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-25",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "t1-spacex-stocks",
+      "topic_en": "SpaceX Stock Exit",
+      "topic_zh": "SpaceX股票唔賣",
+      "category": "trading",
+      "files": {
+        "b1": "clip-t1-spacex-stocks-b1.mp3",
+        "b2": "clip-t1-spacex-stocks-b2.mp3",
+        "c1": "clip-t1-spacex-stocks-c1.mp3",
+        "c2": "clip-t1-spacex-stocks-c2.mp3"
+      }
+    },
+    {
+      "id": "t2-bitcoin-surveillance",
+      "topic_en": "Bitcoin Surveillance Ledger",
+      "topic_zh": "BTC變監控帳本",
+      "category": "trading",
+      "files": {
+        "b1": "clip-t2-bitcoin-surveillance-b1.mp3",
+        "b2": "clip-t2-bitcoin-surveillance-b2.mp3",
+        "c1": "clip-t2-bitcoin-surveillance-c1.mp3",
+        "c2": "clip-t2-bitcoin-surveillance-c2.mp3"
+      }
+    },
+    {
+      "id": "c1-gzclp-tier2",
+      "topic_en": "GZCLP Tier Two Lifts",
+      "topic_zh": "GZCLP二級動作",
+      "category": "civil/structure",
+      "files": {
+        "b1": "clip-c1-gzclp-tier2-b1.mp3",
+        "b2": "clip-c1-gzclp-tier2-b2.mp3",
+        "c1": "clip-c1-gzclp-tier2-c1.mp3",
+        "c2": "clip-c1-gzclp-tier2-c2.mp3"
+      }
+    },
+    {
+      "id": "ai1-qwen-minecraft",
+      "topic_en": "Qwen Builds Minecraft",
+      "topic_zh": "Qwen自己砌Minecraft",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-ai1-qwen-minecraft-b1.mp3",
+        "b2": "clip-ai1-qwen-minecraft-b2.mp3",
+        "c1": "clip-ai1-qwen-minecraft-c1.mp3",
+        "c2": "clip-ai1-qwen-minecraft-c2.mp3"
+      }
+    },
+    {
+      "id": "hk1-men-approach",
+      "topic_en": "Men Not Approaching Women",
+      "topic_zh": "男人唔識追女",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-hk1-men-approach-b1.mp3",
+        "b2": "clip-hk1-men-approach-b2.mp3",
+        "c1": "clip-hk1-men-approach-c1.mp3",
+        "c2": "clip-hk1-men-approach-c2.mp3"
+      }
+    },
+    {
+      "id": "mma1-natty-genetics",
+      "topic_en": "Natty Genetics Reality",
+      "topic_zh": "天生基因冇救",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-mma1-natty-genetics-b1.mp3",
+        "b2": "clip-mma1-natty-genetics-b2.mp3",
+        "c1": "clip-mma1-natty-genetics-c1.mp3",
+        "c2": "clip-mma1-natty-genetics-c2.mp3"
+      }
+    },
+    {
+      "id": "a1-koori-no-jouheki",
+      "topic_en": "Ramparts of Ice Finale",
+      "topic_zh": "冰之壁爛尾",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-a1-koori-no-jouheki-b1.mp3",
+        "b2": "clip-a1-koori-no-jouheki-b2.mp3",
+        "c1": "clip-a1-koori-no-jouheki-c1.mp3",
+        "c2": "clip-a1-koori-no-jouheki-c2.mp3"
+      }
+    }
+  ]
+}
