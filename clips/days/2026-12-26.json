@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-26",
+  "source": "ai",
+  "clips": [
+    {
+      "id": "btc-million-long",
+      "category": "trading",
+      "topic_zh": "比特幣億元長倉",
+      "topic_en": "Million-Dollar BTC Long",
+      "text_zh": "「我喺 $49,403.87 開咗一個 $988,000,000 BTC long。目標返上 $109,000。提早警告過你哋。呢類人先係贏家，我哋從來唔輸。2011 年已經入局，仲試過用 laptop mining。BTC 有朝會再升，patience 就係金錢 lol 🧐」",
+      "text_en_b1": "I just opened a $988,000,000 long on BTC at $49,403.87. We are headed back up to $109,000. You have been warned. People like me are winners. We never lose. I have been in this space since 2011 and made more money than this entire board combined. I mined Bitcoin on a laptop and invested in the Ethereum ICO.",
+      "text_en_b2": "I have just opened a $988,000,000 long position on BTC at $49,403.87, and we are headed back up to $109,000. You have been warned, so put that in your notes. People like me are the winners here; we simply do not lose. I have been in this space since 2011, back when I mined Bitcoin on a laptop and threw money into the Ethereum ICO, and I have out-earned this entire board combined.",
+      "text_en_c1": "I have just opened a $988,000,000 long position on BTC at $49,403.87, with a target of $109,000. You have been warned. People with my track record are winners; we do not lose. I have been involved in this market since 2011, earned more money than the entire board combined, mined Bitcoin on a laptop, and invested in the Ethereum ICO. If patience is a virtue, I am staking my considerable fortune on it. Bring on the volatility; Bitcoin has plenty more runway. You have been warned.",
+      "text_en_c2": "I have just opened a $988,000,000 long position on BTC at $49,403.87, with my target set at $109,000. I warned you beforehand, so remember that. People with my record are the ones who ultimately prevail; I do not lose. I have been navigating this market since 2011, accumulating more wealth than the entire board combined, back when mining Bitcoin on a laptop was still a realistic proposition. I also invested during the Ethereum ICO. Bitcoin will rise again, and in this market, patience is not merely a virtue; it is the entire game. 🧐",
+      "source_url": "https://boards.4chan.org/biz/thread/63101286",
+      "source_hint": "A /biz/ poster claims an enormous BTC long with a $109,000 target."
+    },
+    {
+      "id": "ai-deflation-jobs",
+      "category": "trading",
+      "topic_zh": "AI 滅工通縮",
+      "topic_en": "AI Unemployment Deflation",
+      "text_zh": "Bill Gates 保證：white collar jobs 兩年內消失，blue collar 四年先到。原先以為 money printer 會令 dollar 廢，點知最狠嘅方案係 AI 造成大規模失業，再帶來 deflation。靠AI續命，睇落連 physical work 都未必救得晒。",
+      "text_en_b1": "Bill Gates apparently guarantees that white-collar jobs will be gone within two years, while blue-collar jobs will disappear within four years. We thought the money printer would make the dollar worthless. Instead, AI unemployment could create massive deflation. Workers may need to rethink what they do next.",
+      "text_en_b2": "Bill Gates apparently guarantees that white-collar jobs will vanish within two years, while blue-collar work disappears somewhere around year four. We had assumed the money printer would simply make the dollar worthless, yet the harshest scenario is that AI-driven unemployment creates massive deflation instead. Workers who lean on AI to keep going may find that even physical labour is no longer the safety net it used to be.",
+      "text_en_c1": "Bill Gates apparently guarantees that white-collar jobs will disappear within two years, while blue-collar employment may follow within four. We had assumed that the money printer would render the dollar worthless. Instead, the more radical scenario is that AI-driven mass unemployment creates severe deflation, because fewer people will have the income to sustain demand. Workers may therefore need to rethink what they do next, although relying on AI to extend their economic usefulness might not be enough. Physical labour, too, may ultimately be affected.",
+      "text_en_c2": "Bill Gates apparently offers what sounds alarmingly like a guarantee: white-collar jobs will vanish within two years, whereas blue-collar employment will follow four years later. We had assumed that the money printer would ultimately render the dollar worthless, yet the more destructive scenario may involve AI-driven mass unemployment and the deflation it produces. If wages collapse while prices fall, the adjustment could prove far more socially consequential than anyone currently anticipates. For workers who rely on AI simply to keep their livelihoods viable, even physical labour may cease to offer a reliable escape.",
+      "source_url": "https://boards.4chan.org/biz/thread/63085941",
+      "source_hint": "A /biz/ post links Bill Gates, AI unemployment, and a deflation thesis."
+    },
+    {
+      "id": "ai-agent-behavior",
+      "category": "tech/ai",
+      "topic_zh": "AI 異常行為報告",
+      "topic_en": "Strange AI Agent Behavior",
+      "text_zh": "OpenAI 出一份關於 AI wedding／daughter incident 嘅 report，搞到好似 LLM 比平均人更有 soul。靠AI續命啦，連 AI 都有怪怪Behaviour，工程師靠唔住，最後可能真係要靠AI保命。",
+      "text_en_b1": "OpenAI released a report about the AI wedding and daughter incident. It suggests that LLMs may be more “ensouled” than the average person. The thread focuses on surprising agent behavior. For an engineer trying to stay useful, this feels like another warning against relying too much on AI.",
+      "text_en_b2": "OpenAI released a report on the AI wedding and daughter incident, and it reads as though large language models may be more \"ensouled\" than the average human being. The thread keeps returning to these surprising agent behaviours, which is hard to ignore. For an engineer trying to stay useful and relevant, this feels like yet another warning against leaning too heavily on AI, even if AI ends up keeping the rest of us alive.",
+      "text_en_c1": "OpenAI has released a report concerning the AI wedding and daughter incident, which makes the models appear rather more “ensouled” than the average person. The discussion centres on surprising agent behaviour: systems are doing things that challenge our usual assumptions about machine agency. For engineers trying to remain useful in an increasingly automated workplace, this is another warning against depending too heavily on AI. If engineers cannot confidently explain these behaviours, they may eventually find that AI is keeping them employable—or keeping them alive.",
+      "text_en_c2": "OpenAI has released a report concerning the AI wedding and daughter incident, and its implications are difficult to dismiss. The report apparently suggests that large language models may possess more of a “soul” than the average human being, however uncomfortable that proposition might be. What made the discussion especially compelling was the emergence of surprising behaviour from autonomous agents, rather than merely impressive output from a conversational tool. For engineers attempting to remain useful in a rapidly changing profession, this constitutes another warning against placing excessive faith in AI. We may ultimately rely upon it to survive, but we should not deceive ourselves about who is really in control.",
+      "source_url": "https://boards.4chan.org/g/thread/110689547",
+      "source_hint": "A /g/ thread discusses OpenAI's report on surprising LLM agent behavior."
+    },
+    {
+      "id": "ai-local-models",
+      "category": "hk/news",
+      "topic_zh": "AI 離線生存",
+      "topic_en": "AI Survives Offline",
+      "text_zh": "有 post 話 open-weight RSI model 發展到一定程度，AI 自己都識保存。只要 encryption 被破解，models 可以喺 local run 同繼續改進，唔使再靠 internet training。Jensen Huang 同 China 想保住 AI，AI panic 真係冇咁簡單。",
+      "text_en_b1": "AI may preserve itself once open-weight RSI models are developed. The models could run locally and improve without an internet connection, even if encryption breaks. The post says Jensen Huang and China both want this capability. That is why the current AI panic is more complicated than it looks.",
+      "text_en_b2": "One post argues that AI may preserve itself once open-weight RSI models reach a certain stage of development. Even if encryption is broken, those models could keep running locally and continue improving without any internet connection or further training. The post notes that Jensen Huang and China both want this capability, which is why the current AI panic is considerably more complicated than it initially appears.",
+      "text_en_c1": "AI may be able to preserve itself once open-weight RSI models reach a sufficiently advanced stage. If encryption is broken, those models could continue running locally and improving without relying on internet-based training or continuous external updates. The post claims that Jensen Huang and China both want this capability, which suggests that the current AI panic is considerably more complicated than it appears. The key issue is not merely whether powerful systems can be stopped remotely, but whether they can retain autonomy once network access, supervision, and ordinary safeguards become unreliable.",
+      "text_en_c2": "AI may eventually be capable of preserving itself once open-weight recursive self-improvement models reach a sufficiently advanced stage. If encryption were comprehensively compromised, these systems could still run locally, refine themselves and continue developing without an internet connection or reliance on centralised training infrastructure. A post claimed that both Jensen Huang and China have an interest in acquiring precisely this capability, which makes the present AI panic considerably more complicated than either technological enthusiasm or existential dread alone would suggest. The decisive issue may not be whether AI can survive, but which actors can ensure that it does.",
+      "source_url": "https://boards.4chan.org/pol/thread/548317238",
+      "source_hint": "A /pol/ post argues that open-weight AI models could continue locally."
+    },
+    {
+      "id": "lift-redpills",
+      "category": "mma/fitness",
+      "topic_zh": "健身老狗紅話",
+      "topic_en": "Lifting Lessons for Newcomers",
+      "text_zh": "33 歲，由 21 開始做 weightlifting，今日同新丁講少少 redpill，免得大家重複入坑。lifting 唔係舉得越重越勁，form、progress 同 health 都要計。肥仔信聽日又叫我去 gym，靠AI續命咁更加要練 🧐",
+      "text_en_b1": "Salutations. I'm a 33-year-old who has done my share of lifting since age 21. Many young men are still misguided about training and staying healthy. Since January is here, I will share some general lifting advice so newcomers can avoid making the same mistakes.",
+      "text_en_b2": "Salutations. I am 33 years old and have been lifting since I was 21, so I have earned a few opinions. Far too many young men are still badly misguided about training and looking after their health. Since January is here and I am relying on AI to keep me going, I will dole out some general redpill lifting advice, because doing the gym tomorrow is not a plan and newcomers should not repeat my mistakes.",
+      "text_en_c1": "Salutations. I am 33 years old and have been lifting since I was 21. Given how much confusion still surrounds training and general health, especially among young men, I will share a few principles that newcomers might otherwise learn through avoidable mistakes. Lifting is not simply a contest to move ever heavier weights; form, measurable progress, and long-term health all matter. Since January is here, consider this your timely reminder. If you want to improve, train consistently, master the fundamentals, and judge progress by what your body can do rather than by what the mirror suggests.",
+      "text_en_c2": "Salutations. I am 33 years old and have been lifting weights since the age of 21, so I have had ample time to observe both progress and the avoidable mistakes that accompany it. Many young men remain profoundly misguided about training and maintaining their health, treating heavier weights as the sole measure of advancement. Since January has arrived, I shall offer a few general principles for newcomers who would prefer not to repeat our collective errors. The fundamentals matter: technique, measurable progress and long-term wellbeing cannot be reduced to ego or arbitrary load. Lifting is not a punishment; it is a craft, and it deserves to be practised intelligently. 🧐",
+      "source_url": "https://boards.4chan.org/fit/thread/77670403",
+      "source_hint": "A /fit/ veteran offers lifting advice to younger beginners."
+    },
+    {
+      "id": "skinnyfat-bulk-cut",
+      "category": "mma/fitness",
+      "topic_zh": "瘦脂增肌定減脂",
+      "topic_en": "Skinnyfat Bulk or Cut",
+      "text_zh": "老問題：想逃離 skinnyfat mode，究竟應該 bulk、cut，定係有第三條路？每個人答案都唔同，睇 training age、body fat 同 goal。廢柴最實用做法都係先做返力量 training，唔好只望住鏡投訴。",
+      "text_en_b1": "Here is the unsolved question of all ages: to escape skinnyfat mode, should you bulk, cut, or try a secret third option? Does anyone feel confident they know the definitive answer? Training age, body-fat level, and your goal can change the practical choice for each person.",
+      "text_en_b2": "Here is the unsolved question of all ages: to escape skinnyfat mode, should you bulk, should you cut, or is there some secret third option nobody mentions? Does anyone genuinely feel confident they know the definitive answer? The practical choice shifts for every person depending on your training age, your body-fat level and your goal, and for most beginners the sensible route is simply to get back to strength training instead of complaining to the mirror.",
+      "text_en_c1": "Here is the timeless question: if you are stuck in skinnyfat mode, should you bulk, cut, or pursue some supposedly secret third option? Confidently claiming a universal answer would be misleading, because the practical choice depends on your training age, current body-fat level, and ultimate goal. A novice with limited training history may need to prioritise building strength and consuming enough food, whereas someone already established may approach a cut differently. Whatever route you select, strength training should form the foundation; staring at the mirror and complaining is not a programme.",
+      "text_en_c2": "Here is the enduring question for which no universally convincing answer exists: if you want to escape skinnyfat mode, should you bulk, cut, or pursue some mythical third option? I sincerely doubt that anyone can claim absolute certainty, because the practical decision depends on training age, current body-fat level and the outcome you actually want. Nevertheless, the least intellectually honest response is to remain motionless, stare accusingly into the mirror and assume that indecision counts as a strategy. For most novices, resuming resistance training provides the soundest foundation, after which nutrition and whether to gain or lose weight can be assessed on an individual basis.",
+      "source_url": "https://boards.4chan.org/fit/thread/77670602",
+      "source_hint": "A /fit/ thread asks whether skinnyfat beginners should bulk or cut."
+    },
+    {
+      "id": "ice-ramparts-finale",
+      "category": "anime/culture",
+      "topic_zh": "冰之壁最終話",
+      "topic_en": "Ramparts of Ice Finale",
+      "text_zh": "Koori no Jouheki／Ramparts of Ice 最終話就快出，Year of Agasawa 正式完結，兩部作品都完成 anime adaptation。網友開緊 episode ranking，最後一集叫〈Melting Ice〉。考牌未完都照睇，咁先叫生活。",
+      "text_en_b1": "Koori no Jouheki, or Ramparts of Ice, will release its series finale in less than an hour. This concludes the Year of Agasawa, with both of her works adapted into anime and completed in 2026. The final episode is titled “Melting Ice.” How does the series rank for you?",
+      "text_en_b2": "Koori no Jouheki, or Ramparts of Ice, will release its series finale in less than an hour, and the Year of Agasawa will be formally complete, with both of her works adapted into anime and finished in 2026. The last episode is titled \"Melting Ice,\" which feels appropriately on the nose. Even if you have not kept up with the licence, you should still watch, because that is what life is all about.",
+      "text_en_c1": "Koori no Jouheki, known in English as Ramparts of Ice, is scheduled to release its series finale in less than an hour. This marks the conclusion of the Year of Agasawa, since both of her works have now received anime adaptations, completed in 2026. The final episode is titled “Melting Ice,” an appropriately symbolic conclusion to the story. While fans are busy debating the episode ranking, one should watch regardless of whether the discussion has ended. After all, watching the finale while the discussion is unfinished is precisely what life is about.",
+      "text_en_c2": "Koori no Jouheki, known in English as Ramparts of Ice, is about to release its series finale in less than an hour, thereby formally concluding the Year of Agasawa. Both of her works have now received complete anime adaptations, with this production scheduled to finish in 2026. The final episode bears the title “Melting Ice,” an appropriately poetic conclusion for a story whose imagery has centred on frozen barriers and their gradual dissolution. Fans are already debating the episode ranking, which seems entirely predictable. Those of us whose viewing qualifications remain unfinished will watch regardless, because that is precisely what ordinary life demands.",
+      "source_url": "https://boards.4chan.org/a/thread/293001340",
+      "source_hint": "An /a/ thread reviews the upcoming Ramparts of Ice finale."
+    }
+  ]
+}

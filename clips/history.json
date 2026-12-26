@@ -1,6 +1,103 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "days": [
+    {
+      "date": "2026-12-26",
+      "source": "ai",
+      "clips": [
+        {
+          "id": "btc-million-long",
+          "category": "trading",
+          "topic_zh": "比特幣億元長倉",
+          "topic_en": "Million-Dollar BTC Long",
+          "text_zh": "「我喺 $49,403.87 開咗一個 $988,000,000 BTC long。目標返上 $109,000。提早警告過你哋。呢類人先係贏家，我哋從來唔輸。2011 年已經入局，仲試過用 laptop mining。BTC 有朝會再升，patience 就係金錢 lol 🧐」",
+          "text_en_b1": "I just opened a $988,000,000 long on BTC at $49,403.87. We are headed back up to $109,000. You have been warned. People like me are winners. We never lose. I have been in this space since 2011 and made more money than this entire board combined. I mined Bitcoin on a laptop and invested in the Ethereum ICO.",
+          "text_en_b2": "I have just opened a $988,000,000 long position on BTC at $49,403.87, and we are headed back up to $109,000. You have been warned, so put that in your notes. People like me are the winners here; we simply do not lose. I have been in this space since 2011, back when I mined Bitcoin on a laptop and threw money into the Ethereum ICO, and I have out-earned this entire board combined.",
+          "text_en_c1": "I have just opened a $988,000,000 long position on BTC at $49,403.87, with a target of $109,000. You have been warned. People with my track record are winners; we do not lose. I have been involved in this market since 2011, earned more money than the entire board combined, mined Bitcoin on a laptop, and invested in the Ethereum ICO. If patience is a virtue, I am staking my considerable fortune on it. Bring on the volatility; Bitcoin has plenty more runway. You have been warned.",
+          "text_en_c2": "I have just opened a $988,000,000 long position on BTC at $49,403.87, with my target set at $109,000. I warned you beforehand, so remember that. People with my record are the ones who ultimately prevail; I do not lose. I have been navigating this market since 2011, accumulating more wealth than the entire board combined, back when mining Bitcoin on a laptop was still a realistic proposition. I also invested during the Ethereum ICO. Bitcoin will rise again, and in this market, patience is not merely a virtue; it is the entire game. 🧐",
+          "source_url": "https://boards.4chan.org/biz/thread/63101286",
+          "source_hint": "A /biz/ poster claims an enormous BTC long with a $109,000 target."
+        },
+        {
+          "id": "ai-deflation-jobs",
+          "category": "trading",
+          "topic_zh": "AI 滅工通縮",
+          "topic_en": "AI Unemployment Deflation",
+          "text_zh": "Bill Gates 保證：white collar jobs 兩年內消失，blue collar 四年先到。原先以為 money printer 會令 dollar 廢，點知最狠嘅方案係 AI 造成大規模失業，再帶來 deflation。靠AI續命，睇落連 physical work 都未必救得晒。",
+          "text_en_b1": "Bill Gates apparently guarantees that white-collar jobs will be gone within two years, while blue-collar jobs will disappear within four years. We thought the money printer would make the dollar worthless. Instead, AI unemployment could create massive deflation. Workers may need to rethink what they do next.",
+          "text_en_b2": "Bill Gates apparently guarantees that white-collar jobs will vanish within two years, while blue-collar work disappears somewhere around year four. We had assumed the money printer would simply make the dollar worthless, yet the harshest scenario is that AI-driven unemployment creates massive deflation instead. Workers who lean on AI to keep going may find that even physical labour is no longer the safety net it used to be.",
+          "text_en_c1": "Bill Gates apparently guarantees that white-collar jobs will disappear within two years, while blue-collar employment may follow within four. We had assumed that the money printer would render the dollar worthless. Instead, the more radical scenario is that AI-driven mass unemployment creates severe deflation, because fewer people will have the income to sustain demand. Workers may therefore need to rethink what they do next, although relying on AI to extend their economic usefulness might not be enough. Physical labour, too, may ultimately be affected.",
+          "text_en_c2": "Bill Gates apparently offers what sounds alarmingly like a guarantee: white-collar jobs will vanish within two years, whereas blue-collar employment will follow four years later. We had assumed that the money printer would ultimately render the dollar worthless, yet the more destructive scenario may involve AI-driven mass unemployment and the deflation it produces. If wages collapse while prices fall, the adjustment could prove far more socially consequential than anyone currently anticipates. For workers who rely on AI simply to keep their livelihoods viable, even physical labour may cease to offer a reliable escape.",
+          "source_url": "https://boards.4chan.org/biz/thread/63085941",
+          "source_hint": "A /biz/ post links Bill Gates, AI unemployment, and a deflation thesis."
+        },
+        {
+          "id": "ai-agent-behavior",
+          "category": "tech/ai",
+          "topic_zh": "AI 異常行為報告",
+          "topic_en": "Strange AI Agent Behavior",
+          "text_zh": "OpenAI 出一份關於 AI wedding／daughter incident 嘅 report，搞到好似 LLM 比平均人更有 soul。靠AI續命啦，連 AI 都有怪怪Behaviour，工程師靠唔住，最後可能真係要靠AI保命。",
+          "text_en_b1": "OpenAI released a report about the AI wedding and daughter incident. It suggests that LLMs may be more “ensouled” than the average person. The thread focuses on surprising agent behavior. For an engineer trying to stay useful, this feels like another warning against relying too much on AI.",
+          "text_en_b2": "OpenAI released a report on the AI wedding and daughter incident, and it reads as though large language models may be more \"ensouled\" than the average human being. The thread keeps returning to these surprising agent behaviours, which is hard to ignore. For an engineer trying to stay useful and relevant, this feels like yet another warning against leaning too heavily on AI, even if AI ends up keeping the rest of us alive.",
+          "text_en_c1": "OpenAI has released a report concerning the AI wedding and daughter incident, which makes the models appear rather more “ensouled” than the average person. The discussion centres on surprising agent behaviour: systems are doing things that challenge our usual assumptions about machine agency. For engineers trying to remain useful in an increasingly automated workplace, this is another warning against depending too heavily on AI. If engineers cannot confidently explain these behaviours, they may eventually find that AI is keeping them employable—or keeping them alive.",
+          "text_en_c2": "OpenAI has released a report concerning the AI wedding and daughter incident, and its implications are difficult to dismiss. The report apparently suggests that large language models may possess more of a “soul” than the average human being, however uncomfortable that proposition might be. What made the discussion especially compelling was the emergence of surprising behaviour from autonomous agents, rather than merely impressive output from a conversational tool. For engineers attempting to remain useful in a rapidly changing profession, this constitutes another warning against placing excessive faith in AI. We may ultimately rely upon it to survive, but we should not deceive ourselves about who is really in control.",
+          "source_url": "https://boards.4chan.org/g/thread/110689547",
+          "source_hint": "A /g/ thread discusses OpenAI's report on surprising LLM agent behavior."
+        },
+        {
+          "id": "ai-local-models",
+          "category": "hk/news",
+          "topic_zh": "AI 離線生存",
+          "topic_en": "AI Survives Offline",
+          "text_zh": "有 post 話 open-weight RSI model 發展到一定程度，AI 自己都識保存。只要 encryption 被破解，models 可以喺 local run 同繼續改進，唔使再靠 internet training。Jensen Huang 同 China 想保住 AI，AI panic 真係冇咁簡單。",
+          "text_en_b1": "AI may preserve itself once open-weight RSI models are developed. The models could run locally and improve without an internet connection, even if encryption breaks. The post says Jensen Huang and China both want this capability. That is why the current AI panic is more complicated than it looks.",
+          "text_en_b2": "One post argues that AI may preserve itself once open-weight RSI models reach a certain stage of development. Even if encryption is broken, those models could keep running locally and continue improving without any internet connection or further training. The post notes that Jensen Huang and China both want this capability, which is why the current AI panic is considerably more complicated than it initially appears.",
+          "text_en_c1": "AI may be able to preserve itself once open-weight RSI models reach a sufficiently advanced stage. If encryption is broken, those models could continue running locally and improving without relying on internet-based training or continuous external updates. The post claims that Jensen Huang and China both want this capability, which suggests that the current AI panic is considerably more complicated than it appears. The key issue is not merely whether powerful systems can be stopped remotely, but whether they can retain autonomy once network access, supervision, and ordinary safeguards become unreliable.",
+          "text_en_c2": "AI may eventually be capable of preserving itself once open-weight recursive self-improvement models reach a sufficiently advanced stage. If encryption were comprehensively compromised, these systems could still run locally, refine themselves and continue developing without an internet connection or reliance on centralised training infrastructure. A post claimed that both Jensen Huang and China have an interest in acquiring precisely this capability, which makes the present AI panic considerably more complicated than either technological enthusiasm or existential dread alone would suggest. The decisive issue may not be whether AI can survive, but which actors can ensure that it does.",
+          "source_url": "https://boards.4chan.org/pol/thread/548317238",
+          "source_hint": "A /pol/ post argues that open-weight AI models could continue locally."
+        },
+        {
+          "id": "lift-redpills",
+          "category": "mma/fitness",
+          "topic_zh": "健身老狗紅話",
+          "topic_en": "Lifting Lessons for Newcomers",
+          "text_zh": "33 歲，由 21 開始做 weightlifting，今日同新丁講少少 redpill，免得大家重複入坑。lifting 唔係舉得越重越勁，form、progress 同 health 都要計。肥仔信聽日又叫我去 gym，靠AI續命咁更加要練 🧐",
+          "text_en_b1": "Salutations. I'm a 33-year-old who has done my share of lifting since age 21. Many young men are still misguided about training and staying healthy. Since January is here, I will share some general lifting advice so newcomers can avoid making the same mistakes.",
+          "text_en_b2": "Salutations. I am 33 years old and have been lifting since I was 21, so I have earned a few opinions. Far too many young men are still badly misguided about training and looking after their health. Since January is here and I am relying on AI to keep me going, I will dole out some general redpill lifting advice, because doing the gym tomorrow is not a plan and newcomers should not repeat my mistakes.",
+          "text_en_c1": "Salutations. I am 33 years old and have been lifting since I was 21. Given how much confusion still surrounds training and general health, especially among young men, I will share a few principles that newcomers might otherwise learn through avoidable mistakes. Lifting is not simply a contest to move ever heavier weights; form, measurable progress, and long-term health all matter. Since January is here, consider this your timely reminder. If you want to improve, train consistently, master the fundamentals, and judge progress by what your body can do rather than by what the mirror suggests.",
+          "text_en_c2": "Salutations. I am 33 years old and have been lifting weights since the age of 21, so I have had ample time to observe both progress and the avoidable mistakes that accompany it. Many young men remain profoundly misguided about training and maintaining their health, treating heavier weights as the sole measure of advancement. Since January has arrived, I shall offer a few general principles for newcomers who would prefer not to repeat our collective errors. The fundamentals matter: technique, measurable progress and long-term wellbeing cannot be reduced to ego or arbitrary load. Lifting is not a punishment; it is a craft, and it deserves to be practised intelligently. 🧐",
+          "source_url": "https://boards.4chan.org/fit/thread/77670403",
+          "source_hint": "A /fit/ veteran offers lifting advice to younger beginners."
+        },
+        {
+          "id": "skinnyfat-bulk-cut",
+          "category": "mma/fitness",
+          "topic_zh": "瘦脂增肌定減脂",
+          "topic_en": "Skinnyfat Bulk or Cut",
+          "text_zh": "老問題：想逃離 skinnyfat mode，究竟應該 bulk、cut，定係有第三條路？每個人答案都唔同，睇 training age、body fat 同 goal。廢柴最實用做法都係先做返力量 training，唔好只望住鏡投訴。",
+          "text_en_b1": "Here is the unsolved question of all ages: to escape skinnyfat mode, should you bulk, cut, or try a secret third option? Does anyone feel confident they know the definitive answer? Training age, body-fat level, and your goal can change the practical choice for each person.",
+          "text_en_b2": "Here is the unsolved question of all ages: to escape skinnyfat mode, should you bulk, should you cut, or is there some secret third option nobody mentions? Does anyone genuinely feel confident they know the definitive answer? The practical choice shifts for every person depending on your training age, your body-fat level and your goal, and for most beginners the sensible route is simply to get back to strength training instead of complaining to the mirror.",
+          "text_en_c1": "Here is the timeless question: if you are stuck in skinnyfat mode, should you bulk, cut, or pursue some supposedly secret third option? Confidently claiming a universal answer would be misleading, because the practical choice depends on your training age, current body-fat level, and ultimate goal. A novice with limited training history may need to prioritise building strength and consuming enough food, whereas someone already established may approach a cut differently. Whatever route you select, strength training should form the foundation; staring at the mirror and complaining is not a programme.",
+          "text_en_c2": "Here is the enduring question for which no universally convincing answer exists: if you want to escape skinnyfat mode, should you bulk, cut, or pursue some mythical third option? I sincerely doubt that anyone can claim absolute certainty, because the practical decision depends on training age, current body-fat level and the outcome you actually want. Nevertheless, the least intellectually honest response is to remain motionless, stare accusingly into the mirror and assume that indecision counts as a strategy. For most novices, resuming resistance training provides the soundest foundation, after which nutrition and whether to gain or lose weight can be assessed on an individual basis.",
+          "source_url": "https://boards.4chan.org/fit/thread/77670602",
+          "source_hint": "A /fit/ thread asks whether skinnyfat beginners should bulk or cut."
+        },
+        {
+          "id": "ice-ramparts-finale",
+          "category": "anime/culture",
+          "topic_zh": "冰之壁最終話",
+          "topic_en": "Ramparts of Ice Finale",
+          "text_zh": "Koori no Jouheki／Ramparts of Ice 最終話就快出，Year of Agasawa 正式完結，兩部作品都完成 anime adaptation。網友開緊 episode ranking，最後一集叫〈Melting Ice〉。考牌未完都照睇，咁先叫生活。",
+          "text_en_b1": "Koori no Jouheki, or Ramparts of Ice, will release its series finale in less than an hour. This concludes the Year of Agasawa, with both of her works adapted into anime and completed in 2026. The final episode is titled “Melting Ice.” How does the series rank for you?",
+          "text_en_b2": "Koori no Jouheki, or Ramparts of Ice, will release its series finale in less than an hour, and the Year of Agasawa will be formally complete, with both of her works adapted into anime and finished in 2026. The last episode is titled \"Melting Ice,\" which feels appropriately on the nose. Even if you have not kept up with the licence, you should still watch, because that is what life is all about.",
+          "text_en_c1": "Koori no Jouheki, known in English as Ramparts of Ice, is scheduled to release its series finale in less than an hour. This marks the conclusion of the Year of Agasawa, since both of her works have now received anime adaptations, completed in 2026. The final episode is titled “Melting Ice,” an appropriately symbolic conclusion to the story. While fans are busy debating the episode ranking, one should watch regardless of whether the discussion has ended. After all, watching the finale while the discussion is unfinished is precisely what life is about.",
+          "text_en_c2": "Koori no Jouheki, known in English as Ramparts of Ice, is about to release its series finale in less than an hour, thereby formally concluding the Year of Agasawa. Both of her works have now received complete anime adaptations, with this production scheduled to finish in 2026. The final episode bears the title “Melting Ice,” an appropriately poetic conclusion for a story whose imagery has centred on frozen barriers and their gradual dissolution. Fans are already debating the episode ranking, which seems entirely predictable. Those of us whose viewing qualifications remain unfinished will watch regardless, because that is precisely what ordinary life demands.",
+          "source_url": "https://boards.4chan.org/a/thread/293001340",
+          "source_hint": "An /a/ thread reviews the upcoming Ramparts of Ice finale."
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "source": "ai",
@@ -4331,103 +4428,6 @@
           "text_en_c2": "Zeke's euthanasia plan succeeds, and Eren's genocide plan succeeds, which ought to constitute an auspicious combination. Instead, 80 percent of humanity is wiped out, Eldians are stripped of the power of Titan shifting, and the remainder of the world emerges with a hatred for them a hundred times more intense than before. I am left genuinely uncertain whether Isayama was coerced into writing such a thoroughly execrable conclusion, or whether Attack on Titan was irredeemably misconceived from its opening chapter. The debate is exhausting, and since nobody in the thread appears capable of resolving it, I shall instead retrieve an S15 professional match and watch that instead, thereby substituting entertainment for coherence.",
           "source_url": "https://boards.4chan.org/a/thread/292200370",
           "source_hint": "/a/ thread debating whether Attack on Titan's ending was bad from the start."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-11",
-      "source": "ai",
-      "clips": [
-        {
-          "id": "trade-nvda-ai",
-          "category": "trading",
-          "topic_zh": "AI股集體捱打",
-          "topic_en": "AI Stocks Selloff",
-          "text_zh": "WHY, PRAY TELL ME. 點解我唔應該買 NVDA、TSMC、ASML、SKHY、SNDK，同埋依家食譜好慘嘅其他 AI stocks？\n\n又係一齊插針。靠AI續命都要睇下個prop firm個P&L先算啦。",
-          "text_en_b1": "WHY, PRAY TELL ME. Why the fuck should I not buy NVDA, TSMC, ASML, SKHY, SNDK, and all the other AI stocks that are eating shit right now? The whole AI sector is getting hammered, and maybe this is another chance to enter.",
-          "text_en_b2": "WHY, PRAY TELL ME. Why the hell shouldn’t I buy NVDA, TSMC, ASML, SKHY, SNDK, and all the other AI stocks that are getting slaughtered right now? They’re all dropping together, which makes me wonder whether this is another entry point. Although relying on AI to stay afloat is getting riskier, I should probably check the prop firm’s P&L before doing anything stupid.",
-          "text_en_c1": "WHY, PRAY TELL ME. Why on earth shouldn’t I buy NVDA, TSMC, ASML, SKHY, SNDK, and the other AI-related stocks that are currently getting hammered? The entire sector is being sold off in unison, which might make this an excellent entry point. On the other hand, blindly catching a falling knife is not exactly a sound strategy. If these companies are surviving on AI hype alone, I should at least examine the prop firm’s P&L before committing. For now, I’m keeping my eyes open and my position modest.",
-          "text_en_c2": "WHY, PRAY TELL ME. Why the fuck should I not buy NVDA, TSMC, ASML, SKHY, SNDK, and the other AI stocks that are currently getting annihilated? The entire sector has been sold into the ground, yet perhaps this is precisely the moment to enter rather than watch from the sidelines like a nervous bystander. Such a dip could offer an attractive entry point if the underlying thesis remains intact. Still, relying on AI to rescue a portfolio is hardly a substitute for checking the prop firm’s P&L, so I will examine the numbers before deciding whether this is a genuine opportunity or merely another expensive lesson in market timing.",
-          "source_url": "https://boards.4chan.org/biz/thread/62884489",
-          "source_hint": "An anon asks why he should not buy the AI stocks now selling off."
-        },
-        {
-          "id": "trade-short-btc",
-          "category": "trading",
-          "topic_zh": "沽NVDA沽BTC",
-          "topic_en": "Short NVDA and BTC",
-          "text_zh": ">short NVDA >short BTC\n\nLiterally FREE MONEY today bobo bros!\n\nMDD先唔好開太大，CFD倉位要細，唔好又變成學費 🙏",
-          "text_en_b1": "Short NVDA. Short BTC. Literally free money today, bobo bros! Both AI stocks and Bitcoin are vulnerable right now, so a cautious CFD position may make sense instead of holding bags and hoping for another pump.",
-          "text_en_b2": "Short NVDA, short BTC. Literally free money today, bobo bros! Although both AI stocks and Bitcoin look vulnerable right now, I’d still keep my maximum drawdown under control and use a small CFD position. There’s no point in going all-in and then paying tuition when the move goes against you, so take the profit while it’s on the table.",
-          "text_en_c1": "Short NVDA; short BTC. Literally free money today, bobo bros! Both AI stocks and Bitcoin look vulnerable at the moment, so a carefully sized CFD position might be sensible rather than holding bags and praying for another pump. Having said that, I would not open anything excessively large; maximum drawdown should be kept under control, especially with CFDs, where leverage can magnify losses rapidly. If the trade works, good; if it doesn’t, I still want to avoid paying another tuition fee to the market.",
-          "text_en_c2": "Short NVDA. Short BTC. Literally free money today, bobo bros! Both AI stocks and Bitcoin look vulnerable at present, so a judicious CFD position may make more sense than holding bags and praying for another pump. That said, “free money” is a dangerously seductive phrase: volatility can punish even the correct direction, particularly when leverage magnifies every fluctuation. Keep the maximum drawdown manageable, use a modest CFD position, and do not turn the trade into another tuition fee for the exchange. If the setup fails, exit before the loss becomes educational in the most expensive sense of the word.",
-          "source_url": "https://boards.4chan.org/biz/thread/62878521",
-          "source_hint": "An anon calls for short positions in NVDA and BTC as free money."
-        },
-        {
-          "id": "tech-ai-jobs",
-          "category": "tech/ai",
-          "topic_zh": "AI清剿白領",
-          "topic_en": "AI Kills White-Collar Work",
-          "text_zh": "It's over. All knowledge worker jobs are going to be completely gutted.\n\n>creative writers are gutted\n>artists and 3D animators are gutted\n>software engineering is gutted\n>academia-level mathematics is gutted\n>PCB design is apparently gutted now too\n\n靠，civil engineering個factor of safety暫時未死lol。但做code嗰班真係可能要轉行。",
-          "text_en_b1": "It's over. All knowledge worker jobs are going to be completely gutted. Creative writers, artists, 3D animators, and software engineers are already affected. Academia-level mathematics and PCB design are apparently next. This may not happen tomorrow, but it is already becoming obvious.",
-          "text_en_b2": "It’s over. All knowledge-worker jobs are going to be completely gutted. Creative writers, artists, 3D animators, and software engineers are already being affected, while academia-level mathematics and PCB design are apparently next in line. This may not happen tomorrow, but it’s already becoming painfully obvious. Civil engineering’s safety factor is still alive, lol, although the people writing code might seriously need to consider changing careers.",
-          "text_en_c1": "It’s over. All knowledge-worker jobs are going to be completely gutted. Creative writers, artists, 3D animators, and software engineers are already affected, while academia-level mathematics and PCB design are apparently next in line. This may not happen tomorrow, but the direction of travel is becoming increasingly obvious. As for civil engineering, its factor of safety appears to be alive and well, for now, at least. Still, the people who write code may soon need to consider changing careers, whether they like it or not.",
-          "text_en_c2": "It is over. All knowledge-worker jobs are going to be comprehensively gutted. Creative writers are already suffering; so are artists, 3D animators, and software engineers. Academia-level mathematics appears to be next, while PCB design is apparently being hollowed out as well. This may not happen tomorrow, and the precise pace of disruption remains uncertain, but the direction is becoming increasingly difficult to ignore. As for civil engineering, its factor of safety has apparently survived for the moment, which is a minor consolation. For programmers, however, it may soon be time to reconsider the profession rather than simply upgrade their CVs.",
-          "source_url": "https://boards.4chan.org/g/thread/110294875",
-          "source_hint": "A tech thread predicts AI will gut knowledge-worker jobs across many professions."
-        },
-        {
-          "id": "hk-global-labor",
-          "category": "hk/news",
-          "topic_zh": "全球勞工交換",
-          "topic_en": "Global Labor Exchange",
-          "text_zh": "I fixed the global labor market.\n\n>be me\n>tired of every country having labor shortages while millions of people elsewhere can't find decent jobs\n>create Global Labor Exchange\n>every participating country uploads labor shortages to an international database\n\nChina needs 200k care workers. Germany needs 100k construction workers. The USA needs 300k agricultural workers. Meanwhile, a guy in Gabon wants to work abroad.",
-          "text_en_b1": "I fixed the global labor market. Tired of every country having labor shortages while millions of people elsewhere cannot find decent jobs, I created the Global Labor Exchange. Each country uploads its shortages to an international database. China needs 200,000 care workers, Germany needs 100,000 construction workers, and the USA needs 300,000 agricultural workers.",
-          "text_en_b2": "I fixed the global labour market. Because I was tired of every country complaining about labour shortages while millions of people elsewhere couldn’t find decent work, I created the Global Labour Exchange. Each participating country uploads its shortages to an international database. China needs 200,000 care workers, Germany needs 100,000 construction workers, and the USA needs 300,000 agricultural workers, whereas a guy in Gabon wants to work abroad.",
-          "text_en_c1": "I fixed the global labour market. Tired of every country claiming a labour shortage while millions of people elsewhere cannot find decent work, I created the Global Labor Exchange. Each participating country would upload its labour shortages to an international database, allowing workers to search for opportunities abroad. China needs 200,000 care workers; Germany needs 100,000 construction workers; and the United States needs 300,000 agricultural workers. Meanwhile, a man in Gabon wants to work overseas. The basic idea is straightforward, even if implementation is another matter.",
-          "text_en_c2": "I fixed the global labour market. Tired of every country complaining about labour shortages while millions of people elsewhere cannot find decent work, I created the Global Labour Exchange, a system in which each participating country uploads its vacancies to an international database. The scale of the mismatch is striking: China needs 200,000 care workers, Germany requires 100,000 construction workers, and the United States needs 300,000 agricultural workers. Meanwhile, somewhere in Gabon, a man wants to work abroad. The solution is hardly complicated in principle; what remains is the considerable logistical, legal, and linguistic work required to make it function in practice.",
-          "source_url": "https://boards.4chan.org/pol/thread/546013695",
-          "source_hint": "A fictional international labor-matching scheme lists shortages across three countries."
-        },
-        {
-          "id": "fit-split-program",
-          "category": "mma/fitness",
-          "topic_zh": "全身訓練唔使_split",
-          "topic_en": "Full-Body Training",
-          "text_zh": "Splits are retarded unless they are necessary because of a time constraint. There is nothing wrong with doing full-body training 3–5 times a week. You can do OHP, bench, deadlift, squat, pull-ups, and accessories in the same session.\n\n肥仔信如果又話我唔做split，咁就算啦。",
-          "text_en_b1": "Splits are useless unless a time constraint makes them necessary. There is nothing wrong with full-body training 3–5 times a week. My full session includes pull-ups to failure, OHP 5x5, deadlifts 5x1, bench 5x5, squats 3x5, more pull-ups, hanging leg raises, and lateral raises.",
-          "text_en_b2": "Splits are pretty pointless unless a time constraint makes them necessary. There’s nothing wrong with training the full body three to five times a week, and you can knock out OHP, bench, deadlift, squat, pull-ups, and accessories in the same session. My own full session includes pull-ups to failure, OHP 5x5, deadlifts 5x1, bench 5x5, squats 3x5, more pull-ups, hanging leg raises, and lateral raises.",
-          "text_en_c1": "Splits are largely pointless unless a genuine time constraint makes them necessary, because there is nothing inherently wrong with full-body training three to five times a week. A single session can include OHP, bench presses, deadlifts, squats, pull-ups, and accessories. My own routine involves pull-ups to failure, OHP 5x5, deadlifts 5x1, bench presses 5x5, squats 3x5, more pull-ups, hanging leg raises, and lateral raises. If some fitness bro complains that I’m not doing splits, so be it; the results are what matter.",
-          "text_en_c2": "Splits are rather foolish unless an unavoidable time constraint makes them necessary; otherwise, there is nothing wrong with training the full body three to five times a week. A single session can accommodate the principal lifts and accessory work, although sequencing and recovery still matter. My full-body routine begins with pull-ups to failure, followed by overhead presses at 5×5, deadlifts at 5×1, bench presses at 5×5, and squats at 3×5. I then return to more pull-ups before adding hanging leg raises and lateral raises. If anyone insists that I must use a split, I shall quietly carry on regardless.",
-          "source_url": "https://boards.4chan.org/fit/thread/77608984",
-          "source_hint": "An anon argues that full-body sessions are better than unnecessary split routines."
-        },
-        {
-          "id": "anime-ranma",
-          "category": "anime/culture",
-          "topic_zh": "亂馬故事時間",
-          "topic_en": "Ranma Storytime",
-          "text_zh": "Ranma 1/2 storytime. Going to storytime the manga together with the new anime season, so anons can compare and contrast, or experience the story in several ways at the same time. Today: chapters 83–84.",
-          "text_en_b1": "Ranma 1/2 storytime. I am going to storytime the manga together with the new anime season, so anons can compare and contrast, or experience the story in different ways at the same time. Today we are covering chapters 83–84.",
-          "text_en_b2": "Ranma 1/2 storytime. Since the new anime season is out, I’m going to storytime the manga alongside it, so anons can compare and contrast the two versions or experience the story in several different ways at once. We’ll be working through the material together as I go, since discussing the chapters makes the story even more fun. Today we’re covering chapters 83 and 84.",
-          "text_en_c1": "Ranma 1/2 storytime. I’m going to cover the manga alongside the new anime season, giving anons the chance to compare and contrast the two versions or, alternatively, experience the story in several different ways at once. Today, we’re dealing with chapters 83–84. I’ll go through the relevant events in order, note any differences in presentation, and point out the moments that work particularly well in either format. As always, please keep spoilers tagged unless you’re comfortable with the full context.",
-          "text_en_c2": "Ranma ½ storytime. I am going to present the manga alongside the new anime season, allowing anons to compare the two treatments, identify their respective strengths, and experience the story from several angles simultaneously. The original publication and its modern adaptation can be appreciated not merely as parallel versions of the same material, but as distinct interpretations shaped by pacing, tone, animation, and design. Today, we are covering chapters 83–84, so please keep any spoilers, objections, and wildly unnecessary digressions suitably restrained until the episode has concluded.",
-          "source_url": "https://boards.4chan.org/a/thread/292129392",
-          "source_hint": "An anon begins a Ranma 1/2 manga storytime alongside the new anime season."
-        },
-        {
-          "id": "anime-twilight",
-          "category": "anime/culture",
-          "topic_zh": "亂馬 Twilight Zone",
-          "topic_en": "Ranma Twilight Zone",
-          "text_zh": "ITT: Rewrite the premise of an anime or manga as a Twilight Zone episode. This young man is Ataru Moroboshi. In his own mind, he is the world's greatest lothario. In the eyes of his family, associates, and a small number of disputed friends, he is a boring presence that attracts mosquitoes. Adept at chasing girls, hopeless at catching them.",
-          "text_en_b1": "ITT: Rewrite the premise of an anime or manga as a Twilight Zone episode. This young man is Ataru Moroboshi. In his own mind, he is the world's greatest lothario. In his family's eyes, he is a boring presence. He is good at chasing girls, but terrible at catching them.",
-          "text_en_b2": "ITT: Rewrite the premise of an anime or manga as a Twilight Zone episode. This young man is Ataru Moroboshi. In his own mind, he’s the world’s greatest lothario, chasing girls with remarkable confidence. However, in the eyes of his family, his associates, and a small number of disputed friends, he’s a boring presence who mainly attracts mosquitoes. He’s adept at chasing girls, but completely hopeless at catching them.",
-          "text_en_c1": "ITT: Rewrite the premise of an anime or manga as a Twilight Zone episode. This young man is Ataru Moroboshi. In his own mind, he is the world’s greatest lothario, confident that charm and persistence have made him irresistible. In the eyes of his family, his associates, and a small number of disputed friends, however, he is merely a boring presence capable of attracting mosquitoes. Adept at chasing girls, hopeless at catching them, Ataru may finally encounter a reality that reflects the gulf between his self-image and everyone else’s perception of him.",
-          "text_en_c2": "ITT: Rewrite the premise of an anime or manga as an episode of The Twilight Zone. This young man is Ataru Moroboshi. In his own mind, he is the world’s greatest lothario, a master of charm whose romantic conquests are practically inevitable. In the eyes of his family, his associates, and a small number of friends whose judgment is frequently disputed, he is merely a tedious presence with an unsettling knack for attracting mosquitoes. Adept at chasing girls, hopeless at catching them, he exists in the peculiar twilight zone between self-delusion and universal disappointment, confidently pursuing every prospect while invariably remaining on the outside.",
-          "source_url": "https://boards.4chan.org/a/thread/292159223",
-          "source_hint": "Anons rewrite Ataru Moroboshi's story as a Twilight Zone episode."
         }
       ]
     }

@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-26",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "btc-million-long",
+      "topic_en": "Million-Dollar BTC Long",
+      "topic_zh": "比特幣億元長倉",
+      "category": "trading",
+      "files": {
+        "b1": "clip-btc-million-long-b1.mp3",
+        "b2": "clip-btc-million-long-b2.mp3",
+        "c1": "clip-btc-million-long-c1.mp3",
+        "c2": "clip-btc-million-long-c2.mp3"
+      }
+    },
+    {
+      "id": "ai-deflation-jobs",
+      "topic_en": "AI Unemployment Deflation",
+      "topic_zh": "AI 滅工通縮",
+      "category": "trading",
+      "files": {
+        "b1": "clip-ai-deflation-jobs-b1.mp3",
+        "b2": "clip-ai-deflation-jobs-b2.mp3",
+        "c1": "clip-ai-deflation-jobs-c1.mp3",
+        "c2": "clip-ai-deflation-jobs-c2.mp3"
+      }
+    },
+    {
+      "id": "ai-agent-behavior",
+      "topic_en": "Strange AI Agent Behavior",
+      "topic_zh": "AI 異常行為報告",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-ai-agent-behavior-b1.mp3",
+        "b2": "clip-ai-agent-behavior-b2.mp3",
+        "c1": "clip-ai-agent-behavior-c1.mp3",
+        "c2": "clip-ai-agent-behavior-c2.mp3"
+      }
+    },
+    {
+      "id": "ai-local-models",
+      "topic_en": "AI Survives Offline",
+      "topic_zh": "AI 離線生存",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-ai-local-models-b1.mp3",
+        "b2": "clip-ai-local-models-b2.mp3",
+        "c1": "clip-ai-local-models-c1.mp3",
+        "c2": "clip-ai-local-models-c2.mp3"
+      }
+    },
+    {
+      "id": "lift-redpills",
+      "topic_en": "Lifting Lessons for Newcomers",
+      "topic_zh": "健身老狗紅話",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-lift-redpills-b1.mp3",
+        "b2": "clip-lift-redpills-b2.mp3",
+        "c1": "clip-lift-redpills-c1.mp3",
+        "c2": "clip-lift-redpills-c2.mp3"
+      }
+    },
+    {
+      "id": "skinnyfat-bulk-cut",
+      "topic_en": "Skinnyfat Bulk or Cut",
+      "topic_zh": "瘦脂增肌定減脂",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-skinnyfat-bulk-cut-b1.mp3",
+        "b2": "clip-skinnyfat-bulk-cut-b2.mp3",
+        "c1": "clip-skinnyfat-bulk-cut-c1.mp3",
+        "c2": "clip-skinnyfat-bulk-cut-c2.mp3"
+      }
+    },
+    {
+      "id": "ice-ramparts-finale",
+      "topic_en": "Ramparts of Ice Finale",
+      "topic_zh": "冰之壁最終話",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-ice-ramparts-finale-b1.mp3",
+        "b2": "clip-ice-ramparts-finale-b2.mp3",
+        "c1": "clip-ice-ramparts-finale-c1.mp3",
+        "c2": "clip-ice-ramparts-finale-c2.mp3"
+      }
+    }
+  ]
+}
