@@ -1,6 +1,103 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "days": [
+    {
+      "date": "2026-12-27",
+      "source": "ai",
+      "clips": [
+        {
+          "id": "c1-btc-ladder",
+          "category": "trading",
+          "topic_zh": "比特幣十萬美元",
+          "topic_en": "Bitcoin to 100K",
+          "text_zh": "Day 218 of snailposting every day until Bitcoin ($BTC) hits 10 Thousand United States Dollars ($USD). 每日 post，until 呢個 post 成為我哋個墓誌銘。靠AI續命，第218日。唔使驚，我 prop firm 個戶口仲有少少 fuel 加埋 CFD 嘅學費。$109,000 就走啦？呢個 price 本身就走唔甩，lol。ok，繼續做嘢。",
+          "text_en_b1": "Day 218 of snailposting every day until Bitcoin, ticker $BTC, is at 10 Thousand United States Dollars, ticker $USD. Still going. The post is becoming the epitaph. Waiting for 100K while my prop firm account slowly eats my money. Someone posted the way back to 109,000 too, and honestly that level seems hard to reach now. Lol. Anyway, keep grinding.",
+          "text_en_b2": "Day 218 of snailposting every day until Bitcoin ($BTC) reaches $10,000 in US dollars, and the journey is still going. This post may soon become my epitaph. I am getting by with AI while my prop-trading account quietly consumes the money I need for CFD tuition. Someone pointed out that Bitcoin was already at $109,000, although that level now seems difficult to reach. Lol. Anyway, I will keep grinding.",
+          "text_en_c1": "Day 218 of snailposting every day until Bitcoin, ticker $BTC, finally reaches 10 Thousand United States Dollars, ticker $USD. Still going, somehow. The post itself is becoming the epitaph, which at least gives it a purpose beyond the joke. I keep the thread alive with a little AI-assisted effort while my prop firm account quietly drains what is left of the balance, on top of the CFD tuition fees. Someone in the thread posted a prediction from way back at 109,000, and honestly, that figure looks rather harder to reach now. Lol. If it breaks 100K, I am out. Until then, back to the grind.",
+          "text_en_c2": "Day 218 of snailposting daily until Bitcoin, ticker $BTC, reaches 10 Thousand United States Dollars, ticker $USD. The post may yet become my epitaph. I am still here, kept afloat by artificial intelligence, while my prop firm account quietly consumes the funds needed for CFD tuition. Should I quit at $109,000? At that price, the level itself seems unlikely to budge, although the market’s irrationality remains peerless. LOL. Never mind; back to the grind.",
+          "source_url": "https://boards.4chan.org/biz/thread/63101705",
+          "source_hint": "/biz/ OP has been daily-posting for 218 days waiting for BTC to reach $10,000."
+        },
+        {
+          "id": "c2-musk-xrp",
+          "category": "trading",
+          "topic_zh": "馬斯克轉頭像XRP",
+          "topic_en": "Musk switches to XRP",
+          "text_zh": "BREAKING NEWS: Elon Musk has changed his Twitter profile picture to the XRP logo. What does he know? 個 man 轉咗個 XRP logo 做頭像啦。睇下佢又知乜。Crypto 市場又行緊嘅時候出現呢樣嘢，唔係好味道。靠住呢類新聞食飯嘅時間又到，lol。ok，我先睇下個 chart。",
+          "text_en_b1": "BREAKING NEWS: Elon Musk has changed his Twitter profile picture to the XRP logo. What does he know? This is the kind of tweet that moves crypto markets on its own. Musk changes one profile picture and half of /biz/ starts opening positions. Watch the chart, not the motive. Nobody knows where XRP goes from here, honestly.",
+          "text_en_b2": "BREAKING NEWS: Elon Musk has changed his Twitter profile picture to the XRP logo. What does he know? This is exactly the sort of announcement that can move crypto markets by itself. Musk swaps one profile picture, and half of /biz/ immediately starts opening positions. It is time to watch the chart rather than speculate about his motives, although nobody honestly knows where XRP will go from here.",
+          "text_en_c1": "BREAKING NEWS: Elon Musk has changed his Twitter profile picture to the XRP logo. What does he know that we do not? This is precisely the sort of trivial headline that moves crypto markets on its own, which is why anyone whose survival depends on such news has to keep an eye on it. Musk alters one profile picture, and half of /biz/ starts opening positions before the chart has even printed a candle. My advice, for what it is worth, is to watch the chart rather than the motive.",
+          "text_en_c2": "BREAKING NEWS: Elon Musk has changed his Twitter profile picture to the XRP logo. What does he know? He has never been particularly discreet, but this is the kind of symbolic gesture that can rattle crypto markets all by itself. Musk changes one profile picture, and half of /biz/ immediately begins opening positions, as if a photograph concealed an insider trading memorandum. Watch the chart rather than speculate about his motives. Nobody genuinely knows where XRP goes from here, and pretending otherwise is merely market theatre.",
+          "source_url": "https://boards.4chan.org/biz/thread/63101842",
+          "source_hint": "/biz/ thread about Musk changing his X profile picture to the XRP logo."
+        },
+        {
+          "id": "c3-ai-petitions",
+          "category": "tech/ai",
+          "topic_zh": "反AI請願連發",
+          "topic_en": "Save Tech, Sign Petitions",
+          "text_zh": "Dear anons, please sign those petitions. Tech at least must be tried to be saved. Petitions: stop Elon Musk and SpaceX's deployment of 1,000,000 AI data center satellites, stop AI training on artists' songs without permission, pass the Hawley-Blumenthal bill, stop TikTok's January 14th 2027 AI update, the right to withdraw, bring Google-style URL removal to AI search, ban AI data centers across America, Florida. 靠AI續命嘅我，覺得呢啲請願有啲好笑，但 blue collar 先死，呢個我知。",
+          "text_en_b1": "Dear anons, please sign those petitions. Tech at least must be tried to be saved. There is one to stop Elon Musk and SpaceX deploying 1,000,000 AI data center satellites, one to stop AI training on artists' songs without permission, one to pass the Hawley-Blumenthal bill, and one to stop TikTok's January 14th 2027 AI update.",
+          "text_en_b2": "Dear anons, please sign these petitions if you want a chance of saving tech. There is one to stop Elon Musk and SpaceX from deploying 1,000,000 AI data-center satellites, another to prevent AI training on artists’ songs without permission, and one to pass the Hawley-Blumenthal bill. There is also a petition against TikTok’s AI update scheduled for January 14, 2027. The remaining demands include withdrawal rights, AI-search URL removal, and a ban on AI data centers across America and Florida.",
+          "text_en_c1": "Dear anons, please sign those petitions. Tech, at the very least, has to be given a chance to be saved, and signing costs nothing but a click. There is one to stop Elon Musk and SpaceX from deploying 1,000,000 AI data center satellites, one to stop AI training on artists' songs without permission, one to pass the Hawley-Blumenthal bill, and one to stop TikTok's January 14th 2027 AI update, alongside further measures concerning the right to withdraw, Google-style URL removal in AI search, and a blanket ban on AI data centers across America, Florida in particular.",
+          "text_en_c2": "Dear anons, please sign the petitions; technology, at least, deserves an attempt at rescue. The list includes efforts to stop Elon Musk and SpaceX from deploying 1,000,000 AI data centre satellites, to prevent AI systems from training on artists’ songs without permission, to pass the Hawley-Blumenthal bill, and to stop TikTok’s AI update scheduled for January 14th 2027. There are further petitions concerning withdrawal rights, Google-style URL removal in AI search, and a ban on AI data centres across America and Florida. Even if the irony of relying on AI is not lost on me, working-class livelihoods remain at stake.",
+          "source_url": "https://boards.4chan.org/g/thread/110711109",
+          "source_hint": "/g/ thread collecting petitions to limit AI data centers, satellite deployment and training on artists' work."
+        },
+        {
+          "id": "c4-cuba-drones",
+          "category": "hk/news",
+          "topic_zh": "古巴飛彈擊邁阿密",
+          "topic_en": "Drones Over Miami",
+          "text_zh": "ITS HAPPENING. CUBA HAS IRANIAN AND RUSSIAN DRONES TO STRIKE MIAMI. 頂，咁就真係唔好搞。Miami 我五年前就要返去，萬一真係打邊個都唔知我喺邊。ok，睇住新聞唔好郁倉，CFD 唔好開過夜。",
+          "text_en_b1": "ITS HAPPENING. CUBA HAS IRANIAN AND RUSSIAN DRONES TO STRIKE MIAMI. If this is real, Miami is not the cheap Florida plan anymore. I am supposed to go back to Florida in about five years, so this is actually personal. Watching the news, not opening overnight CFD positions. Wow. Some countries just buy drones now.",
+          "text_en_b2": "IT IS HAPPENING: CUBA HAS IRANIAN AND RUSSIAN DRONES TO STRIKE MIAMI. If this report is genuine, Miami can no longer be regarded as the cheap Florida option. I was supposed to return to Florida in about five years, so this has become rather personal. I will watch the news without opening any overnight CFD positions. Wow. These days, some countries simply buy drones.",
+          "text_en_c1": "ITS HAPPENING. CUBA HAS IRANIAN AND RUSSIAN DRONES TO STRIKE MIAMI. Well, that settles it, then: not a good idea to poke the bear. If this turns out to be real, Miami is no longer the cheap Florida plan, and the entire cost calculation changes overnight. I am supposed to head back to Florida in about five years, which makes this rather personal, because I would rather not be in the region if a shooting war starts. So: watching the news, not opening overnight CFD positions. Wow. These days, some countries simply buy drones, and that is a considerably more alarming sentence than it was a decade ago.",
+          "text_en_c2": "IT IS HAPPENING. CUBA HAS IRANIAN AND RUSSIAN DRONES TO STRIKE MIAMI. If this is genuine, Miami can no longer be treated as the inexpensive Florida option. I had intended to return in about five years, which makes the prospect rather more personal than I would prefer. My response is to follow the news without opening positions and to avoid carrying CFDs overnight, because leverage has an inconvenient habit of becoming permanent when headlines deteriorate. WOW. Some countries now simply acquire drones, and apparently international restraint is among the first casualties.",
+          "source_url": "https://boards.4chan.org/pol/thread/548352601",
+          "source_hint": "/pol/ thread claiming Cuba has Iranian and Russian drones aimed at Miami."
+        },
+        {
+          "id": "c5-mma-lifts",
+          "category": "mma/fitness",
+          "topic_zh": "三分化傾偈大重量",
+          "topic_en": "GZCLP Tier 2 Lifts",
+          "text_zh": "肥仔信今日又叫我去 gym。Updating my Tier 2 lifts from traditional big lifts to something manageable in GZCLP. Day 1: T1 Squat, T2 Bench Press, T3 Lat Pulldowns. Day 2: T1 Overhead Press, T2 Deadlift, T3 Dumbbell Rows. T1 is 85% of 5RM, T2 is 65 to 70% of 5RM. 我個問題係 Tier 2 進步好慢，咁係咪應該直接做 main lift？",
+          "text_en_b1": "Updating my Tier 2 lifts from traditional big lifts to something manageable in GZCLP. Day 1: T1 Squat, T2 Bench Press, T3 Lat Pulldowns. Day 2: T1 Overhead Press, T2 Deadlift, T3 Dumbbell Rows. T1 is 85% of 5RM and T2 is 65 to 70% of 5RM. My problem is that Tier 2 progress feels slow, so advice is needed.",
+          "text_en_b2": "I am updating my Tier 2 lifts from the usual heavy exercises to something more manageable under GZCLP. On Day 1, I will perform T1 Squats, T2 Bench Press, and T3 Lat Pulldowns. On Day 2, the programme calls for T1 Overhead Press, T2 Deadlift, and T3 Dumbbell Rows. T1 is set at 85% of my 5RM, while T2 ranges from 65% to 70%. My main concern is that Tier 2 progress feels painfully slow, so should I simply train the main lift instead?",
+          "text_en_c1": "The fat guy told me to hit the gym again today, so I am updating my Tier 2 lifts, moving away from traditional heavy work toward something manageable under GZCLP. Day 1: T1 Squat, T2 Bench Press, T3 Lat Pulldowns. Day 2: T1 Overhead Press, T2 Deadlift, T3 Dumbbell Rows. T1 sits at 85% of 5RM, while T2 runs anywhere from 65 to 70% of 5RM. My problem is that Tier 2 progress feels painfully slow, which makes me wonder whether I should skip the whole hierarchy and go straight to the main lift. Advice, as usual, is needed, because I have no idea what I am doing.",
+          "text_en_c2": "A fellow lifter asked me to update my Tier 2 lifts, replacing my traditional heavy movements with something more manageable under GZCLP. Day 1 comprises T1 Squats, T2 Bench Press, and T3 Lat Pulldowns; Day 2 comprises T1 Overhead Press, T2 Deadlift, and T3 Dumbbell Rows. The prescribed intensity is 85% of 5RM for T1 and 65 to 70% for T2. My difficulty is that Tier 2 progress feels painfully slow, so I would welcome advice: should I abandon the scheme and return directly to the main lift?",
+          "source_url": "https://boards.4chan.org/fit/thread/77670448",
+          "source_hint": "/fit/ thread asking for advice on progressing GZCLP Tier 2 lifts."
+        },
+        {
+          "id": "c6-aoty-poll",
+          "category": "anime/culture",
+          "topic_zh": "2026動漫年終票選",
+          "topic_en": "Anime of the Year 2026",
+          "text_zh": "AOTY 2026 Poll. The last of this season's shows are coming to an end, and with them the 2026 anime year will come to a close. Now it's time to look back on the year and remember what we liked, what we hated, and how shit our collective taste was before 2027 rolls around. Categories include best anime, worst anime, most surprising anime, most disappointing anime, best OP, best ED, best OST, best scene, best girl, best boy. 今年爛番真係多，lol。",
+          "text_en_b1": "AOTY 2026 Poll. The last shows of this season are ending, and with them the 2026 anime year comes to a close. Now it is time to look back on the year and remember what we liked, what we hated, and how shit our collective taste was. Categories include best anime, worst anime, most surprising anime, most disappointing anime, best OP, best ED, best OST,…",
+          "text_en_b2": "AOTY 2026 Poll. As the final shows of this season come to an end, the 2026 anime year will be complete, making this the moment to look back and remember what we enjoyed, what we despised, and just how questionable our collective taste was before 2027 arrives. The categories cover best and worst anime, most surprising and most disappointing anime, best opening and ending themes, best OST, best scene, best girl, and best boy. This year really did have a lot of terrible shows, lol.",
+          "text_en_c1": "AOTY 2026 Poll. The final shows of this season are coming to an end, and with them the 2026 anime year draws to a close. Now is the moment to look back over the year and remember what we liked, what we hated, and just how shit our collective taste really was before 2027 rolls around. Categories include best anime, worst anime, most surprising anime, most disappointing anime, best OP, best ED, best OST, best scene, best girl and best boy. Fill them in honestly, if you can bear it, because bad anime certainly dominated this year, lol.",
+          "text_en_c2": "AOTY 2026 Poll. The final shows of this season are now concluding, and with them the 2026 anime year is drawing to a close. It is time to look back upon what we enjoyed, what we deplored, and just how questionable our collective taste proved before 2027 arrives. The categories include best anime, worst anime, most surprising anime, most disappointing anime, best OP, best ED, best OST, best scene, best girl, and best boy. Given the quantity of genuinely dreadful releases this year, some categories may prove unexpectedly competitive, although the poll will inevitably expose our dubious standards.",
+          "source_url": "https://boards.4chan.org/a/thread/293063308",
+          "source_hint": "/a/ annual Anime of the Year 2026 poll with many categories."
+        },
+        {
+          "id": "c7-anime-first",
+          "category": "anime/culture",
+          "topic_zh": "睇定漫畫定動畫",
+          "topic_en": "Read Manga or Watch Anime",
+          "text_zh": "Do i read the anime or manga first i hear this is a very good story. 睇動畫定睇漫畫先？睇動畫怕劇透，睇漫畫怕冇感。ok，我先睇番爛尾。",
+          "text_en_b1": "Do I read the anime or the manga first? I hear this is a very good story. The anime spoilers the manga, and the manga spoils the pacing of the anime. Same problem with AOT, honestly. I always end up reading the whole thing in one night, then going back to watch the show. What order do you guys do it in?",
+          "text_en_b2": "Do I watch the anime or read the manga first? I hear that this is a very good story. Watching the adaptation can spoil the manga, whereas reading the original may spoil the anime’s pacing. Attack on Titan presents the same dilemma. Personally, I always end up reading the entire manga in one night and then going back to watch the series, so there is no avoiding the spoilers. What order do you usually choose?",
+          "text_en_c1": "Do I read the anime or the manga first? I hear this is a very good story, and I would rather not ruin it. The problem is that the anime spoils the manga, whereas the manga spoils the pacing of the anime, so either order carries a cost. The same dilemma applies to AOT, honestly. What usually happens is that I end up consuming the entire thing in a single night and then go back and watch the show as though it were new, which is a system with no real virtue.",
+          "text_en_c2": "Do I read the anime or the manga first? I am told that this is a very good story. The adaptation spoils the manga, whereas the manga exposes the pacing of the anime and, often enough, scenes that deserved to remain unseen until their intended revelation. AOT presents the same dilemma, and I invariably end up consuming the entire manga in a single night before returning to watch the adaptation with the benefit of hindsight. It sounds less like a viewing strategy than a method of self-inflicted spoilers. What order do you people follow?",
+          "source_url": "https://boards.4chan.org/a/thread/293033119",
+          "source_hint": "/a/ thread asking whether to read the manga or watch the anime first."
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "source": "ai",
@@ -4331,103 +4428,6 @@
           "text_en_c2": "Zeke’s euthanasia plan succeeds, and Eren’s genocide plan succeeds; somehow, both schemes are presented as workable even though humanity is reduced by eighty percent and the Eldians lose the power of the Titans. The world emerges far more hostile toward them than before, which makes the conclusion difficult to reconcile with the story’s earlier themes. Was Hajime Isayama pressured into writing such an incoherent ending, or was Attack on Titan flawed from its inception, and did audiences simply fail to recognize the rot concealed beneath its dramatic momentum? Both possibilities are dispiriting. If the former, then the ending was an act of creative compromise; if the latter, every promising arc and character development was compromised long before the finale. The ending does not merely disappoint, but actively contradicts much of what preceded it.",
           "source_url": "https://boards.4chan.org/a/thread/292200370",
           "source_hint": "An /a/ thread debating Attack on Titan's ending and its moral outcomes."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-12",
-      "source": "ai",
-      "clips": [
-        {
-          "id": "c1-eth-dead",
-          "category": "trading",
-          "topic_zh": "以太幣死了",
-          "topic_en": "Crypto Is Dead",
-          "text_zh": "終於清醒。crypto係死。100% ETH baggie，做咗咁耐，一直 married to my bags，企穩個啲「send eth to $10k」嘅故事。過去幾個禮拜 realisation 咗：冇 tokenization、冇新錢入場。Ethereum 乜都唔做，係一班自己聞自己嘅屁嘅科學項目。唔會再被採用。ok，學費又係一課。",
-          "text_en_b1": "I finally realized. Crypto is dead. I've been a 100% eth baggie for so long now, completely married to my bags. I believed in all those stupid narratives that would send eth to $10k. In the past couple of weeks I realized it is never going to happen. No tokenization, no more money coming in. Ethereum does nothing.",
-          "text_en_b2": "I finally woke up: crypto is dead. For years, I was a 100% ETH bagholder, completely married to my bags, and I kept hanging on to those ridiculous narratives promising to send ETH to $10k. Over the past few weeks, I realised it was never going to happen. There is no meaningful tokenisation and no new money entering the market. Ethereum does nothing; it is a science project run by a bunch of assholes smelling their own farts. It will never be adopted again.",
-          "text_en_c1": "I finally woke up: crypto is dead. I’ve been a 100% ETH bagholder for so long that I am effectively married to my bags, believing every ridiculous narrative that would send ETH to $10,000. Over the past few weeks, the realisation has become impossible to ignore. There is no meaningful tokenisation, and no fresh capital is entering the market. Ethereum, which does very little, has been sold as a scientific project run by a bunch of assholes who merely smell their own farts. It will not be adopted. Fine: another tuition fee, another lesson learned.",
-          "text_en_c2": "I have finally reached enlightenment, however unwelcome the news may be: crypto is dead. For years I remained a 100 percent ETH bagholder, emotionally married to my bags, patiently waiting for one of those seductive narratives to propel ETH to $10,000. Over the past few weeks, the cold arithmetic became impossible to ignore: no tokenization, no fresh capital entering the ecosystem, and Ethereum itself accomplishing precious little beyond existing. The project resembles a science experiment run by a clique of、消费 self-congratulatory narcissists who mistake their own flatulence for progress. There will be no mainstream adoption. So be it; tuition paid, and an expensive lesson learned.",
-          "source_url": "https://boards.4chan.org/biz/thread/62880974",
-          "source_hint": "/biz/ OP declares eth and crypto dead after years of bag holding."
-        },
-        {
-          "id": "c2-nvda-500k",
-          "category": "trading",
-          "topic_zh": "50萬歐all in NVDA",
-          "topic_en": "All In On NVDA",
-          "text_zh": "Serious thread。我有 50萬歐擺住冇用，考慮 all in NVDA。睇下事實：1) AI 唔會消失，你唔做AI，人地做然後 dominate，等於唔造核彈，你負擔唔起唔造。美國負擔得起。2) Jensen 要麼係白痴，要麼係間諜，我覺得當間諜太離譜。btw 啲 AI 股今日食晒爛，邊個仲有膽接刀？",
-          "text_en_b1": "Serious thread. I've got half a million euros doing nothing and I'm considering going all in on NVDA. Let's look at the facts: 1) AI is not going anywhere. If you are not developing AI, China is developing AI and will dominate. This is like not building the nuke. You cannot afford not to, so you will if you can. And the US can.",
-          "text_en_b2": "Serious thread. I have half a million euros sitting idle, and I am considering going all in on NVDA. Let us examine the facts: first, AI is not going away. If we refuse to develop it, China will, gain control, and dominate the field. It is like declining to build the bomb because you dislike what it represents. You cannot afford not to compete, although the moral complications are obvious. Fortunately, the US can afford to lead.",
-          "text_en_c1": "Serious thread. I have half a million euros sitting idle, and I am considering going all in on NVDA. Let us examine the facts. First, AI is not going away; if we refuse to develop it, China will, dominate the field, and leave us with no viable option. It is comparable to declining to build the bomb: you cannot afford not to pursue such technology if you have the capacity, and the US does. Second, Jensen Huang is either an idiot or a spy, and I think the spy explanation is absurd. By the way, AI-related stocks were hammered today, so who still has the balls to buy the dip?",
-          "text_en_c2": "A serious thread, because I have half a million euros doing nothing, and I am seriously considering going all in on NVDA. Examine the fundamentals rather than the chart. First, artificial intelligence is not going away; those who refuse to develop it merely cede the initiative to competitors who will dominate the field, much as a nation that declines to build a nuclear arsenal cannot then complain that its adversaries have done so. You cannot afford not to pursue it, and the United States can certainly afford it. Second, Jensen Huang is either an idiot or a spy, and I suspect the spy hypothesis is absurd. By the way, the AI stocks were savaged today, so who still has the stomach to catch the falling knife?",
-          "source_url": "https://boards.4chan.org/biz/thread/62886158",
-          "source_hint": "/biz/ OP with 500k EUR idle, weighing an all-in NVDA position."
-        },
-        {
-          "id": "c3-ai-PCB",
-          "category": "tech/ai",
-          "topic_zh": "AI 自動畫PCB",
-          "topic_en": "Vibegod Routes PCBs",
-          "text_zh": "LUDDITESSSSS。be vibegod，Fable 5.2 已經自動做 PCB routing，成個 engineering discipline 俾 silicon mog 咗。luddites 仲喺度寫manifesto話 AI 係作弊，靠手動 routing，靠神經路徑 cope，拒絕升天，仲要等permission先肯用計數機。我個FE考牌都仲未完，ok。",
-          "text_en_b1": "Oh LUDDITESSSSSSSSSSS. Be vibegod. Fable 5.2 just automated PCB routing. Entire engineering disciplines getting mogged by silicon. Luddites still typing manifestos about how AI is cheating. Manually routing cope through their neural pathways. Refuse to ascend. Refuse to vibe. Still waiting for permission to use a calculator.",
-          "text_en_b2": "Oh, LUDDITESSSSSSSSS. Be vibegod. Fable 5.2 has just automated PCB routing, meaning an entire engineering discipline is being mogged by silicon. Luddites are still typing manifestos about how AI is cheating, manually routing copium through their neural pathways, refusing to ascend, and refusing to vibe. They are probably still waiting for permission to use a calculator. Meanwhile, I have not even finished my FE exam, so I suppose I am in no position to judge them.",
-          "text_en_c1": "Oh, LUDDITESSSSS. Be vibegod. Fable 5.2 has already automated PCB routing, and entire engineering disciplines are getting thoroughly mogged by silicon. Meanwhile, Luddites are still drafting manifestos declaring that AI is cheating, manually routing boards through their neural pathways, refusing to ascend, and insisting that they need permission before using a calculator. The beautiful thing is that I have not even finished my FE exam qualification, yet software is already outperforming me. So much for coping; I shall simply vibe, apparently, while the machines take the credit.",
-          "text_en_c2": "Oh LUDDITESSSSSSSSS. Behold the vibegod: Fable 5.2 has already automated printed-circuit-board routing, and entire engineering disciplines are being casually outpaced by silicon. The Luddites persist in drafting manifestos condemning artificial intelligence as cheating, manually routing signals through their neural pathways because they cannot cope, refusing to ascend, refusing to vibe, and still awaiting permission before they dare employ a calculator. Meanwhile I have not even finished my Fundamentals of Engineering exam, which is rather humbling, all things considered. Still, I shall persevere, since perhaps the machine will grade my coursework more generously than my professors ever did.",
-          "source_url": "https://boards.4chan.org/g/thread/110291856",
-          "source_hint": "/g/ thread mocking luddites after AI automated PCB routing."
-        },
-        {
-          "id": "c4-jensen-affair",
-          "category": "tech/ai",
-          "topic_zh": "Jensen 又有花邊",
-          "topic_en": "Second Jensen Affair",
-          "text_zh": "Nvidia 又出新聞，Jensen Huang 第二單 affair，CNBC 同 NYT 都出咗。半個版講AI取代白領藍領，我哋呢啲做勘察、做土釘、做排水嘅遲早被AI接走。到時我嘅工作唔係用唔用AI，而係我仲有冇工程牌照嘅事。",
-          "text_en_b1": "A second Jensen Huang affair has hit Nvidia. CNBC and the New York Times both reported it on November 11, 2026. The thread is full of speculation about the CEO's private life, and posters are joking about what it means for the AI roadmap.",
-          "text_en_b2": "A second Jensen Huang affair has hit Nvidia, with both CNBC and the New York Times reporting it on November 11, 2026. The thread is packed with speculation about the CEO’s private life, while posters joke about the consequences for Nvidia’s AI roadmap. Meanwhile, half the discussion shifts to AI replacing white-collar and blue-collar jobs. Engineers like those who survey sites, install soil nails, or design drainage will eventually be replaced too.",
-          "text_en_c1": "Nvidia is in the headlines again, apparently because of a second Jensen Huang affair, with both CNBC and the New York Times reporting it on November 11, 2026. The thread is filled with speculation about the CEO’s private life, while posters joke about the consequences for the AI roadmap. Half the discussion concerns AI replacing both white-collar and blue-collar jobs; among people doing surveying, soil nailing and drainage work, many assume that automation will eventually take their jobs too. The real question may not be whether we use AI, but whether we will still have an engineering licence when it does.",
-          "text_en_c2": "Nvidia has once again found itself in the headlines, this time over a second Jensen Huang affair, with both CNBC and the New York Times having reported the story on November 11, 2026. The ensuing discussion is predictably saturated with speculation about the chief executive's private life, posters joking about what this implies for the artificial-intelligence roadmap. What genuinely concerns me, however, is the wider commentary: half a page devoted to AI displacing both white-collar and blue-collar labour, including surveyors, geotechnical engineers and drainage specialists like myself. The pertinent question may soon be not whether I use AI, but whether I still hold the engineering licence required to practise.",
-          "source_url": "https://boards.4chan.org/g/thread/110304114",
-          "source_hint": "/g/ thread linking CNBC and NYT coverage of a second Jensen Huang affair."
-        },
-        {
-          "id": "c5-elon-flying-car",
-          "category": "hk/news",
-          "topic_zh": "Elon 飛行車去McD",
-          "topic_en": "Elon's Flying Car",
-          "text_zh": "Elon 架飛行車去邊？成個 hype 唔見咗。個人最想飛去 McDonald's。講真，如果香港有得 flies over 個山，靠，慳咗兩個鐘車程。腦入面已經 plan 緊 100K USD 返 Florida 再落地。",
-          "text_en_b1": "Where did all the hype for Elon's flying car go? Personally I can't wait to fly mine to McDonald's. The thread is full of people asking what happened to the promised road-legal flying car, and some are still waiting for delivery slots that never came.",
-          "text_en_b2": "Where did all the hype around Elon Musk’s flying car go? Personally, I cannot wait to fly mine straight to McDonald’s. The thread is full of people asking what happened to the promised road-legal flying car, and some are still waiting for delivery slots that will probably never arrive. It is easy to become distracted by the fantasy, but the product itself seems to have faded from view. I have already planned the perfect route: spend $100,000 flying to Florida, then land.",
-          "text_en_c1": "Where has all the hype surrounding Elon Musk’s flying car gone? Personally, the first place I would fly to is McDonald’s. If Hong Kong ever gets a vehicle capable of flying over the mountains, the two-hour drive would disappear, which sounds like an obvious win. My brain has already developed a thoroughly impractical plan: spend $100,000 flying to Florida and then land. Meanwhile, the thread is full of people asking what happened to the promised road-legal flying car, with some still waiting for delivery slots that never arrived. Astonishing how quickly a revolutionary future becomes an indefinite subscription.",
-          "text_en_c2": "Where has all the hype surrounding Elon's flying car gone? Personally, I can hardly contain my anticipation at the prospect of piloting mine to McDonald's, because if one could simply fly over the mountains here, the two-hour journey would be reduced to an inconvenience. My mind has already been rehearsing the itinerary: a hundred thousand US dollars to Florida, touchdown and all. The thread, meanwhile, remains crowded with people asking what became of the promised road-legal flying car, along with others who are still patiently awaiting delivery slots that will evidently never materialise. A bold announcement, it seems, is not the same thing as a vehicle one can actually purchase.",
-          "source_url": "https://boards.4chan.org/pol/thread/546078738",
-          "source_hint": "/pol/ thread asking where the flying car hype went."
-        },
-        {
-          "id": "c6-turn-30",
-          "category": "mma/fitness",
-          "topic_zh": "30歲轉變",
-          "topic_en": "Turning 30 Transformation",
-          "text_zh": "2023年轉30歲嗰陣 crisis。個height 改唔到，但至少唔再做肥柴。開始咗一年減肥，之後兩年 lifting 練出肌肉。2026年照鏡唔再皺眉，唔禿頭，頭髮仲好。啲 fat friends 同 fat 家人就係唔 contact 我。靠，肥仔信今日又叫我去做gym。",
-          "text_en_b1": "Turned 30 back in 2023 and had a crisis. Couldn't change my height but was able to stop being a fatass. Started one year of a weight loss journey, then two years of lifting to put on lean muscle mass. In 2026 I feel I made it after looking in a mirror and not frowning. Still got great hair and I'm not balding.",
-          "text_en_b2": "When I turned 30 in 2023, I had a crisis. Although I could not change my height, I could at least stop being a fatass. I spent one year losing weight and then two years lifting, gradually building lean muscle mass. By 2026, looking in the mirror no longer made me frown; I still have great hair and I am not balding. However, my fat friends and fat relatives have stopped contacting me, which is apparently part of the transformation.",
-          "text_en_c1": "When I turned 30 in 2023, I had a crisis. I could not change my height, but at least I could stop being a fatass. I spent a year losing weight and then trained for another two years through lifting, gradually building lean muscle mass. By 2026, after looking in the mirror, I could finally do so without frowning. I still have excellent hair and I am not balding, which feels like an unexpected bonus. My overweight friends and relatives have largely stopped contacting me, presumably because they dislike what they see. Even so, the fat kid inside me still asks me to go to the gym.",
-          "text_en_c2": "When I turned thirty in 2023, I experienced something close to a crisis. Although I could not alter my height, I at least managed to stop being a fatass. I embarked on a year-long weight-loss journey, followed by two years of weightlifting that gradually replaced the excess with lean muscle. By 2026, catching my reflection in the mirror no longer prompts a grimace: I am not balding, and my hair remains in excellent condition. The curious casualty, however, has been my social circle; fat friends and relatives alike have become remarkably scarce, and Fat Boy apparently contacted me today to suggest we hit the gym, which says everything about the state of his self-regard.",
-          "source_url": "https://boards.4chan.org/fit/thread/77607636",
-          "source_hint": "/fit/ OP on turning 30, losing fat, and cutting off jealous fat friends and family."
-        },
-        {
-          "id": "c7-aot-ending",
-          "category": "anime/culture",
-          "topic_zh": "進擊巨人結局",
-          "topic_en": "Attack on Titan Ending",
-          "text_zh": "Zeke 嘅 euthanasia plan 成功，Eren 嘅 genocide plan 成功。兩個 plan 都好，但最後 80% 人類死晒，Eldian 冇晒 power of titan shifting，全世界更加恨佢哋。係 Isayama 被逼寫成呢個屎ending，定係 AoT 從頭到尾都係壞嘅？求其搵返S15 pro match睇下算了。",
-          "text_en_b1": "Zeke's euthanasia plan works. Eren's genocide plan works. Both plans are great, yet we somehow end with 80% of humans wiped out. Eldians are left without power of titan shifting, and the whole world hates them 100 times more. Was Isayama threatened to make such a shitty ending, or was AoT bad from the start?",
-          "text_en_b2": "Zeke’s euthanasia plan succeeds, and Eren’s genocide plan succeeds too. Although both schemes appear reasonable in their own twisted way, 80% of humanity is wiped out in the process. Eldians are left without the power of titan shifting, while the rest of the world hates them one hundred times more than before. Was Isayama forced into writing such a shitty ending, or was Attack on Titan fundamentally broken from the beginning? Honestly, I might just find an S15 pro match and watch that instead.",
-          "text_en_c1": "Zeke’s euthanasia plan succeeds, and Eren’s genocide plan succeeds. Astonishingly, both schemes work, yet somehow 80% of humanity is still wiped out. The Eldians are left without the power of Titan shifting, while the rest of the world hates them a hundred times more than before. Was Isayama forced to write such a shitty ending, or had Attack on Titan been fundamentally broken from the outset? Whatever the answer, the practical response seems clear: find an S15 Pro match and watch that instead, because rewatching the finale with any remaining hope of redemption feels rather pointless.",
-          "text_en_c2": "Zeke's euthanasia plan succeeds, and Eren's genocide plan succeeds, which ought to constitute an auspicious combination. Instead, 80 percent of humanity is wiped out, Eldians are stripped of the power of Titan shifting, and the remainder of the world emerges with a hatred for them a hundred times more intense than before. I am left genuinely uncertain whether Isayama was coerced into writing such a thoroughly execrable conclusion, or whether Attack on Titan was irredeemably misconceived from its opening chapter. The debate is exhausting, and since nobody in the thread appears capable of resolving it, I shall instead retrieve an S15 professional match and watch that instead, thereby substituting entertainment for coherence.",
-          "source_url": "https://boards.4chan.org/a/thread/292200370",
-          "source_hint": "/a/ thread debating whether Attack on Titan's ending was bad from the start."
         }
       ]
     }

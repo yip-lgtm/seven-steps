@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-27",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "c1-btc-ladder",
+      "topic_en": "Bitcoin to 100K",
+      "topic_zh": "比特幣十萬美元",
+      "category": "trading",
+      "files": {
+        "b1": "clip-c1-btc-ladder-b1.mp3",
+        "b2": "clip-c1-btc-ladder-b2.mp3",
+        "c1": "clip-c1-btc-ladder-c1.mp3",
+        "c2": "clip-c1-btc-ladder-c2.mp3"
+      }
+    },
+    {
+      "id": "c2-musk-xrp",
+      "topic_en": "Musk switches to XRP",
+      "topic_zh": "馬斯克轉頭像XRP",
+      "category": "trading",
+      "files": {
+        "b1": "clip-c2-musk-xrp-b1.mp3",
+        "b2": "clip-c2-musk-xrp-b2.mp3",
+        "c1": "clip-c2-musk-xrp-c1.mp3",
+        "c2": "clip-c2-musk-xrp-c2.mp3"
+      }
+    },
+    {
+      "id": "c3-ai-petitions",
+      "topic_en": "Save Tech, Sign Petitions",
+      "topic_zh": "反AI請願連發",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-c3-ai-petitions-b1.mp3",
+        "b2": "clip-c3-ai-petitions-b2.mp3",
+        "c1": "clip-c3-ai-petitions-c1.mp3",
+        "c2": "clip-c3-ai-petitions-c2.mp3"
+      }
+    },
+    {
+      "id": "c4-cuba-drones",
+      "topic_en": "Drones Over Miami",
+      "topic_zh": "古巴飛彈擊邁阿密",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-c4-cuba-drones-b1.mp3",
+        "b2": "clip-c4-cuba-drones-b2.mp3",
+        "c1": "clip-c4-cuba-drones-c1.mp3",
+        "c2": "clip-c4-cuba-drones-c2.mp3"
+      }
+    },
+    {
+      "id": "c5-mma-lifts",
+      "topic_en": "GZCLP Tier 2 Lifts",
+      "topic_zh": "三分化傾偈大重量",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-c5-mma-lifts-b1.mp3",
+        "b2": "clip-c5-mma-lifts-b2.mp3",
+        "c1": "clip-c5-mma-lifts-c1.mp3",
+        "c2": "clip-c5-mma-lifts-c2.mp3"
+      }
+    },
+    {
+      "id": "c6-aoty-poll",
+      "topic_en": "Anime of the Year 2026",
+      "topic_zh": "2026動漫年終票選",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-c6-aoty-poll-b1.mp3",
+        "b2": "clip-c6-aoty-poll-b2.mp3",
+        "c1": "clip-c6-aoty-poll-c1.mp3",
+        "c2": "clip-c6-aoty-poll-c2.mp3"
+      }
+    },
+    {
+      "id": "c7-anime-first",
+      "topic_en": "Read Manga or Watch Anime",
+      "topic_zh": "睇定漫畫定動畫",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-c7-anime-first-b1.mp3",
+        "b2": "clip-c7-anime-first-b2.mp3",
+        "c1": "clip-c7-anime-first-c1.mp3",
+        "c2": "clip-c7-anime-first-c2.mp3"
+      }
+    }
+  ]
+}
