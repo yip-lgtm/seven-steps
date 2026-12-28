@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-28",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "c1-btc-whale",
+      "topic_en": "BTC Whale Long",
+      "topic_zh": "BTC大戶開天價多單",
+      "category": "trading",
+      "files": {
+        "b1": "clip-c1-btc-whale-b1.mp3",
+        "b2": "clip-c1-btc-whale-b2.mp3",
+        "c1": "clip-c1-btc-whale-c1.mp3",
+        "c2": "clip-c1-btc-whale-c2.mp3"
+      }
+    },
+    {
+      "id": "c2-musk-xrp",
+      "topic_en": "Musk XRP Profile Pic",
+      "topic_zh": "Musk轉頭像XRP",
+      "category": "trading",
+      "files": {
+        "b1": "clip-c2-musk-xrp-b1.mp3",
+        "b2": "clip-c2-musk-xrp-b2.mp3",
+        "c1": "clip-c2-musk-xrp-c1.mp3",
+        "c2": "clip-c2-musk-xrp-c2.mp3"
+      }
+    },
+    {
+      "id": "c3-snail-btc",
+      "topic_en": "Day 219 Snailpost",
+      "topic_zh": "每日Snail等BTC返一萬",
+      "category": "trading",
+      "files": {
+        "b1": "clip-c3-snail-btc-b1.mp3",
+        "b2": "clip-c3-snail-btc-b2.mp3",
+        "c1": "clip-c3-snail-btc-c1.mp3",
+        "c2": "clip-c3-snail-btc-c2.mp3"
+      }
+    },
+    {
+      "id": "c4-ai-layoffs",
+      "topic_en": "AI vs Blue Collar Jobs",
+      "topic_zh": "AI搶走藍領飯碗",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-c4-ai-layoffs-b1.mp3",
+        "b2": "clip-c4-ai-layoffs-b2.mp3",
+        "c1": "clip-c4-ai-layoffs-c1.mp3",
+        "c2": "clip-c4-ai-layoffs-c2.mp3"
+      }
+    },
+    {
+      "id": "c5-musk-books",
+      "topic_en": "Musk Says Books Obsolete",
+      "topic_zh": "Musk：讀書會過時",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-c5-musk-books-b1.mp3",
+        "b2": "clip-c5-musk-books-b2.mp3",
+        "c1": "clip-c5-musk-books-c1.mp3",
+        "c2": "clip-c5-musk-books-c2.mp3"
+      }
+    },
+    {
+      "id": "c6-fit-gzclp",
+      "topic_en": "GZCLP Tier Two Trouble",
+      "topic_zh": "GZCLP二級動作點改",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-c6-fit-gzclp-b1.mp3",
+        "b2": "clip-c6-fit-gzclp-b2.mp3",
+        "c1": "clip-c6-fit-gzclp-c1.mp3",
+        "c2": "clip-c6-fit-gzclp-c2.mp3"
+      }
+    },
+    {
+      "id": "c7-demon-slayer-ai",
+      "topic_en": "AI Demon Slayer Ending",
+      "topic_zh": "AI整Demon Slayer",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-c7-demon-slayer-ai-b1.mp3",
+        "b2": "clip-c7-demon-slayer-ai-b2.mp3",
+        "c1": "clip-c7-demon-slayer-ai-c1.mp3",
+        "c2": "clip-c7-demon-slayer-ai-c2.mp3"
+      }
+    }
+  ]
+}
