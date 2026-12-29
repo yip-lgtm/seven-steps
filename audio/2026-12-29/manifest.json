@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-29",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "btc-million-long",
+      "topic_en": "Bitcoin Mega Long",
+      "topic_zh": "比特幣大戶開倉",
+      "category": "trading",
+      "files": {
+        "b1": "clip-btc-million-long-b1.mp3",
+        "b2": "clip-btc-million-long-b2.mp3",
+        "c1": "clip-btc-million-long-c1.mp3",
+        "c2": "clip-btc-million-long-c2.mp3"
+      }
+    },
+    {
+      "id": "tesla-xrp-profile",
+      "topic_en": "Musk XRP Profile",
+      "topic_zh": "Musk轉做XRP",
+      "category": "trading",
+      "files": {
+        "b1": "clip-tesla-xrp-profile-b1.mp3",
+        "b2": "clip-tesla-xrp-profile-b2.mp3",
+        "c1": "clip-tesla-xrp-profile-c1.mp3",
+        "c2": "clip-tesla-xrp-profile-c2.mp3"
+      }
+    },
+    {
+      "id": "ai-code-bloat",
+      "topic_en": "AI Code Is Bloat",
+      "topic_zh": "AI代碼係廢物",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-ai-code-bloat-b1.mp3",
+        "b2": "clip-ai-code-bloat-b2.mp3",
+        "c1": "clip-ai-code-bloat-c1.mp3",
+        "c2": "clip-ai-code-bloat-c2.mp3"
+      }
+    },
+    {
+      "id": "china-africa-economy",
+      "topic_en": "China and Africa",
+      "topic_zh": "非洲經濟受衝擊",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-china-africa-economy-b1.mp3",
+        "b2": "clip-china-africa-economy-b2.mp3",
+        "c1": "clip-china-africa-economy-c1.mp3",
+        "c2": "clip-china-africa-economy-c2.mp3"
+      }
+    },
+    {
+      "id": "jrpg-music-lol",
+      "topic_en": "JRPG Music Taste",
+      "topic_zh": "JRPG音樂流派",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-jrpg-music-lol-b1.mp3",
+        "b2": "clip-jrpg-music-lol-b2.mp3",
+        "c1": "clip-jrpg-music-lol-c1.mp3",
+        "c2": "clip-jrpg-music-lol-c2.mp3"
+      }
+    },
+    {
+      "id": "lifting-in-thirties",
+      "topic_en": "Lifting in Your Thirties",
+      "topic_zh": "三十歲開始健身",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-lifting-in-thirties-b1.mp3",
+        "b2": "clip-lifting-in-thirties-b2.mp3",
+        "c1": "clip-lifting-in-thirties-c1.mp3",
+        "c2": "clip-lifting-in-thirties-c2.mp3"
+      }
+    },
+    {
+      "id": "gundam-alien-waifu",
+      "topic_en": "Alien Girl Rescue",
+      "topic_zh": "外星少女救贖",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-gundam-alien-waifu-b1.mp3",
+        "b2": "clip-gundam-alien-waifu-b2.mp3",
+        "c1": "clip-gundam-alien-waifu-c1.mp3",
+        "c2": "clip-gundam-alien-waifu-c2.mp3"
+      }
+    }
+  ]
+}
