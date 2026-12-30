@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-30",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "btc-whale-long",
+      "topic_en": "Bitcoin Whale Long",
+      "topic_zh": "BTC大戶開 long",
+      "category": "trading",
+      "files": {
+        "b1": "clip-btc-whale-long-b1.mp3",
+        "b2": "clip-btc-whale-long-b2.mp3",
+        "c1": "clip-btc-whale-long-c1.mp3",
+        "c2": "clip-btc-whale-long-c2.mp3"
+      }
+    },
+    {
+      "id": "musk-xrp-profile",
+      "topic_en": "Musk Changes XRP Profile",
+      "topic_zh": "Musk轉頭像XRP",
+      "category": "trading",
+      "files": {
+        "b1": "clip-musk-xrp-profile-b1.mp3",
+        "b2": "clip-musk-xrp-profile-b2.mp3",
+        "c1": "clip-musk-xrp-profile-c1.mp3",
+        "c2": "clip-musk-xrp-profile-c2.mp3"
+      }
+    },
+    {
+      "id": "ai-speedrun",
+      "topic_en": "AI Breaks Speedrun Record",
+      "topic_zh": "AI破Mario紀錄",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-ai-speedrun-b1.mp3",
+        "b2": "clip-ai-speedrun-b2.mp3",
+        "c1": "clip-ai-speedrun-c1.mp3",
+        "c2": "clip-ai-speedrun-c2.mp3"
+      }
+    },
+    {
+      "id": "doge-return-work",
+      "topic_en": "DOGE Layoffs Overturned",
+      "topic_zh": "DOGE裁員 overturned",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-doge-return-work-b1.mp3",
+        "b2": "clip-doge-return-work-b2.mp3",
+        "c1": "clip-doge-return-work-c1.mp3",
+        "c2": "clip-doge-return-work-c2.mp3"
+      }
+    },
+    {
+      "id": "lifting-in-thirties",
+      "topic_en": "Starting Lifting at 30",
+      "topic_zh": "30歲開始舉鐵",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-lifting-in-thirties-b1.mp3",
+        "b2": "clip-lifting-in-thirties-b2.mp3",
+        "c1": "clip-lifting-in-thirties-c1.mp3",
+        "c2": "clip-lifting-in-thirties-c2.mp3"
+      }
+    },
+    {
+      "id": "anime-year-poll",
+      "topic_en": "2026 Anime Year Poll",
+      "topic_zh": "2026動畫總評",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-anime-year-poll-b1.mp3",
+        "b2": "clip-anime-year-poll-b2.mp3",
+        "c1": "clip-anime-year-poll-c1.mp3",
+        "c2": "clip-anime-year-poll-c2.mp3"
+      }
+    },
+    {
+      "id": "mario-romhack",
+      "topic_en": "SMB3 Collaboration Hack",
+      "topic_zh": "SMB3合作改版",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-mario-romhack-b1.mp3",
+        "b2": "clip-mario-romhack-b2.mp3",
+        "c1": "clip-mario-romhack-c1.mp3",
+        "c2": "clip-mario-romhack-c2.mp3"
+      }
+    }
+  ]
+}
