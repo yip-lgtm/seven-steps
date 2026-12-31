@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-31",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "btc-short-50k",
+      "topic_en": "Shorting Bitcoin Below 50K",
+      "topic_zh": "比特幣再穿五萬",
+      "category": "trading",
+      "files": {
+        "b1": "clip-btc-short-50k-b1.mp3",
+        "b2": "clip-btc-short-50k-b2.mp3",
+        "c1": "clip-btc-short-50k-c1.mp3",
+        "c2": "clip-btc-short-50k-c2.mp3"
+      }
+    },
+    {
+      "id": "btc-ten-k-snail",
+      "topic_en": "Snailposting Until BTC 10K",
+      "topic_zh": "每日貼圖等一萬",
+      "category": "trading",
+      "files": {
+        "b1": "clip-btc-ten-k-snail-b1.mp3",
+        "b2": "clip-btc-ten-k-snail-b2.mp3",
+        "c1": "clip-btc-ten-k-snail-c1.mp3",
+        "c2": "clip-btc-ten-k-snail-c2.mp3"
+      }
+    },
+    {
+      "id": "ai-engineer-jobs",
+      "topic_en": "Will AI Replace Engineers?",
+      "topic_zh": "AI會唔會踢走工程師",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-ai-engineer-jobs-b1.mp3",
+        "b2": "clip-ai-engineer-jobs-b2.mp3",
+        "c1": "clip-ai-engineer-jobs-c1.mp3",
+        "c2": "clip-ai-engineer-jobs-c2.mp3"
+      }
+    },
+    {
+      "id": "hk-taiwan-warning",
+      "topic_en": "Taiwan Tensions Rise",
+      "topic_zh": "台海風雲再起",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-hk-taiwan-warning-b1.mp3",
+        "b2": "clip-hk-taiwan-warning-b2.mp3",
+        "c1": "clip-hk-taiwan-warning-c1.mp3",
+        "c2": "clip-hk-taiwan-warning-c2.mp3"
+      }
+    },
+    {
+      "id": "lift-after-thirty",
+      "topic_en": "Lifting After Thirty",
+      "topic_zh": "三十歲後繼續舉鐵",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-lift-after-thirty-b1.mp3",
+        "b2": "clip-lift-after-thirty-b2.mp3",
+        "c1": "clip-lift-after-thirty-c1.mp3",
+        "c2": "clip-lift-after-thirty-c2.mp3"
+      }
+    },
+    {
+      "id": "aoty-2026-poll",
+      "topic_en": "Anime of 2026 Poll",
+      "topic_zh": "二〇二六動畫盤點",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-aoty-2026-poll-b1.mp3",
+        "b2": "clip-aoty-2026-poll-b2.mp3",
+        "c1": "clip-aoty-2026-poll-c1.mp3",
+        "c2": "clip-aoty-2026-poll-c2.mp3"
+      }
+    },
+    {
+      "id": "china-gpu-nvidia",
+      "topic_en": "China's Domestic GPU Push",
+      "topic_zh": "中國國產GPU夾擊",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-china-gpu-nvidia-b1.mp3",
+        "b2": "clip-china-gpu-nvidia-b2.mp3",
+        "c1": "clip-china-gpu-nvidia-c1.mp3",
+        "c2": "clip-china-gpu-nvidia-c2.mp3"
+      }
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-31",
+  "source": "ai",
+  "clips": [
+    {
+      "id": "btc-short-50k",
+      "category": "trading",
+      "topic_zh": "比特幣再穿五萬",
+      "topic_en": "Shorting Bitcoin Below 50K",
+      "text_zh": "我學到上次嘅教訓㗎。上次50K做long，輸到當學費。今次只做short BTC。Bitcoin，一萬個銀仔都唔好諗住再上50K啦。基本上short落去就係free money :3",
+      "text_en_b1": "I learned from my past mistakes. I went long at 50K, so now I will just short Bitcoin and learn from that loss. Bitcoin will never ever be above 50K again :) It is basically free money to short it :3",
+      "text_en_b2": "I have learned my lesson from last time. When Bitcoin was at 50K, I went long and paid for it like tuition, so this time I am only shorting BTC. Honestly, even ten thousand silver coins should not make me expect another move above 50K. Shorting it from here is basically free money :3",
+      "text_en_c1": "I have learned my lesson from the last trade. Having gone long at 50K, I watched the position collapse and treated the loss as tuition. This time, I am only shorting BTC; if it breaks below 50K, the profit should practically be free money. After what happened previously, I am not convinced Bitcoin will ever trade above 50K again. Bring on the bears :3",
+      "text_en_c2": "I have learned my lesson the hard way. Last time, I went long Bitcoin at $50,000 and paid tuition in the market for the privilege; this time, I am concentrating entirely on a short position. Bitcoin will never, ever trade above $50,000 again. Shorting from here is basically free money, if the charts and the broader crypto market cooperate :3",
+      "source_url": "https://boards.4chan.org/biz/thread/63113151",
+      "source_hint": "The poster says he learned from losing long at $50K and now plans to short Bitcoin."
+    },
+    {
+      "id": "btc-ten-k-snail",
+      "category": "trading",
+      "topic_zh": "每日貼圖等一萬",
+      "topic_en": "Snailposting Until BTC 10K",
+      "text_zh": "Day 220。每日snailpost，直到Bitcoin去到10 Thousand United States Dollars。到時再算。廢柴嘅耐性都可能有用途lol。靠AI續命🧐",
+      "text_en_b1": "Day 220 of snailposting every day until Bitcoin, ticker BTC, reaches 10 Thousand United States Dollars, ticker USD. I will keep posting here every day until that number finally arrives. Even a loser needs patience, I guess lol.",
+      "text_en_b2": "Day 220 of snailposting every day until Bitcoin, ticker BTC, reaches ten thousand United States dollars, ticker USD. I will keep posting here daily until that number finally arrives. Apparently, even a loser needs patience, so perhaps mine will come in handy at some point. AI, keep me alive while I wait lol.",
+      "text_en_c1": "Day 220 of snailposting every day until Bitcoin, ticker BTC, reaches 10 Thousand United States Dollars, ticker USD. I will keep posting here daily until that number finally arrives, although the wait has been long enough to test even the most patient person. Even a loser needs patience, I suppose. At this point, AI is keeping me alive and posting :3. I will figure out what to do when the target finally arrives.",
+      "text_en_c2": "Day 220 of snailposting every single day until Bitcoin, ticker BTC, reaches 10 Thousand United States Dollars, ticker USD. I will keep posting here daily until that number finally arrives, however long it takes. Even a loser needs patience, and perhaps this absurd commitment will eventually prove useful. For now, I am relying on artificial intelligence to keep me alive, while staring at charts that have not yet rewarded my endurance lol.",
+      "source_url": "https://boards.4chan.org/biz/thread/63105374",
+      "source_hint": "Day 220 of a daily Bitcoin post aimed at a $10,000 price."
+    },
+    {
+      "id": "ai-engineer-jobs",
+      "category": "tech/ai",
+      "topic_zh": "AI會唔會踢走工程師",
+      "topic_en": "Will AI Replace Engineers?",
+      "text_zh": "邊啲engineering jobs，AI係唔會replace？又有啲咩job可以走過AI？我唔想花4年讀個degree，最後淪為McDonald's wageslaving，又或者直接失業。土木工程應該冇咁容易被AI代替吧？至少ground truth仲要人做。",
+      "text_en_b1": "Which engineering jobs will AI not replace? Are there any other jobs it will not replace? I do not want to waste four years getting a degree, only to end up wageslaving at McDonald's or becoming unemployed. Civil engineering may be safer, because ground truth still needs people.",
+      "text_en_b2": "Which engineering jobs do you think AI will not replace, and are there any other careers that may remain safe? I do not want to spend four years earning a degree only to end up working for McDonald’s wages, or perhaps becoming unemployed altogether. Civil engineering should be safer, although ground truth will still need people to collect and verify it.",
+      "text_en_c1": "Which engineering roles are unlikely to be replaced by AI, and what other careers may remain comparatively safe? I do not want to spend four years earning a degree only to end up working for McDonald’s, or worse, joining the unemployment line. Civil engineering might offer greater protection, since ground-truth verification still requires human judgement. Even if routine design work is automated, someone must ensure that the real-world assumptions, regulations, and consequences are sound.",
+      "text_en_c2": "Which engineering jobs, if any, are genuinely beyond the reach of AI replacement? What other occupations are likely to remain secure? I would hate to spend four years and considerable money pursuing a degree only to end up performing wage-labour at McDonald's, or simply unemployed. Civil engineering might offer greater protection, since ground truth still requires human judgement, site inspection, and accountability when the underlying reality cannot be verified by a model.",
+      "source_url": "https://boards.4chan.org/g/thread/110749782",
+      "source_hint": "The OP asks which engineering jobs may survive AI automation."
+    },
+    {
+      "id": "hk-taiwan-warning",
+      "category": "hk/news",
+      "topic_zh": "台海風雲再起",
+      "topic_en": "Taiwan Tensions Rise",
+      "text_zh": "China話reunification with Taiwan係unstoppable。咁我哋呢邊會點？香港咁細，國際新聞一日都唔停。講真，呢啲大國博弈唔係我哋小工程師控制到。最實際只可以繼續做晒手頭嘅survey同搵工資。",
+      "text_en_b1": "China says reunification with Taiwan is unstoppable. The post calls it WW3 and says the USA, Russia, and China are the axis of evil against Europe and the rest of the world. It concludes: welcome to 2027; it is not a nightmare, you are alive.",
+      "text_en_b2": "China claims that reunification with Taiwan is unstoppable, so I wonder what will happen on our side. Hong Kong is tiny, yet international news never stops coming in. Frankly, the manoeuvring of major powers is not something that small engineers like us can control. The most practical option is to carry on with the surveying work we have and keep looking for employment.",
+      "text_en_c1": "China describes reunification with Taiwan as unstoppable, so what happens to people living on our side? Hong Kong is so small, yet international news dominates every discussion. Frankly, these games between major powers are beyond the control of minor engineers like us. Whatever unfolding events may bring, the most practical response is to continue completing the surveys in hand and search for work, because there is little else we can meaningfully influence.",
+      "text_en_c2": "China describes reunification with Taiwan as unstoppable, so naturally the immediate question is what happens to a place as small and geopolitically exposed as Hong Kong. International news has been spinning around the issue for what feels like an eternity, while online rhetoric escalates the confrontation into something resembling World War III. The post portrays the United States, Russia, and China as an axis of evil opposed to Europe and the rest of the world, then concludes with grim black humour: welcome to 2027; it is not a nightmare, you are alive.",
+      "source_url": "https://boards.4chan.org/pol/thread/548590870",
+      "source_hint": "A dramatic China-Taiwan thread reacting to a reported statement about reunification."
+    },
+    {
+      "id": "lift-after-thirty",
+      "category": "mma/fitness",
+      "topic_zh": "三十歲後繼續舉鐵",
+      "topic_en": "Lifting After Thirty",
+      "text_zh": "有冇人喺30幾歲先開始lifting？個post係34歲，想搵啲hopium。目標係reasonable strength，同埋non-skinny fat body。理想係squat同deadlift 150+ kg，bench 100+ kg，OHP 60+ kg。唔係夢，係工程項目lol",
+      "text_en_b1": "Anyone who started lifting in their 30s here? This 34-year-old is looking for some hopium. His goals are reasonable strength and a non-skinny-fat body. Optimistically, he wants to squat and deadlift 150+ kg, bench 100+ kg, and overhead press 60+ kg.",
+      "text_en_b2": "Has anyone here started lifting in their thirties? This 34-year-old is looking for a little hopium, because the goals are reasonable: decent strength and a body that is not skinny-fat. He would like to squat and deadlift 150+ kg, bench press 100+ kg, and overhead press 60+ kg. It is not a dream; it is an engineering project, basically lol.",
+      "text_en_c1": "Has anyone here started lifting in their thirties? The poster is 34 and is looking for some hopium, since the early days can be discouraging. His aim is reasonable strength and a body that is no longer skinny fat. Ideally, he wants to squat and deadlift 150+ kg, bench press 100+ kg, and perform a 60+ kg overhead press. Whether those figures are realistic remains debatable, but treating the programme as an engineering project is certainly more productive than wishful thinking.",
+      "text_en_c2": "Has anyone here only started lifting seriously in their thirties? This particular 34-year-old is looking for a little hopium, or shared encouragement from people who began late and still made respectable progress. The objective is not merely to look impressive, but to develop reasonable strength and a solid, non-skinny-fat physique. Optimistically, the target totals are 150 kg or more for both the squat and deadlift, 100 kg or more on the bench press, and 60 kg or more overhead. It is not a fantasy; it is an engineering project.",
+      "source_url": "https://boards.4chan.org/fit/thread/77675950",
+      "source_hint": "A 34-year-old shares strength goals for starting lifting later in life."
+    },
+    {
+      "id": "aoty-2026-poll",
+      "category": "anime/culture",
+      "topic_zh": "二〇二六動畫盤點",
+      "topic_en": "Anime of 2026 Poll",
+      "text_zh": "AOTY 2026 Poll出咗。呢個season最後一批show都完咗，差啲就要去2027。 Categories有best anime、worst anime、most surprising、most disappointing、best OP、best ED、best OST、best scene、best girl、best boy。成個colllective taste有幾屎，自己睇lol",
+      "text_en_b1": "AOTY 2026 Poll. The last shows of this season are ending, so the 2026 anime year will soon close. Now we should remember what we liked, what we hated, and how bad our collective taste was. Categories include best anime, worst anime, most surprising anime, best OP, best ED, best OST, best scene, best girl, and best boy.",
+      "text_en_b2": "The AOTY 2026 poll is out. Since the final batch of shows this season is ending, we are almost at 2027 and should remember what we liked, what we hated, and just how questionable our collective taste was. The categories include best anime, worst anime, most surprising, most disappointing, best OP and ED, best OST and scene, plus best girl and best boy.",
+      "text_en_c1": "The AOTY 2026 Poll is finally out, and the last batch of shows from this season is ending, which means the 2026 anime year will soon be over. Now comes the annual ritual of remembering what we enjoyed, what we hated, and just how questionable our collective taste may be. The categories include best anime, worst anime, most surprising, most disappointing, best OP, best ED, best OST, best scene, best girl, and best boy. Judging for yourself.",
+      "text_en_c2": "The AOTY 2026 Poll is finally out. With the final batch of shows from this season drawing to a close, the anime year is nearly over, and we will soon be counting down the days until 2027 begins. It is time to recall what delighted us, what exhausted our patience, and how catastrophically questionable our collective taste may have been. The categories cover best anime, worst anime, most surprising entry, most disappointing disappointment, best opening, best ending, best soundtrack, best scene, best girl, and best boy.",
+      "source_url": "https://boards.4chan.org/a/thread/293120525",
+      "source_hint": "The annual AOTY poll asks users to vote across many anime categories."
+    },
+    {
+      "id": "china-gpu-nvidia",
+      "category": "tech/ai",
+      "topic_zh": "中國國產GPU夾擊",
+      "topic_en": "China's Domestic GPU Push",
+      "text_zh": "96GB中國GPU，$2,000。Chip係SMIC造，RAM係CXMT。Sanction根本唔work，中國整到fully domestic GPU。幾時Trump先禁埋？再咁下去，Nvidia同AMD要頭痕。AI算力平嘅年代，engineering worker可能更加冇議價權。",
+      "text_en_b1": "A 96GB Chinese GPU for $2,000. The chip was made by SMIC, and the RAM was made by CXMT. The sanctions are not working because China made a fully domestic GPU. When will Trump ban this? It could destroy Nvidia and AMD.",
+      "text_en_b2": "A 96GB Chinese GPU for $2,000? The chip was manufactured by SMIC, while the RAM came from CXMT. If that is accurate, sanctions clearly are not working, because China has developed a fully domestic GPU. When will Trump ban this as well? If prices keep falling like this, Nvidia and AMD may have a serious headache, while cheaper AI computing could weaken engineers’ bargaining power.",
+      "text_en_c1": "A 96GB Chinese GPU for $2,000: the chip was manufactured by SMIC, while the RAM came from CXMT. If the specifications are accurate, the sanctions clearly are not preventing China from developing a fully domestic GPU. When will Trump impose restrictions on this as well? If performance continues to improve at that price, Nvidia and AMD will have serious cause for concern. The era of inexpensive AI computing power could also leave engineering workers with even less bargaining power.",
+      "text_en_c2": "A fully domestic Chinese GPU with 96GB of memory, apparently for $2,000. The chip itself was fabricated by SMIC, while the RAM came from CXMT, which suggests that sanctions are failing to prevent the emergence of a genuinely self-sufficient domestic supply chain. The obvious question is when Donald Trump will extend the restrictions to this product. If the trend continues, Nvidia and AMD may soon find themselves facing a considerably more painful competitive landscape. As the cost of AI computation plummets, engineering workers may discover that their bargaining power is being eroded along with it.",
+      "source_url": "https://boards.4chan.org/g/thread/110737202",
+      "source_hint": "The post highlights a 96GB Chinese GPU built using SMIC and CXMT components."
+    }
+  ]
+}
