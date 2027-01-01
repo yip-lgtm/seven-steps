@@ -1,0 +1,91 @@
+{
+  "date": "2027-01-01",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "trade-btc-50k",
+      "topic_en": "Short Bitcoin",
+      "topic_zh": "反手做空 BTC",
+      "category": "trading",
+      "files": {
+        "b1": "clip-trade-btc-50k-b1.mp3",
+        "b2": "clip-trade-btc-50k-b2.mp3",
+        "c1": "clip-trade-btc-50k-c1.mp3",
+        "c2": "clip-trade-btc-50k-c2.mp3"
+      }
+    },
+    {
+      "id": "trade-bonds-gold",
+      "topic_en": "Bonds to Gold",
+      "topic_zh": "美債爆泡轉金",
+      "category": "trading",
+      "files": {
+        "b1": "clip-trade-bonds-gold-b1.mp3",
+        "b2": "clip-trade-bonds-gold-b2.mp3",
+        "c1": "clip-trade-bonds-gold-c1.mp3",
+        "c2": "clip-trade-bonds-gold-c2.mp3"
+      }
+    },
+    {
+      "id": "tech-engineering-ai",
+      "topic_en": "AI and Engineering",
+      "topic_zh": "AI 會否取代工程",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-tech-engineering-ai-b1.mp3",
+        "b2": "clip-tech-engineering-ai-b2.mp3",
+        "c1": "clip-tech-engineering-ai-c1.mp3",
+        "c2": "clip-tech-engineering-ai-c2.mp3"
+      }
+    },
+    {
+      "id": "hk-war-discussion",
+      "topic_en": "When Will It End",
+      "topic_zh": "戰爭幾時完",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-hk-war-discussion-b1.mp3",
+        "b2": "clip-hk-war-discussion-b2.mp3",
+        "c1": "clip-hk-war-discussion-c1.mp3",
+        "c2": "clip-hk-war-discussion-c2.mp3"
+      }
+    },
+    {
+      "id": "fit-thirty-lifting",
+      "topic_en": "Lifting After Thirty",
+      "topic_zh": "三十歲後練鐵",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-fit-thirty-lifting-b1.mp3",
+        "b2": "clip-fit-thirty-lifting-b2.mp3",
+        "c1": "clip-fit-thirty-lifting-c1.mp3",
+        "c2": "clip-fit-thirty-lifting-c2.mp3"
+      }
+    },
+    {
+      "id": "anime-sao-storytime",
+      "topic_en": "SAO Storytime",
+      "topic_zh": "刀劍神域小說回顧",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-anime-sao-storytime-b1.mp3",
+        "b2": "clip-anime-sao-storytime-b2.mp3",
+        "c1": "clip-anime-sao-storytime-c1.mp3",
+        "c2": "clip-anime-sao-storytime-c2.mp3"
+      }
+    },
+    {
+      "id": "anime-yuru-camp",
+      "topic_en": "Yuru Camp Rerewatch",
+      "topic_zh": "摇曳露营重看",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-anime-yuru-camp-b1.mp3",
+        "b2": "clip-anime-yuru-camp-b2.mp3",
+        "c1": "clip-anime-yuru-camp-c1.mp3",
+        "c2": "clip-anime-yuru-camp-c2.mp3"
+      }
+    }
+  ]
+}

@@ -1,6 +1,103 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "days": [
+    {
+      "date": "2027-01-01",
+      "source": "ai",
+      "clips": [
+        {
+          "id": "trade-btc-50k",
+          "category": "trading",
+          "topic_zh": "反手做空 BTC",
+          "topic_en": "Short Bitcoin",
+          "text_zh": "我學識咗lesson：以前喺50K long 嘅結果。而家決定short BTC。Bitcoin就係永遠唔會再上50K啦，基本係free money short。:) 又係學費，但至少今次係反手，唔係死跟住個故事。",
+          "text_en_b1": "I learned from my past mistakes, especially being long at 50K. Now I will just short Bitcoin :) Bitcoin will never ever again be above 50K. It is basically free money to short it. This is a clean revenge trade after the old mistake.",
+          "text_en_b2": "Having learned from my previous mistakes, particularly from being long Bitcoin at 50K, I am now reversing the trade and going short. Bitcoin will never, ever rise above 50K again, so shorting it should basically be free money. This is another tuition payment, except that this time I am betting against the old story instead of blindly following it. :)",
+          "text_en_c1": "Having learned my lesson from the earlier disaster of going long Bitcoin at 50K, I have decided to take the opposite position and short it. My confident prediction is that Bitcoin will never trade above 50K again, which makes the downside look like virtually free money. :) Although this may amount to another tuition fee for the market, at least this time I am reversing the mistake rather than blindly following the same narrative. The revenge trade is clean, and the irony of being taught by Bitcoin itself is not lost on me.",
+          "text_en_c2": "Having learned my lesson, particularly from the disastrous decision to remain long Bitcoin at 50K, I have decided to reverse course and short it instead. In my view, BTC will never climb above 50K again, which makes the trade virtually risk-free money. This is not blind optimism or an attempt to force the market to vindicate me; it is simply the cleanest possible response to my previous mistake. If the price does break above 50K, I can accept that outcome and reassess. Until then, shorting Bitcoin offers a rather elegant way of turning the old loss into a new position.",
+          "source_url": "https://boards.4chan.org/biz/thread/63113151",
+          "source_hint": "An anon says he learned from a Bitcoin loss and plans to short it below 50K."
+        },
+        {
+          "id": "trade-bonds-gold",
+          "category": "trading",
+          "topic_zh": "美債爆泡轉金",
+          "topic_en": "Bonds to Gold",
+          "text_zh": "10-year US bond三個月前touch 5%，之後一直喺附近。依家全部duration由約3.8%至5.3%。個bubble幾時pop？美國人會唔會就係咁損失晒asset value？我估或者應該exit啲assets轉入gold。Pokémon cards可能跌75%，real estate跌40%，Bitcoin再跌25%。",
+          "text_en_b1": "The 10-year US bond touched 5 percent three months ago and has stayed near that level. Bond durations now range from about 3.8 to 5.3 percent. When will the bubble pop? Maybe it is time to move out of assets and into gold. Pokemon cards could fall 75 percent, real estate 40 percent, and Bitcoin another 25 percent.",
+          "text_en_b2": "The 10-year US bond touched 5 percent three months ago and has remained close to that level ever since. Bond durations now range from roughly 3.8 to 5.3 percent, so when will this bubble finally pop? Americans may end up losing much of their asset value. Perhaps I should exit these assets and move into gold. Pokémon cards could drop by 75 percent, real estate by 40 percent, and Bitcoin by another 25 percent.",
+          "text_en_c1": "The 10-year US Treasury yield touched 5 percent three months ago and has remained near that level ever since, while the range of bond durations now stretches from approximately 3.8 to 5.3 percent. When, exactly, will this bubble finally burst, and how much asset value will Americans lose if it does? It may be prudent to exit some of these assets and rotate into gold, which offers a perceived refuge from collapsing risk. Pokémon cards might decline by 75 percent, real estate by 40 percent, and Bitcoin by a further 25 percent.",
+          "text_en_c2": "Three months ago, the 10-year US Treasury yield touched 5 percent and has remained uncomfortably close to that level ever since, while duration has widened from roughly 3.8 to 5.3 percent. The obvious question, naturally, is when this bond bubble will finally pop, and whether Americans will lose much of their asset value in the process. Perhaps the prudent response is to reduce exposure to equities and other fragile assets and rotate into gold. Pokémon cards could decline by 75 percent, real estate by 40 percent, and Bitcoin by a further 25 percent, depending on how broadly the adjustment spreads.",
+          "source_url": "https://boards.4chan.org/biz/thread/63110419",
+          "source_hint": "A bearish bond-market post suggests gold as a safer asset and predicts falls for other assets."
+        },
+        {
+          "id": "tech-engineering-ai",
+          "category": "tech/ai",
+          "topic_zh": "AI 會否取代工程",
+          "topic_en": "AI and Engineering",
+          "text_zh": "邊啲engineering jobs係AI唔會取代？其他job又有邊啲唔會replace？我唔想花四年讀degree，最後淪為McDonald’s wageslave，或者根本冇job。靠AI續命都要識check load path同factor of safety，唔係靠個model識講兩句。",
+          "text_en_b1": "Which engineering jobs will AI not replace? Are there any other jobs it will not replace? I do not want to waste four years getting a degree, only to end up working at McDonald's or becoming unemployed. Engineering may change, but somebody still has to check the load path and factor of safety.",
+          "text_en_b2": "Which engineering jobs are unlikely to be replaced by AI, and what other professions will survive? I do not want to spend four years earning a degree only to end up working at McDonald’s for minimum wage, or to discover that there is no job for me at all. AI may keep engineering alive, but someone still has to check the load path and factor of safety, which a model cannot handle merely by producing a few convincing sentences.",
+          "text_en_c1": "Which engineering roles are genuinely unlikely to be replaced by AI, and are there other occupations that will remain similarly secure? I would hate to spend four years pursuing a degree only to end up working for McDonald’s at minimum wage, or simply finding that no suitable job exists. Although engineering as a profession will inevitably change, somebody still has to verify load paths, calculate factors of safety, and make responsible decisions. A model that can articulate technical concepts is no substitute for professional judgement, practical competence, or the willingness to check the fundamentals.",
+          "text_en_c2": "Which engineering roles, if any, are genuinely beyond the reach of AI, and which other occupations are unlikely to be replaced altogether? I am wary of spending four years pursuing a degree only to discover that the practical alternative is McDonald’s wages, or perhaps no employment at all. Engineering will inevitably change, but somebody still has to verify load paths, calculate factors of safety, and exercise professional judgment when the model is confidently wrong. AI may streamline routine analysis and drafting, yet it cannot simply surrender accountability. The profession will not vanish; it will require fewer people who perform repetitive tasks and more people who can check the results.",
+          "source_url": "https://boards.4chan.org/g/thread/110749782",
+          "source_hint": "An anon asks which engineering jobs are safe from AI replacement."
+        },
+        {
+          "id": "hk-war-discussion",
+          "category": "hk/news",
+          "topic_zh": "戰爭幾時完",
+          "topic_en": "When Will It End",
+          "text_zh": "講現實，如果要俾一個best guess，呢場war幾時會完，條件又係乜？至少try吓做一個coherent discussion，免得成班slav-shills又入嚟shit呢個thread。估唔估得到條退路？我淨係想知個end point。",
+          "text_en_b1": "Realistically, if you had to make your best guess, when will this war end, and under what conditions? Let us at least have a coherent discussion before the usual slav-shills ruin the thread. I want a practical answer about the possible endpoint.",
+          "text_en_b2": "Realistically, if you had to make your best guess, when will this war end, and what conditions would bring it to an end? Let us at least attempt a coherent discussion before the usual slav-shills arrive and ruin the thread with their nonsense. Can anyone estimate a possible exit route? I am only interested in the endpoint, not more speculative commentary.",
+          "text_en_c1": "Realistically speaking, if forced to offer a best guess, when will this war end, and what conditions would have to be met for an end to become credible? Rather than repeating the usual predictable rubbish that derails these threads, let us at least attempt a coherent discussion based on practical considerations. Is there any meaningful way to estimate the route towards an endpoint? I am not asking for slogans or partisan assertions; I simply want to understand what a realistic ending might look like and which circumstances would make it possible.",
+          "text_en_c2": "Realistically, if forced to offer a best guess, when will this war end, and what conditions would have to be met first? It would be helpful to have at least one coherent discussion before the usual cohort of slav-shills commandeers the thread and drowns it in noise. Speculation is of course easy, but what I want is a practical account of the possible endpoint rather than an endless parade of unsupported predictions. A useful answer would identify the decisive military developments, political concessions, or external pressures that could bring the conflict to a halt, while distinguishing a genuine settlement from a temporary cessation of hostilities.",
+          "source_url": "https://boards.4chan.org/pol/thread/548632117",
+          "source_hint": "The OP asks for realistic guesses about the war's ending conditions."
+        },
+        {
+          "id": "fit-thirty-lifting",
+          "category": "mma/fitness",
+          "topic_zh": "三十歲後練鐵",
+          "topic_en": "Lifting After Thirty",
+          "text_zh": "有冇人30幾歲先開始lifting？我34，想求少少hopium。目標係有strength但唔係skinny fat body，squat同deadlift 150kg以上，bench 100kg以上，OHP 60kg以上。唔係靠AI續命，靠蛋白粉同consistent training。",
+          "text_en_b1": "Anyone who started lifting in their 30s? I am 34 and looking for some hopium. My goals are reasonable strength and a body that is not skinny fat. Optimistically, I want to squat and deadlift 150 kilograms, bench 100 kilograms, and press 60 kilograms.",
+          "text_en_b2": "Has anyone else started lifting in their thirties? I am 34 and could use a little hopium. My goals are reasonable strength rather than a skinny-fat body, although I would love to squat and deadlift more than 150 kilograms, bench 100 kilograms, and overhead press 60 kilograms. I will not rely on AI to extend my life; I will rely on protein powder and consistent training.",
+          "text_en_c1": "Has anyone here only started lifting seriously in their thirties? I am 34, and a little encouragement, or “hopium,” would be welcome. My aim is to develop respectable strength while avoiding the unappealing combination of being skinny and fat. Optimistically, I would like to squat and deadlift at least 150 kilograms, bench 100 kilograms, and overhead press 60 kilograms. These are not the sort of goals that can be achieved through wishful thinking or artificial intelligence; they will require protein, sensible recovery, and, above all, consistent training over time.",
+          "text_en_c2": "Has anyone here taken up strength training in their thirties? I am 34, so I am inevitably seeking a little hopium. My objective is not merely to become stronger, but also to shed my skinny-fat physique and build a more solid body. Optimistically, I would like to squat and deadlift at least 150 kilograms, bench 100 kilograms, and press 60 kilograms over the shoulder. These are ambitious, though not remotely unreasonable, targets for consistent training. I am not relying on AI to extend my life; I am relying on protein powder, progressive overload, adequate recovery, and the slow accumulation of results.",
+          "source_url": "https://boards.4chan.org/fit/thread/77675950",
+          "source_hint": "A 34-year-old beginner shares serious squat, deadlift, bench, and overhead press goals."
+        },
+        {
+          "id": "anime-sao-storytime",
+          "category": "anime/culture",
+          "topic_zh": "刀劍神域小說回顧",
+          "topic_en": "SAO Storytime",
+          "text_zh": "Sword Art Online Light Novel Storytime Vol.4。SAO係2010年代最受歡迎嘅light novel之一，依家影響仲可以喺Anime、Manga同Light Novel genres見到。今次會dump晒每一volume嘅text，等anons睇下佢係咪 deserving popularity，定係應該承受hate。",
+          "text_en_b1": "Sword Art Online Light Novel Storytime, Volume 4. SAO was the most popular light novel of the 2010s, and its influence can still be felt in anime, manga, and other light novels. The OP posts the full text of each volume so readers can judge whether it deserves the popularity or the hate.",
+          "text_en_b2": "Sword Art Online Light Novel Storytime, Volume 4. SAO was among the most popular light novels of the 2010s, and its influence can still be seen across anime, manga, and other light-novel genres. This time, the OP posts the complete text of every volume so that readers can decide whether SAO truly deserves its popularity, or whether it should rightly receive all the hate it attracts.",
+          "text_en_c1": "Sword Art Online Light Novel Storytime, Volume 4. SAO was among the most popular light novels of the 2010s, and its influence remains clearly visible across anime, manga, and subsequent light-novel genres. This instalment provides an opportunity to revisit the complete text of each volume in detail, allowing readers to consider the story with hindsight rather than relying solely on its reputation. We can then judge whether it genuinely deserves the popularity it achieved, or whether its more questionable elements warrant the hostility that has accumulated around it over the years.",
+          "text_en_c2": "Sword Art Online Light Novel Storytime, Volume 4. SAO was among the most influential light novels of the 2010s, and its legacy remains visible across anime, manga, and countless subsequent light novels. The premise is familiar enough, yet what matters here is the execution: the prose, the structure, the emotional pacing, and the game mechanics. This installment will post the complete text of each volume so that readers can consider whether the series genuinely deserves its popularity or whether the backlash has been equally justified. The central question is therefore not whether SAO is influential, but whether its reputation is proportionate to its achievement.",
+          "source_url": "https://boards.4chan.org/a/thread/293132857",
+          "source_hint": "A long-running SAO light-novel storytime posts the fourth volume for discussion."
+        },
+        {
+          "id": "anime-yuru-camp",
+          "category": "anime/culture",
+          "topic_zh": "摇曳露营重看",
+          "topic_en": "Yuru Camp Rerewatch",
+          "text_zh": "Yuru Camp Rerewatch。Christmas time到啦，所以我哋一齊睇Campmas arc！Rin第一次同全部Yurus去group camp trip，係season one嘅final arc。Confirmed，Santa第一.helper就係Yuru！動漫文化唔使靠AI，聖誕先係primary concern。",
+          "text_en_b1": "Yuru Camp Rerewatch. Christmas time is here, so we are watching the Campmas arc. This is Rin's first group camping trip with all the other Yurus and the final arc of season one. Confirmed, Santa's number one helper is a Yuru!",
+          "text_en_b2": "Yuru Camp Rerewatch. Christmas time has arrived, so we are watching the Campmas arc together. This marks Rin’s first group camping trip with all the other Yurus and forms the final arc of season one. Confirmed: Santa’s number one helper is a Yuru! Anime culture does not need AI, because Christmas remains our primary concern, and I am sure the Yuru Camp crew will handle it properly.",
+          "text_en_c1": "Yuru Camp Rerewatch. Christmas has arrived, so naturally it is time for us to watch the Campmas arc together. This episode marks Rin’s first group camping trip with all the other Yurus, as well as the concluding arc of season one. It is a fitting seasonal conclusion to the series, combining the warmth of the holidays with the familiar appeal of camping, companionship, and outdoor adventure. Confirmed: Santa’s number-one helper is a Yuru, and no artificial intelligence is required to appreciate the appropriate priorities of the season.",
+          "text_en_c2": "Yuru Camp Rerewatch. Christmas has arrived, so naturally we are gathering for the Campmas arc. This is Rin’s first group camping trip with all the other Yurus and, appropriately enough, the concluding arc of season one. The appeal lies precisely in its restraint: instead of forcing a frantic climax, the series lets an ordinary holiday unfold through companionship, shared chores, and the quiet pleasure of being outdoors. Confirmed, Santa’s number one helper is a Yuru. Anime culture need not survive on artificial intelligence, and at this time of year, the primary concern is unmistakably Christmas itself.",
+          "source_url": "https://boards.4chan.org/a/thread/293006388",
+          "source_hint": "The group revisits Yuru Camp's Christmas camping arc and Rin’s first group trip."
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "source": "ai",
@@ -4292,129 +4389,6 @@
           "text_en_c2": "Ranma 1/2 storytime. To coincide with the new anime season, I will discuss the manga alongside the adaptation, allowing anons to compare the two and revisit the story from different angles. Today’s instalment covers chapters 78 to 80. Gundam 00, Demon Slayer, and Attack on Titan all supply my mealtime background noise, but Ranma remains consistently more chaotic than any of them. Once the episode ends, I shall probably require AI-assisted resuscitation, though the series has always rewarded anyone prepared to endure its disorder.",
           "source_url": "https://boards.4chan.org/a/thread/292249167",
           "source_hint": "The poster reads and discusses Ranma chapters 78 through 80 beside the new anime season."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-17",
-      "source": "ai",
-      "clips": [
-        {
-          "id": "mstr-loss",
-          "category": "trading",
-          "topic_zh": "MSTR爆血管",
-          "topic_en": "MSTR Bleeding Out",
-          "text_zh": "我喺2024年11月高位將全副身家溝落MSTR。兩年慢慢流走晒。每一個小升浪畀我一絲希望，第二日就跌。每次「向下加倉」，都跌得更深。我只想攞返啲錢。依家輸咗70,000美元。我真係唔知點可以 financially recover。",
-          "text_en_b1": "I aped my life savings into MSTR at the top in November 2024. For two years, my entire net worth slowly bled out. Every small pump gave me a little hope, then it dumped the next day. Every time I averaged down, it dropped even more. I just want some of my money back. I am down $70,000 and may never financially recover.",
-          "text_en_b2": "I put my entire life savings into MSTR at the peak in November 2024, and over the following two years, my net worth slowly bled out. Every minor rally offered a glimmer of hope, but the stock dumped the next day. Whenever I averaged down, it fell even further, turning each attempt to rescue my position into a deeper loss. At this point, I simply want to recover some of my money.",
-          "text_en_c1": "I aped my entire life savings into MSTR at the peak in November 2024, and for the past two years my net worth has slowly bled away. Every minor pump offered a glimmer of hope, only for the stock to dump the following day. Averaging down merely made the position worse, since each decline took me deeper underwater. At this stage, I am no longer focused on getting rich; I simply want to recover some of my money. I am already down $70,000, and there is a real possibility that I will never financially recover from this mistake.",
-          "text_en_c2": "I aped my entire life savings into MSTR at the November 2024 high, and over the following two years my net worth slowly bled out. Every minor rally offered a fleeting glimmer of hope, only for the stock to dump the following day; whenever I averaged down, it fell even further. I have watched repeated attempts to rescue the position culminate in deeper losses, and all I want now is to recover some of my money. I am down $70,000 and genuinely do not know how I will financially recover. If anyone has advice, please send it my way.",
-          "source_url": "https://boards.4chan.org/biz/thread/62906971",
-          "source_hint": "A trader describes two years of losses after buying MSTR at its November 2024 high."
-        },
-        {
-          "id": "nvda-earnings",
-          "category": "trading",
-          "topic_zh": "NVDA财报前",
-          "topic_en": "NVDA Earnings Pump",
-          "text_zh": "NVDA 聽日出業績。唔知你哋點睇，但我預期股價會癲返上去。靠AI續命都要睇Tesla同Nvidia個波。但我哋最好唔好再溝住溝住變學費。",
-          "text_en_b1": "NVDA earnings are tomorrow. I don't know about you, but I expect the price to pump back up like crazy. AI stocks have been weak, so Nvidia's results could set the next tone. Still, chasing the gap up after a bad day is how the account becomes tuition.",
-          "text_en_b2": "NVDA reports earnings tomorrow. I cannot say what the rest of you expects, but I think the price could pump back up sharply. Although AI-related stocks have been struggling to maintain their momentum, Nvidia’s results may set the tone for the next stage of the rally. Still, there is a fine line between buying weakness and chasing a gap up after a bad day. We should keep that distinction in mind, because the account can become tuition very quickly.",
-          "text_en_c1": "NVDA reports earnings tomorrow, and while I cannot speak for everyone else, I expect the share price to surge back sharply. AI-related stocks have been under considerable pressure, so Nvidia's results could set the tone for the broader sector. The way the AI narrative has been extended will also depend on how Tesla and Nvidia perform. Still, there is a major risk in chasing a gap higher after a weak session: positions opened at the top can quickly turn an anticipated recovery into expensive tuition. The results may be bullish, but the entry point matters.",
-          "text_en_c2": "NVDA earnings are tomorrow, and although nobody can know what the market will make of them, I expect the price to surge like crazy once the numbers land. AI stocks have been conspicuously weak, so Nvidia's performance could set the tone for the broader sector and determine whether the recent sell-off has any substance. The immediate question, however, is whether to chase the opening gap after such a bad run; historically, that is precisely how an account turns into tuition. I may watch the reaction before deciding whether any exposure remains worthwhile, rather than letting FOMO override judgment.",
-          "source_url": "https://boards.4chan.org/biz/thread/62912338",
-          "source_hint": "An anon expects Nvidia shares to rebound sharply after earnings."
-        },
-        {
-          "id": "nvidia-ai",
-          "category": "tech/ai",
-          "topic_zh": "黃仁勳回歸？",
-          "topic_en": "Jensen Comeback Rumor",
-          "text_zh": "黃仁勳同盟友討論住 comeback 做Nvidia CEO。有人話正密組建Silicon Valley executives「war room」，爭取白宮支持。Tesla同SpaceX CEO Elon Musk、Epic嘅Tim Sweeney都支持公開信。靠AI續命，最後都可能要靠老將回場。",
-          "text_en_b1": "Jensen Huang has discussed coming back as Nvidia CEO with allies. One ally said they were forming a Silicon Valley war room to lobby for his return and gain White House support. Elon Musk and Tim Sweeney were among executives backing a public letter. This came up on /g/ today.",
-          "text_en_b2": "Jensen Huang has apparently discussed a comeback as Nvidia’s CEO with several allies. One supporter said they were organizing a Silicon Valley executives’ “war room” to lobby for his return and secure backing from the White House. Elon Musk, CEO of Tesla and SpaceX, and Epic Games’ Tim Sweeney were among the executives who supported a public letter. Although the rumor is still unconfirmed, it suggests that even an AI company’s future may ultimately depend on its veteran leader returning.",
-          "text_en_c1": "Jensen Huang is rumoured to have discussed returning as Nvidia CEO with a number of allies. One supporter claimed that they were assembling a Silicon Valley executive 'war room' to lobby for his comeback and secure backing from the White House. Among the executives publicly supporting the initiative were Tesla and SpaceX CEO Elon Musk and Epic Games chief Tim Sweeney, both of whom backed a public letter. The discussion surfaced on /g/ today. If the AI sector requires an old hand to rescue it, Huang's potential return would undoubtedly dominate the conversation.",
-          "text_en_c2": "Jensen Huang has apparently discussed a comeback as Nvidia CEO with several allies. One supporter claimed they were assembling a Silicon Valley executives' “war room” to lobby for his return and secure backing from the White House. Elon Musk, the CEO of Tesla and SpaceX, and Tim Sweeney of Epic were among the executives who endorsed an open letter advocating his reinstatement. The rumor surfaced on /g/ today, and although its ultimate credibility remains uncertain, it has already sharpened speculation about the company's succession. Should AI continue to falter, even the prospect of Huang's return may become indispensable for restoring investor confidence.",
-          "source_url": "https://boards.4chan.org/g/thread/110344383",
-          "source_hint": "The post reports a possible Jensen Huang comeback and support from tech executives."
-        },
-        {
-          "id": "india-2030",
-          "category": "hk/news",
-          "topic_zh": "印度超強國論",
-          "topic_en": "India Superpower 2030",
-          "text_zh": "「JAI HIND INDIA SUPERPOWER 2030。」帖主話印度有世界最好嘅人口結構、教育同科技產業，又鄰近Persian Gulf，天然有油氣供應。中國一弱，製造產業可能畀印度吸走。中俄如果崩，印度更加可以控制Eurasian continental landmass。",
-          "text_en_b1": "JAI HIND INDIA SUPERPOWER 2030. The post says India has the world's best demographics, a strong education system, and a major technology sector. It also sits near the Persian Gulf, so oil and gas should be secure. As China weakens, India could absorb its manufacturing sector.",
-          "text_en_b2": "“JAI HIND INDIA SUPERPOWER 2030.” The post argues that India has the world’s best demographics, a strong education system, and a major technology industry. Its proximity to the Persian Gulf also gives it relatively secure access to oil and gas. As China weakens, some of its manufacturing sector could be absorbed by India. Furthermore, if China and Russia collapse, India may gain control over much of the Eurasian continental landmass, giving it extraordinary strategic power.",
-          "text_en_c1": "'JAI HIND INDIA SUPERPOWER 2030.' The poster argues that India possesses the world's strongest demographic structure, a robust education system, and a major technology industry. Its proximity to the Persian Gulf also provides natural access to oil and gas supplies. If China continues to weaken, India could absorb much of its manufacturing capacity. Furthermore, should China and Russia collapse, India would be well placed to exert considerable influence across the Eurasian continental landmass. The post presents these advantages as the foundation of India's emergence as a global superpower by 2030.",
-          "text_en_c2": "“JAI HIND INDIA SUPERPOWER 2030.” The poster argues that India possesses the world's strongest demographic profile, a robust education system, and a thriving technology industry. Its proximity to the Persian Gulf also provides comparatively secure access to oil and gas, giving it resources that many rival economies lack. As China's relative decline continues, India could attract a substantial share of manufacturing capacity now moving away from Chinese supply chains. Furthermore, should China and Russia experience serious instability, India would be well placed to exert considerable influence across the Eurasian continental landmass. The claim is obviously bullish, but the underlying strategic advantages are difficult to dismiss.",
-          "source_url": "https://boards.4chan.org/pol/thread/546360330",
-          "source_hint": "An optimistic post argues that India could become a superpower by 2030."
-        },
-        {
-          "id": "fat-meat",
-          "category": "mma/fitness",
-          "topic_zh": "紅肉健康迷思",
-          "topic_en": "Red Meat Debate",
-          "text_zh": "「點解fat people以為食肉健康？」帖主話，Annals of Internal Medicine一系列研究發現，少食紅肉同加工肉，同較低總死亡率、較低心血管病死亡率有統計顯著關係。靠戒maintenance唔係ego，係body check。",
-          "text_en_b1": "Why do fat people think meat is healthy when the science shows it is unhealthy? The post says studies in the Annals of Internal Medicine found significantly lower total and cardiovascular mortality among people eating less red and processed meat. Fat people being angry about this is predictable, but the evidence still matters.",
-          "text_en_b2": "“Why do fat people think eating meat is healthy?” The post points to a series of studies in the Annals of Internal Medicine, which found statistically significant associations between eating less red and processed meat and lower overall mortality, including cardiovascular deaths. Although people may dislike being challenged, dismissing the evidence because it questions their identity does not change the findings. Cutting back for maintenance is not about ego; it is simply paying attention to what the body needs.",
-          "text_en_c1": "'Why do fat people think eating meat is healthy when the science shows the opposite?' The post cites a series of studies published in the Annals of Internal Medicine, which found statistically significant associations between eating less red and processed meat and lower overall mortality, including reduced cardiovascular mortality. Whether anyone finds this conclusion unwelcome is largely beside the point. Maintaining personal health is not an exercise in ego, however uncomfortable the evidence may be; it is a routine check on what the body is telling us. The findings warrant attention rather than reflexive denial.",
-          "text_en_c2": "“Why do fat people think eating meat is healthy?” The poster points to a series of studies published in the Annals of Internal Medicine, which found that lower consumption of red and processed meat was statistically associated with lower overall mortality and cardiovascular mortality. The implication is stark: reducing meat is not merely an exercise in maintaining one's physique or appeasing an inflated ego, but a legitimate health precaution grounded in epidemiological evidence. People who feel personally challenged by the findings may respond with predictable anger, yet emotional discomfort does not alter the data. If diet influences long-term mortality, defending an unhealthy pattern on personal grounds is an extraordinarily weak argument.",
-          "source_url": "https://boards.4chan.org/fit/thread/77616661",
-          "source_hint": "A fitness thread attacks the idea that red meat is healthy and cites mortality studies."
-        },
-        {
-          "id": "yuru-camp",
-          "category": "anime/culture",
-          "topic_zh": "搖野露營重溫",
-          "topic_en": "Yuru Camp Rewatch",
-          "text_zh": "Yuru Camp Rewatch。各位，今日係Yuru Thursday。我哋重溫第二季第2同3集。Rin係去Ocean Camping過新年。Happy New Year, fellow yurubros！我期待大家繼續一齊分享呢份comfiness。",
-          "text_en_b1": "Yuru Camp Rewatch. Gentlemen, it is Yuru Thursday. Today we rewatch episodes 2 and 3 of the second season. Rin is ocean camping for the New Year. Happy New Year, my fellow yurubros. I look forward to another thread of comfort with you all.",
-          "text_en_b2": "Yuru Camp Rewatch, gentlemen. As it is Yuru Thursday, today we are revisiting episodes two and three of the second season. Rin heads out for ocean camping to celebrate the New Year, and I hope you all had a happy one too. Although the episodes remain reassuringly familiar, it is always good to return to them with fellow yurubros. I am looking forward to another thread filled with the cosy “comfiness” that makes this series so special.",
-          "text_en_c1": "Yuru Camp Rewatch. Gentlemen, it is Yuru Thursday, which means that today we are revisiting episodes two and three of the second season. Rin heads off for ocean camping to celebrate the New Year, and I am sure that the usual warmth and companionship will be on full display. Happy New Year, fellow yurubros! I am looking forward to continuing this collective ritual of comfort with all of you. As always, please share your thoughts on the episodes, favourite moments, and any memories that the rewatch has brought back.",
-          "text_en_c2": "Yuru Camp Rewatch. Gentlemen, it is Yuru Thursday, and today we are revisiting episodes 2 and 3 of the second season. Rin heads south for the New Year and settles into an ocean-camping trip, providing precisely the kind of gentle escapism this series has cultivated since its beginnings. There is no need to rush between scenes, dissect every emotional beat, or manufacture excitement that the episode does not require; the pleasure lies in familiar company and understated seasonal atmosphere. Happy New Year, fellow yurubros. I look forward to another shared thread of comfort with you all as we continue rewatching our favourite stretches of comfort television.",
-          "source_url": "https://boards.4chan.org/a/thread/292211204",
-          "source_hint": "A cozy anime rewatch thread focuses on Yuru Camp season two, episodes two and three."
-        },
-        {
-          "id": "coinbase-spacex",
-          "category": "trading",
-          "topic_zh": "科技股加注",
-          "topic_en": "Coinbase and SpaceX",
-          "text_zh": "有人問自己啲科技股交易：我用151同130美元買咗18,000美元Coinbase stock，現價120再買5,000美元。SpaceX stock我用157美元買咗10,000美元，141美元再加6,000美元。點睇？Elon theme由crypto吹到space，依家全部靠AI續命。",
-          "text_en_b1": "Your thoughts on my stock trades? I bought $18,000 of Coinbase stock at $151 and $130, and will buy $5,000 more at its current $120. I bought $10,000 of SpaceX stock at $157, then $6,000 more at $141. What do you think? The plan is simple: keep adding while the price falls.",
-          "text_en_b2": "I would like your thoughts on my technology-stock trades. I bought $18,000 of Coinbase stock at $151 and $130, and I plan to add another $5,000 at the current price of $120. For SpaceX, I invested $10,000 at $157 before buying $6,000 more at $141. Although the strategy is to keep adding as the price falls, I am curious whether this is sound. The Elon theme has expanded from crypto into space, although everything now seems to rely on AI to keep the momentum alive.",
-          "text_en_c1": "I would appreciate your thoughts on my technology-stock positions. I bought $18,000 of Coinbase stock at both $151 and $130, and I intend to add another $5,000 at the current price of $120. With SpaceX stock, I invested $10,000 at $157 before purchasing a further $6,000 at $141. The strategy is straightforward: continue averaging down whenever the price falls. The Elon-themed trade has expanded from crypto into the space sector, with AI now supposedly keeping the entire thesis alive. Although the plan appears disciplined, each additional purchase also increases the capital at risk.",
-          "text_en_c2": "I would welcome your thoughts on my technology-stock positions. I bought $18,000 of Coinbase stock at $151 and $130, and I intend to add another $5,000 at its current price of $120. For SpaceX, I purchased $10,000 at $157 before adding $6,000 at $141. The strategy is straightforward: keep buying as the price declines, thereby lowering my average cost and expressing confidence in the longer-term thesis. The wider narrative has moved from crypto to space, while AI now appears to be keeping much of the technology market alive. Nevertheless, averaging down can become emotional commitment masquerading as investment discipline, so I would be interested to hear whether you regard this allocation as prudent.",
-          "source_url": "https://boards.4chan.org/biz/thread/62914291",
-          "source_hint": "An anon shares a plan to keep buying Coinbase and SpaceX shares at lower prices."
-        },
-        {
-          "id": "biz-bubble",
-          "category": "trading",
-          "topic_zh": "泡沫看淡者",
-          "topic_en": "Everything Bubble Pop",
-          "text_zh": "每個/biz/ anon都以為自己係下一個Michael Burry，睇咗17分鐘YouTube就識畫個紅三角。話「THE EVERYTHING BUBBLE IS ABOUT TO POP」。個story講到用FRED chart預測38次 recession，個S&P Friday反而跌0.4%。",
-          "text_en_b1": "Every /biz/ anon thinks he is the next Michael Burry after watching a 17-minute YouTube video about credit spreads. He draws a red triangle on TradingView and says, “THE EVERYTHING BUBBLE IS ABOUT TO POP.” He has predicted 38 of the last two recessions, while the S&P dropped 0.4% on Friday.",
-          "text_en_b2": "Every /biz/ anonymous poster thinks he is the next Michael Burry after watching a 17-minute YouTube video about credit spreads. He draws a red triangle on TradingView and announces, “THE EVERYTHING BUBBLE IS ABOUT TO POP.” The story claims that a FRED chart predicted 38 recessions, although the S&P actually fell by only 0.4% on Friday. It is a perfect example of confident market commentary that sounds precise while remaining completely disconnected from reality.",
-          "text_en_c1": "Every /biz/ anonymous poster believes he is the next Michael Burry after watching a 17-minute YouTube video about credit spreads. He then draws a red triangle on TradingView and declares, 'THE EVERYTHING BUBBLE IS ABOUT TO POP.' His forecasting record is rather less impressive than his confidence: the story claims that he has successfully predicted 38 of the previous two recessions. Meanwhile, the S&P 500 fell by 0.4% on Friday. The contrast between dire predictions and an ordinary market session neatly captures the kind of confident amateur analysis that regularly circulates online.",
-          "text_en_c2": "Every anonymous poster on /biz/ fancies himself the next Michael Burry after watching a 17-minute YouTube video on credit spreads. He draws a red triangle on TradingView, announces with theatrical certainty that “THE EVERYTHING BUBBLE IS ABOUT TO POP,” and treats a chart resembling a bearish flag as financial insight. His forecasting record is, to put it generously, unconventional: he has supposedly predicted 38 of the last two recessions, an achievement that neatly demonstrates the difficulty of calling a collapse before it occurs. Meanwhile, the S&P fell by 0.4% on Friday, presumably far less dramatic than his imminent apocalypse. Confidence, in this forum, remains comfortably detached from calibration.",
-          "source_url": "https://boards.4chan.org/biz/thread/62908512",
-          "source_hint": "The post mocks amateur market doomsters who call every bubble the next big collapse."
-        },
-        {
-          "id": "blue-archive",
-          "category": "anime/culture",
-          "topic_zh": "Blue Archive週年",
-          "topic_en": "Blue Archive Anniversary",
-          "text_zh": "Blue Archive五週年。Crab game完成咗未？Pandemoniums event鍾唔鍾意？會唔會原諒Gehenna Heritage League？PvP status點？免費rolls抽到啲乜？",
-          "text_en_b1": "Blue Archive fifth anniversary. Did you finish the Crab game? Did you like the Pandemoniums event? Will you forgive the Gehenna Heritage League? What is the PvP status, and what did you get from the free rolls? These questions appeared in the anniversary thread on /v/.",
-          "text_en_b2": "Blue Archive is celebrating its fifth anniversary. Have you finished the Crab game yet, and did you enjoy the Pandemoniums event? More importantly, are you willing to forgive the Gehenna Heritage League now? I would also like to know the current PvP status and what rewards everyone managed to obtain from the free rolls. These questions appeared in the anniversary thread on /v/, and they cover just about everything players wanted to discuss during the celebration.",
-          "text_en_c1": "Blue Archive is celebrating its fifth anniversary, and the anniversary thread on /v/ was filled with the usual mixture of questions, complaints, and nostalgia. Did you manage to complete the Crab game? What did you make of the Pandemoniums event, and were you fond of it? More importantly, can you forgive the Gehenna Heritage League yet? The discussion also covered the current PvP status and the rewards obtained from the free rolls. Players appeared to compare their results, celebrate their pulls, and grumble about anything that had not gone their way.",
-          "text_en_c2": "Blue Archive is celebrating its fifth anniversary, so the anniversary thread on /v/ has naturally prompted a wide range of familiar questions. Has everyone finished the Crab game yet, or are certain missions still awaiting completion? Did the Pandemoniums event live up to expectations, and which elements were your favourites? More controversially, can players finally forgive the Gehenna Heritage League after everything that faction has done? Players are also asking about the current PvP status and what they managed to obtain from the free rolls. These may sound like routine seasonal queries, but, as every dedicated Blue Archive veteran knows, they are the essential business of commemorating another successful year.",
-          "source_url": "https://boards.4chan.org/v/thread/751759161",
-          "source_hint": "A Blue Archive anniversary thread asks about its events, PvP, and free rewards."
         }
       ]
     }
