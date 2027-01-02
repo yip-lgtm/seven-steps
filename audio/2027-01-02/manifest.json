@@ -1,0 +1,91 @@
+{
+  "date": "2027-01-02",
+  "voice": "alloy",
+  "model": "speech-02-hd",
+  "clips": [
+    {
+      "id": "trade-btc-50k",
+      "topic_en": "Short Below 50K",
+      "topic_zh": "比特幣五萬阻",
+      "category": "trading",
+      "files": {
+        "b1": "clip-trade-btc-50k-b1.mp3",
+        "b2": "clip-trade-btc-50k-b2.mp3",
+        "c1": "clip-trade-btc-50k-c1.mp3",
+        "c2": "clip-trade-btc-50k-c2.mp3"
+      }
+    },
+    {
+      "id": "trade-tsla-390",
+      "topic_en": "Tesla at 390",
+      "topic_zh": "特斯拉值三百九",
+      "category": "trading",
+      "files": {
+        "b1": "clip-trade-tsla-390-b1.mp3",
+        "b2": "clip-trade-tsla-390-b2.mp3",
+        "c1": "clip-trade-tsla-390-c1.mp3",
+        "c2": "clip-trade-tsla-390-c2.mp3"
+      }
+    },
+    {
+      "id": "eng-openai-math",
+      "topic_en": "AI Claims Math Proofs",
+      "topic_zh": "AI破解數學",
+      "category": "tech/ai",
+      "files": {
+        "b1": "clip-eng-openai-math-b1.mp3",
+        "b2": "clip-eng-openai-math-b2.mp3",
+        "c1": "clip-eng-openai-math-c1.mp3",
+        "c2": "clip-eng-openai-math-c2.mp3"
+      }
+    },
+    {
+      "id": "hk-iran-strikes",
+      "topic_en": "Major Iran Strikes",
+      "topic_zh": "美以空襲伊朗",
+      "category": "hk/news",
+      "files": {
+        "b1": "clip-hk-iran-strikes-b1.mp3",
+        "b2": "clip-hk-iran-strikes-b2.mp3",
+        "c1": "clip-hk-iran-strikes-c1.mp3",
+        "c2": "clip-hk-iran-strikes-c2.mp3"
+      }
+    },
+    {
+      "id": "fit-heavy-kettlebells",
+      "topic_en": "Heavy Kettlebell Carries",
+      "topic_zh": "重型壺鈴挑戰",
+      "category": "mma/fitness",
+      "files": {
+        "b1": "clip-fit-heavy-kettlebells-b1.mp3",
+        "b2": "clip-fit-heavy-kettlebells-b2.mp3",
+        "c1": "clip-fit-heavy-kettlebells-c1.mp3",
+        "c2": "clip-fit-heavy-kettlebells-c2.mp3"
+      }
+    },
+    {
+      "id": "anime-daily-habit",
+      "topic_en": "Anime Habit Returns",
+      "topic_zh": "重拾動漫習慣",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-anime-daily-habit-b1.mp3",
+        "b2": "clip-anime-daily-habit-b2.mp3",
+        "c1": "clip-anime-daily-habit-c1.mp3",
+        "c2": "clip-anime-daily-habit-c2.mp3"
+      }
+    },
+    {
+      "id": "anime-yuru-camp",
+      "topic_en": "Yuru Camp Rerewatch",
+      "topic_zh": "露營部重看",
+      "category": "anime/culture",
+      "files": {
+        "b1": "clip-anime-yuru-camp-b1.mp3",
+        "b2": "clip-anime-yuru-camp-b2.mp3",
+        "c1": "clip-anime-yuru-camp-c1.mp3",
+        "c2": "clip-anime-yuru-camp-c2.mp3"
+      }
+    }
+  ]
+}

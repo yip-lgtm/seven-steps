@@ -1,0 +1,97 @@
+{
+  "date": "2027-01-02",
+  "source": "ai",
+  "clips": [
+    {
+      "id": "trade-btc-50k",
+      "category": "trading",
+      "topic_zh": "比特幣五萬阻",
+      "topic_en": "Short Below 50K",
+      "text_zh": "我學識咗上次嘅教訓。以前喺50k long，而家淨係做空BTC。咁樣搞，Bitcoin就永遠唔會再升返50k above。基本上做空就係free money lol。\n不過真係咁撈？又係學費罷了。",
+      "text_en_b1": "I learned from my past mistakes, especially being long at 50k. Now I will simply short Bitcoin. Maybe Bitcoin will never trade above 50k again. That makes shorting it basically free money. It is a bold trade after losing on the previous side.",
+      "text_en_b2": "I have learned from my previous mistakes, particularly from being long Bitcoin at 50k. Now, my strategy is simply to short it, because that is where I believe I can make money. Maybe Bitcoin will never trade above 50k again, although I am not entirely sure about that. If it does, shorting at this level could be painfully expensive. Still, after losing on the opposite side, this is a bold trade. Free money, maybe, but probably another tuition fee in disguise.",
+      "text_en_c1": "I should have learned my lesson the first time I went long Bitcoin at 50k. Now, the plan is to short it and nothing else. If that works, Bitcoin will never trade above 50k again, which would make shorting it practically free money. Of course, if I take the opposite side of a failed thesis and end up paying tuition again, that is still tuition. Markets have a habit of embarrassing confident predictions, so I will remain cautiously sceptical while keeping my position open.",
+      "text_en_c2": "I have, after all, learned my lesson the hard way. Having been on the long side at 50k, I have concluded that the sensible course is to short Bitcoin and nothing else. On that logic, the asset will never trade above 50k again, which renders every short roughly free money, laughable as that sounds. It is a bold position, however, taken immediately after bleeding out on the opposite side of the trade. Whether the punts actually come good is another matter; more likely, this is simply tuition paid to the market for the privilege of holding the wrong opinion with such conviction.",
+      "source_url": "https://boards.4chan.org/biz/thread/63113151",
+      "source_hint": "An /biz/ post says the poster learned from being long BTC at 50k and now wants to short it."
+    },
+    {
+      "id": "trade-tsla-390",
+      "category": "trading",
+      "topic_zh": "特斯拉值三百九",
+      "topic_en": "Tesla at 390",
+      "text_zh": "連我都覺得驚喜，TSLA去到$390竟然仲算cheap。大家一路唱衰Elon，話FSD永遠唔會成功、Optimus根本唔存在，連space同rocket都係fake。\n但工程上呢套嘢有冇可能，睇返數據先啦。",
+      "text_en_b1": "This is surprising even for me, but apparently TSLA is still cheap at $390. Many people believe every claim by Elon Musk is fraud. They say FSD will never work, Optimus is not real, and SpaceX rockets are fake. The debate continues over whether Tesla is still undervalued.",
+      "text_en_b2": "Even I was surprised, but apparently TSLA at $390 is still cheap. People have spent years dismissing Elon Musk and treating every grand claim as fraudulent. They insist that FSD will never work, Optimus does not exist, and even SpaceX rockets are fake. Yet judging by the evidence, Tesla may still be undervalued. The debate is not simply about how exciting the technology sounds; it is whether the engineering and data can support the promises. Apparently, at $390, there is still room for optimism.",
+      "text_en_c1": "Even I was surprised that TSLA at $390 can still be described as cheap. For years, critics dismissed Elon Musk's claims as fraudulent, insisting that FSD would never work, Optimus was fictional, and even SpaceX rockets were fake. Yet, judging by the engineering rather than the rhetoric, some of these projects may genuinely be possible. Whether Tesla remains undervalued, however, depends on how much of the roadmap is deliverable in practice. A compelling product demonstration is one thing; a reliable, scalable business is another.",
+      "text_en_c2": "Even I was taken aback, yet somehow TSLA at $390 still counts as cheap, which tells you how much the consensus has shifted. For years the bears have dismissed every claim Elon Musk has made: that FSD would never work, that Optimus was never more than a slide-deck fantasy, that even the SpaceX rockets were elaborate fakery. And yet the engineering, whatever one thinks of the personalities involved, has a way of quietly vindicating itself. Rather than argue from the sidelines, I would rather examine the numbers, since the data has a habit of embarrassing the sceptics. Whether the valuation still leaves room to run is the question worth asking.",
+      "source_url": "https://boards.4chan.org/biz/thread/63117693",
+      "source_hint": "An /biz/ post questions whether TSLA is still cheap at $390 despite criticism of Musk's claims."
+    },
+    {
+      "id": "eng-openai-math",
+      "category": "tech/ai",
+      "topic_zh": "AI破解數學",
+      "topic_en": "AI Claims Math Proofs",
+      "text_zh": "UH OH，數學界受唔住啦。OpenAI未公開嘅internal model突然drop咗22 million lines of proofs，講到Navier-Stokes、Langlands同black hole physics。仲話solve咗million dollar fluid problem、disprove cosmic censorship，proof全部有Lean code。\n靠AI續命嗰下，可能真係快嚟。",
+      "text_en_b1": "OpenAI's unreleased internal model has apparently produced 22 million lines of mathematical proofs. The claims include Navier-Stokes, Langlands, and black hole physics. It also claims to solve the million-dollar fluid problem and disprove cosmic censorship. Full papers and Lean code were linked.",
+      "text_en_b2": "Oh no, the mathematics world may not be ready for this. OpenAI’s unreleased internal model has apparently generated 22 million lines of mathematical proofs, covering areas including Navier–Stokes, Langlands, and black-hole physics. It also claims to have solved the million-dollar fluid problem and disproved cosmic censorship. Although extraordinary claims naturally require careful verification, the model reportedly linked full papers and Lean code, which would allow researchers to check the results. AI may soon be keeping the whole field alive.",
+      "text_en_c1": "Uh oh, the mathematics world may be in trouble. OpenAI's unreleased internal model has apparently generated 22 million lines of proofs, ranging across Navier-Stokes, Langlands, and black-hole physics. It also claims to have solved the million-dollar fluid problem and disproved cosmic censorship, with the complete papers and Lean code linked. If these results withstand scrutiny, the implications for research would be considerable. The prospect that AI could keep the profession alive is no longer purely speculative.",
+      "text_en_c2": "Uh oh, the mathematicians are not going to be pleased. OpenAI's unreleased internal model has, apparently, dropped twenty-two million lines of mathematical proofs, spanning Navier-Stokes, Langlands and black hole physics. It further claims to have solved the million-dollar fluid problem and to have disproved cosmic censorship. The papers were linked, and every proof came with its Lean formalisation, which is the detail that ought to make the sceptics sit up and take notice. If the machinery is this close to breaking into the literature, the field may find itself considerably reshaped in the very near future.",
+      "source_url": "https://boards.4chan.org/g/thread/110762498",
+      "source_hint": "A /g/ post links an OpenAI repository claiming a model generated major mathematical proofs."
+    },
+    {
+      "id": "hk-iran-strikes",
+      "category": "hk/news",
+      "topic_zh": "美以空襲伊朗",
+      "topic_en": "Major Iran Strikes",
+      "text_zh": "IT'S HAPPENING。美國同Israel今日對Iran多個target發動major strikes。\n油價同futures應該即刻有reaction。香港個細市場就唔好整到太刺激，靠AI續命。",
+      "text_en_b1": "The US and Israel have launched major strikes against multiple targets in Iran. The development was posted as breaking news. Markets may react quickly, especially oil and futures, while smaller markets will monitor the wider risk.",
+      "text_en_b2": "It is happening: the United States and Israel have launched major strikes against several targets in Iran. The news was posted as breaking coverage, so oil prices and futures markets will probably react almost immediately. Hong Kong’s relatively small market should avoid getting too shaken up by the initial volatility, although broader risk could still spread through global trading. For now, I will keep an eye on the headlines and hope that AI can keep the day going.",
+      "text_en_c1": "It is happening: the United States and Israel have launched major strikes against multiple targets in Iran. The news was posted as a developing breaking story, so oil prices and futures markets will probably react quickly, with volatility spreading well beyond the immediate targets. Hong Kong's relatively small market may experience less dramatic movement, but the wider geopolitical risk remains difficult to ignore. Until the scale and consequences become clearer, it would be unwise to assume that markets will price in anything beyond the initial shock.",
+      "text_en_c2": "It is happening. The United States and Israel have launched major strikes against multiple targets across Iran, and the story went out as breaking news, which tells you how quickly the situation was judged to have escalated. Markets will almost certainly react within minutes; oil and the futures complex are the obvious place to watch, since anything that threatens the Strait of Hormuz carries consequences far beyond the region itself. Hong Kong's thinner, less liquid markets are unlikely to be spared a jitter, though local investors may take some comfort from the fact that the wider trend has, for the moment, been an extended retreat rather than a sharp reversal.",
+      "source_url": "https://boards.4chan.org/pol/thread/548682133",
+      "source_hint": "A /pol/ post reports major US and Israeli strikes against several targets in Iran."
+    },
+    {
+      "id": "fit-heavy-kettlebells",
+      "category": "mma/fitness",
+      "topic_zh": "重型壺鈴挑戰",
+      "topic_en": "Heavy Kettlebell Carries",
+      "text_zh": "點解我哋去嘅gym，啲kettlebell全部max out喺60lb？我係skinnyfat dyel，練咗幾個月已經可以farmers carry 60s。普通gym應該至少有100lb，最好200lb先夠我用。\n肥仔信今日又叫我去做gym，救。",
+      "text_en_b1": "Why do all the gyms I visit max out their kettlebells around 60 pounds? I am a skinnyfat dyel, and after only a few months of lifting, I already do farmer carries with 60s. Surely every normal gym should have at least 100-pound kettlebells, preferably 200-pound ones for carries.",
+      "text_en_b2": "Why do all the gyms I visit stop at around 60-pound kettlebells? I am a skinny-fat dyel, yet after only a few months of training, I can already perform farmer’s carries with 60s. A decent gym should at least offer 100-pound bells, preferably 200-pound versions for serious carries. Having to drag heavy equipment around the floor feels absurd when the selection is so limited. Anyway, Fat Guy’s Fitness called me to the gym again today, so I suppose I should go. Help me.",
+      "text_en_c1": "Why do all the gyms I visit top out at roughly 60-pound kettlebells? I am a skinny-fat dyel, and after only a few months of training, I can already perform farmer's carries with 60s. Surely an ordinary serious gym should stock at least 100-pound bells, while 200-pound versions would be ideal for heavy carries. If the equipment is unavailable, I can adapt the exercise, but it makes progression frustrating. My fat friend has once again invited me to the gym today, so naturally I am going.",
+      "text_en_c2": "Why does every single gym I visit top out its kettlebell rack at sixty pounds? I am, by any reasonable definition, a skinnyfat dyel, and after only a few months of lifting I was already hoisting sixty-pound bells for farmer's carries. A perfectly ordinary gym ought to stock at least a hundred-pound pair, and preferably two hundred, which is the weight you actually need if you intend to walk any serious distance with them. There is no point pretending these are cutting-edge facilities if the heaviest implement available cannot be carried across a car park. Still, the fat friend has ordered me back to the gym today, so I suppose I shall go and make do.",
+      "source_url": "https://boards.4chan.org/fit/thread/77679567",
+      "source_hint": "A /fit/ post complains that gyms lack heavy kettlebells for farmer carries."
+    },
+    {
+      "id": "anime-daily-habit",
+      "category": "anime/culture",
+      "topic_zh": "重拾動漫習慣",
+      "topic_en": "Anime Habit Returns",
+      "text_zh": "2027 Power Level。我想increase，或者返返以前睇anime、讀manga嘅光輝時代。呢幾年跌得太離譜，一年只係追幾套seasonal。\n其實大家係靠咩維持返日常習慣？我想每日都接觸少少Japanese media，再返Gundam 00都得。",
+      "text_en_b1": "I want to return to my former glory of watching anime and reading manga. For years, I only watched a few seasonal shows each year. What keeps you coming back, and how do you maintain the habit? I simply want to experience some Japanese media daily, even in small amounts.",
+      "text_en_b2": "A 2027 power level would be impressive. I want to increase my anime consumption and return to the glorious days of watching shows and reading manga. In recent years, my habits have fallen apart badly, and I have followed only a handful of seasonal series each year. So what actually keeps you coming back? I would like to spend a little time with Japanese media every day, even if it is only a few episodes or chapters.",
+      "text_en_c1": "It is time for my 2027 power level to increase, or perhaps to revive the glorious era when I regularly watched anime and read manga. Over the past few years, my consumption has fallen absurdly; I now follow only a handful of seasonal series each year. What actually keeps people returning to these hobbies and sustaining a daily routine? I would be content to engage with some Japanese media every day, even if the amount is modest. Rereading Gundam 00 would certainly be a respectable place to start.",
+      "text_en_c2": "Two thousand and twenty-seven power level. I want to get back into the habit, to return to the halcyon days of anime and manga, because the past few years have been an utter rout: a handful of seasonal shows and almost nothing else. Looking back, what actually keeps you coming back to Japanese media day after day? I am not seeking some grand recommitment to the medium, merely a little contact each day, something small and sustainable, and if that happens to be Gundam 00 again then so much the better. Any suggestions for what might stick would be welcome.",
+      "source_url": "https://boards.4chan.org/a/thread/293181837",
+      "source_hint": "An /a/ thread asks how former anime and manga fans can rebuild a daily reading and watching habit."
+    },
+    {
+      "id": "anime-yuru-camp",
+      "category": "anime/culture",
+      "topic_zh": "露營部重看",
+      "topic_en": "Yuru Camp Rerewatch",
+      "text_zh": "Yuru Camp Rerewatch。Christmas time到啦，所以而家睇緊Campmas arc！Rin第一次同所有Yurus group camp，去到season one嘅final arc。\nConfirmed，Santa第一助手就係Yuru lol。",
+      "text_en_b1": "It is Christmas time, so we are watching the Campmas arc of Yuru Camp. Rin is going on her first group camping trip with all the Yurus. This is the final arc of season one. Santa's number-one helper is confirmed to be a Yuru.",
+      "text_en_b2": "It is time for another Yuru Camp rewatch. Because it is Christmas, I am currently watching the Campmas arc, in which Rin joins the entire group of Yurus for her first proper camping trip. This adventure marks the final arc of season one, making it a particularly fitting part of the series to revisit. Although the warm atmosphere and comedy remain as charming as ever, the holiday setting also fits the club perfectly. Santa’s number-one helper has now been confirmed to be a Yuru.",
+      "text_en_c1": "It is time for a Yuru Camp rewatch, since Christmas has arrived and I am currently making my way through the Campmas arc. This instalment follows Rin joining all of the Yurus for her first group camping trip, and it concludes the final arc of season one. The warmth of the series continues to make this an ideal festive rewatch. One point, at least, is now confirmed beyond dispute: Santa's number-one helper is a Yuru. Seasonal television has rarely delivered a more fitting conclusion.",
+      "text_en_c2": "Yuru Camp rewatch, as the festive season duly arrives. We are currently working through the Campmas arc, which is the Christmas instalment, and it is a genuine pleasure to see Rin joining the entire Yuru contingent for her first proper group camping trip, a full excursion with the people she has quietly admired from a distance for so long. It also marks the closing arc of season one, and by the time the credits roll the series has done something rather clever: it has made a handful ofintroverts, each of them convinced they are entirely alone in the world, realise they were standing next to one another all along. And confirmed, Santa's number-one helper is, of course, a Yuru.",
+      "source_url": "https://boards.4chan.org/a/thread/293006388",
+      "source_hint": "An /a/ post celebrates a Yuru Camp rewatch of the season-one Christmas camping arc."
+    }
+  ]
+}

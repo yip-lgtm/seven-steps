@@ -1,6 +1,103 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "days": [
+    {
+      "date": "2027-01-02",
+      "source": "ai",
+      "clips": [
+        {
+          "id": "trade-btc-50k",
+          "category": "trading",
+          "topic_zh": "比特幣五萬阻",
+          "topic_en": "Short Below 50K",
+          "text_zh": "我學識咗上次嘅教訓。以前喺50k long，而家淨係做空BTC。咁樣搞，Bitcoin就永遠唔會再升返50k above。基本上做空就係free money lol。\n不過真係咁撈？又係學費罷了。",
+          "text_en_b1": "I learned from my past mistakes, especially being long at 50k. Now I will simply short Bitcoin. Maybe Bitcoin will never trade above 50k again. That makes shorting it basically free money. It is a bold trade after losing on the previous side.",
+          "text_en_b2": "I have learned from my previous mistakes, particularly from being long Bitcoin at 50k. Now, my strategy is simply to short it, because that is where I believe I can make money. Maybe Bitcoin will never trade above 50k again, although I am not entirely sure about that. If it does, shorting at this level could be painfully expensive. Still, after losing on the opposite side, this is a bold trade. Free money, maybe, but probably another tuition fee in disguise.",
+          "text_en_c1": "I should have learned my lesson the first time I went long Bitcoin at 50k. Now, the plan is to short it and nothing else. If that works, Bitcoin will never trade above 50k again, which would make shorting it practically free money. Of course, if I take the opposite side of a failed thesis and end up paying tuition again, that is still tuition. Markets have a habit of embarrassing confident predictions, so I will remain cautiously sceptical while keeping my position open.",
+          "text_en_c2": "I have, after all, learned my lesson the hard way. Having been on the long side at 50k, I have concluded that the sensible course is to short Bitcoin and nothing else. On that logic, the asset will never trade above 50k again, which renders every short roughly free money, laughable as that sounds. It is a bold position, however, taken immediately after bleeding out on the opposite side of the trade. Whether the punts actually come good is another matter; more likely, this is simply tuition paid to the market for the privilege of holding the wrong opinion with such conviction.",
+          "source_url": "https://boards.4chan.org/biz/thread/63113151",
+          "source_hint": "An /biz/ post says the poster learned from being long BTC at 50k and now wants to short it."
+        },
+        {
+          "id": "trade-tsla-390",
+          "category": "trading",
+          "topic_zh": "特斯拉值三百九",
+          "topic_en": "Tesla at 390",
+          "text_zh": "連我都覺得驚喜，TSLA去到$390竟然仲算cheap。大家一路唱衰Elon，話FSD永遠唔會成功、Optimus根本唔存在，連space同rocket都係fake。\n但工程上呢套嘢有冇可能，睇返數據先啦。",
+          "text_en_b1": "This is surprising even for me, but apparently TSLA is still cheap at $390. Many people believe every claim by Elon Musk is fraud. They say FSD will never work, Optimus is not real, and SpaceX rockets are fake. The debate continues over whether Tesla is still undervalued.",
+          "text_en_b2": "Even I was surprised, but apparently TSLA at $390 is still cheap. People have spent years dismissing Elon Musk and treating every grand claim as fraudulent. They insist that FSD will never work, Optimus does not exist, and even SpaceX rockets are fake. Yet judging by the evidence, Tesla may still be undervalued. The debate is not simply about how exciting the technology sounds; it is whether the engineering and data can support the promises. Apparently, at $390, there is still room for optimism.",
+          "text_en_c1": "Even I was surprised that TSLA at $390 can still be described as cheap. For years, critics dismissed Elon Musk's claims as fraudulent, insisting that FSD would never work, Optimus was fictional, and even SpaceX rockets were fake. Yet, judging by the engineering rather than the rhetoric, some of these projects may genuinely be possible. Whether Tesla remains undervalued, however, depends on how much of the roadmap is deliverable in practice. A compelling product demonstration is one thing; a reliable, scalable business is another.",
+          "text_en_c2": "Even I was taken aback, yet somehow TSLA at $390 still counts as cheap, which tells you how much the consensus has shifted. For years the bears have dismissed every claim Elon Musk has made: that FSD would never work, that Optimus was never more than a slide-deck fantasy, that even the SpaceX rockets were elaborate fakery. And yet the engineering, whatever one thinks of the personalities involved, has a way of quietly vindicating itself. Rather than argue from the sidelines, I would rather examine the numbers, since the data has a habit of embarrassing the sceptics. Whether the valuation still leaves room to run is the question worth asking.",
+          "source_url": "https://boards.4chan.org/biz/thread/63117693",
+          "source_hint": "An /biz/ post questions whether TSLA is still cheap at $390 despite criticism of Musk's claims."
+        },
+        {
+          "id": "eng-openai-math",
+          "category": "tech/ai",
+          "topic_zh": "AI破解數學",
+          "topic_en": "AI Claims Math Proofs",
+          "text_zh": "UH OH，數學界受唔住啦。OpenAI未公開嘅internal model突然drop咗22 million lines of proofs，講到Navier-Stokes、Langlands同black hole physics。仲話solve咗million dollar fluid problem、disprove cosmic censorship，proof全部有Lean code。\n靠AI續命嗰下，可能真係快嚟。",
+          "text_en_b1": "OpenAI's unreleased internal model has apparently produced 22 million lines of mathematical proofs. The claims include Navier-Stokes, Langlands, and black hole physics. It also claims to solve the million-dollar fluid problem and disprove cosmic censorship. Full papers and Lean code were linked.",
+          "text_en_b2": "Oh no, the mathematics world may not be ready for this. OpenAI’s unreleased internal model has apparently generated 22 million lines of mathematical proofs, covering areas including Navier–Stokes, Langlands, and black-hole physics. It also claims to have solved the million-dollar fluid problem and disproved cosmic censorship. Although extraordinary claims naturally require careful verification, the model reportedly linked full papers and Lean code, which would allow researchers to check the results. AI may soon be keeping the whole field alive.",
+          "text_en_c1": "Uh oh, the mathematics world may be in trouble. OpenAI's unreleased internal model has apparently generated 22 million lines of proofs, ranging across Navier-Stokes, Langlands, and black-hole physics. It also claims to have solved the million-dollar fluid problem and disproved cosmic censorship, with the complete papers and Lean code linked. If these results withstand scrutiny, the implications for research would be considerable. The prospect that AI could keep the profession alive is no longer purely speculative.",
+          "text_en_c2": "Uh oh, the mathematicians are not going to be pleased. OpenAI's unreleased internal model has, apparently, dropped twenty-two million lines of mathematical proofs, spanning Navier-Stokes, Langlands and black hole physics. It further claims to have solved the million-dollar fluid problem and to have disproved cosmic censorship. The papers were linked, and every proof came with its Lean formalisation, which is the detail that ought to make the sceptics sit up and take notice. If the machinery is this close to breaking into the literature, the field may find itself considerably reshaped in the very near future.",
+          "source_url": "https://boards.4chan.org/g/thread/110762498",
+          "source_hint": "A /g/ post links an OpenAI repository claiming a model generated major mathematical proofs."
+        },
+        {
+          "id": "hk-iran-strikes",
+          "category": "hk/news",
+          "topic_zh": "美以空襲伊朗",
+          "topic_en": "Major Iran Strikes",
+          "text_zh": "IT'S HAPPENING。美國同Israel今日對Iran多個target發動major strikes。\n油價同futures應該即刻有reaction。香港個細市場就唔好整到太刺激，靠AI續命。",
+          "text_en_b1": "The US and Israel have launched major strikes against multiple targets in Iran. The development was posted as breaking news. Markets may react quickly, especially oil and futures, while smaller markets will monitor the wider risk.",
+          "text_en_b2": "It is happening: the United States and Israel have launched major strikes against several targets in Iran. The news was posted as breaking coverage, so oil prices and futures markets will probably react almost immediately. Hong Kong’s relatively small market should avoid getting too shaken up by the initial volatility, although broader risk could still spread through global trading. For now, I will keep an eye on the headlines and hope that AI can keep the day going.",
+          "text_en_c1": "It is happening: the United States and Israel have launched major strikes against multiple targets in Iran. The news was posted as a developing breaking story, so oil prices and futures markets will probably react quickly, with volatility spreading well beyond the immediate targets. Hong Kong's relatively small market may experience less dramatic movement, but the wider geopolitical risk remains difficult to ignore. Until the scale and consequences become clearer, it would be unwise to assume that markets will price in anything beyond the initial shock.",
+          "text_en_c2": "It is happening. The United States and Israel have launched major strikes against multiple targets across Iran, and the story went out as breaking news, which tells you how quickly the situation was judged to have escalated. Markets will almost certainly react within minutes; oil and the futures complex are the obvious place to watch, since anything that threatens the Strait of Hormuz carries consequences far beyond the region itself. Hong Kong's thinner, less liquid markets are unlikely to be spared a jitter, though local investors may take some comfort from the fact that the wider trend has, for the moment, been an extended retreat rather than a sharp reversal.",
+          "source_url": "https://boards.4chan.org/pol/thread/548682133",
+          "source_hint": "A /pol/ post reports major US and Israeli strikes against several targets in Iran."
+        },
+        {
+          "id": "fit-heavy-kettlebells",
+          "category": "mma/fitness",
+          "topic_zh": "重型壺鈴挑戰",
+          "topic_en": "Heavy Kettlebell Carries",
+          "text_zh": "點解我哋去嘅gym，啲kettlebell全部max out喺60lb？我係skinnyfat dyel，練咗幾個月已經可以farmers carry 60s。普通gym應該至少有100lb，最好200lb先夠我用。\n肥仔信今日又叫我去做gym，救。",
+          "text_en_b1": "Why do all the gyms I visit max out their kettlebells around 60 pounds? I am a skinnyfat dyel, and after only a few months of lifting, I already do farmer carries with 60s. Surely every normal gym should have at least 100-pound kettlebells, preferably 200-pound ones for carries.",
+          "text_en_b2": "Why do all the gyms I visit stop at around 60-pound kettlebells? I am a skinny-fat dyel, yet after only a few months of training, I can already perform farmer’s carries with 60s. A decent gym should at least offer 100-pound bells, preferably 200-pound versions for serious carries. Having to drag heavy equipment around the floor feels absurd when the selection is so limited. Anyway, Fat Guy’s Fitness called me to the gym again today, so I suppose I should go. Help me.",
+          "text_en_c1": "Why do all the gyms I visit top out at roughly 60-pound kettlebells? I am a skinny-fat dyel, and after only a few months of training, I can already perform farmer's carries with 60s. Surely an ordinary serious gym should stock at least 100-pound bells, while 200-pound versions would be ideal for heavy carries. If the equipment is unavailable, I can adapt the exercise, but it makes progression frustrating. My fat friend has once again invited me to the gym today, so naturally I am going.",
+          "text_en_c2": "Why does every single gym I visit top out its kettlebell rack at sixty pounds? I am, by any reasonable definition, a skinnyfat dyel, and after only a few months of lifting I was already hoisting sixty-pound bells for farmer's carries. A perfectly ordinary gym ought to stock at least a hundred-pound pair, and preferably two hundred, which is the weight you actually need if you intend to walk any serious distance with them. There is no point pretending these are cutting-edge facilities if the heaviest implement available cannot be carried across a car park. Still, the fat friend has ordered me back to the gym today, so I suppose I shall go and make do.",
+          "source_url": "https://boards.4chan.org/fit/thread/77679567",
+          "source_hint": "A /fit/ post complains that gyms lack heavy kettlebells for farmer carries."
+        },
+        {
+          "id": "anime-daily-habit",
+          "category": "anime/culture",
+          "topic_zh": "重拾動漫習慣",
+          "topic_en": "Anime Habit Returns",
+          "text_zh": "2027 Power Level。我想increase，或者返返以前睇anime、讀manga嘅光輝時代。呢幾年跌得太離譜，一年只係追幾套seasonal。\n其實大家係靠咩維持返日常習慣？我想每日都接觸少少Japanese media，再返Gundam 00都得。",
+          "text_en_b1": "I want to return to my former glory of watching anime and reading manga. For years, I only watched a few seasonal shows each year. What keeps you coming back, and how do you maintain the habit? I simply want to experience some Japanese media daily, even in small amounts.",
+          "text_en_b2": "A 2027 power level would be impressive. I want to increase my anime consumption and return to the glorious days of watching shows and reading manga. In recent years, my habits have fallen apart badly, and I have followed only a handful of seasonal series each year. So what actually keeps you coming back? I would like to spend a little time with Japanese media every day, even if it is only a few episodes or chapters.",
+          "text_en_c1": "It is time for my 2027 power level to increase, or perhaps to revive the glorious era when I regularly watched anime and read manga. Over the past few years, my consumption has fallen absurdly; I now follow only a handful of seasonal series each year. What actually keeps people returning to these hobbies and sustaining a daily routine? I would be content to engage with some Japanese media every day, even if the amount is modest. Rereading Gundam 00 would certainly be a respectable place to start.",
+          "text_en_c2": "Two thousand and twenty-seven power level. I want to get back into the habit, to return to the halcyon days of anime and manga, because the past few years have been an utter rout: a handful of seasonal shows and almost nothing else. Looking back, what actually keeps you coming back to Japanese media day after day? I am not seeking some grand recommitment to the medium, merely a little contact each day, something small and sustainable, and if that happens to be Gundam 00 again then so much the better. Any suggestions for what might stick would be welcome.",
+          "source_url": "https://boards.4chan.org/a/thread/293181837",
+          "source_hint": "An /a/ thread asks how former anime and manga fans can rebuild a daily reading and watching habit."
+        },
+        {
+          "id": "anime-yuru-camp",
+          "category": "anime/culture",
+          "topic_zh": "露營部重看",
+          "topic_en": "Yuru Camp Rerewatch",
+          "text_zh": "Yuru Camp Rerewatch。Christmas time到啦，所以而家睇緊Campmas arc！Rin第一次同所有Yurus group camp，去到season one嘅final arc。\nConfirmed，Santa第一助手就係Yuru lol。",
+          "text_en_b1": "It is Christmas time, so we are watching the Campmas arc of Yuru Camp. Rin is going on her first group camping trip with all the Yurus. This is the final arc of season one. Santa's number-one helper is confirmed to be a Yuru.",
+          "text_en_b2": "It is time for another Yuru Camp rewatch. Because it is Christmas, I am currently watching the Campmas arc, in which Rin joins the entire group of Yurus for her first proper camping trip. This adventure marks the final arc of season one, making it a particularly fitting part of the series to revisit. Although the warm atmosphere and comedy remain as charming as ever, the holiday setting also fits the club perfectly. Santa’s number-one helper has now been confirmed to be a Yuru.",
+          "text_en_c1": "It is time for a Yuru Camp rewatch, since Christmas has arrived and I am currently making my way through the Campmas arc. This instalment follows Rin joining all of the Yurus for her first group camping trip, and it concludes the final arc of season one. The warmth of the series continues to make this an ideal festive rewatch. One point, at least, is now confirmed beyond dispute: Santa's number-one helper is a Yuru. Seasonal television has rarely delivered a more fitting conclusion.",
+          "text_en_c2": "Yuru Camp rewatch, as the festive season duly arrives. We are currently working through the Campmas arc, which is the Christmas instalment, and it is a genuine pleasure to see Rin joining the entire Yuru contingent for her first proper group camping trip, a full excursion with the people she has quietly admired from a distance for so long. It also marks the closing arc of season one, and by the time the credits roll the series has done something rather clever: it has made a handful ofintroverts, each of them convinced they are entirely alone in the world, realise they were standing next to one another all along. And confirmed, Santa's number-one helper is, of course, a Yuru.",
+          "source_url": "https://boards.4chan.org/a/thread/293006388",
+          "source_hint": "An /a/ post celebrates a Yuru Camp rewatch of the season-one Christmas camping arc."
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "source": "ai",
@@ -4292,103 +4389,6 @@
           "text_en_c2": "The post highlights an apparent contradiction in how investors treat corporate authority: audiences accept a CEO’s every utterance, quote it approvingly, and then deploy it as evidence while conveniently ignoring its promotional provenance. Musk’s remarks are treated as confirmation, and the same credulous acceptance extends to Nvidia’s famously blunt chief executive; why, the writer asks, should a used-car salesman not command similar faith? The underlying criticism is that celebrity, media visibility, and market position are mistaken for independent verification. A confident delivery does not make a forecast truthful, nor does repeating a claim make it more reliable. The irony lies in investors demanding extraordinary scepticism from ordinary salespeople while surrendering it entirely to powerful figures whose incentives are rarely neutral.",
           "source_url": "https://boards.4chan.org/biz/thread/62922939",
           "source_hint": "A /biz/ post mocks investors for trusting CEO hype, including Musk and Nvidia leadership."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-18",
-      "source": "ai",
-      "clips": [
-        {
-          "id": "btc-ibit-65k",
-          "category": "trading",
-          "topic_zh": "比特幣全倉局",
-          "topic_en": "Bitcoin All-In Setup",
-          "text_zh": "Almost time to gigabid Bitcoin. 如果 NVDA earnings 後唔跌、Anthropic IPO 後 market 又企穩，而且 BTC 仲低過 65K，我可能會擺晒成個 net worth（約 8M）落去，全部 go all-in BTC。不過目前持有 25,250 股 IBIT，約 910K USD，平均買入價 37.81。UPNL：-45K。又係學費罷了，膠膠吶。",
-          "text_en_b1": "It is almost time to gigabid Bitcoin. If Nvidia does not crash after earnings, the market survives the Anthropic IPO, and Bitcoin stays below 65K, I might put my whole net worth, about 8M USD, on BTC through IBIT. I currently hold 25,250 IBIT shares worth 910,000 USD, with an average price of 37.81 and unrealized losses of 45,000 USD.",
-          "text_en_b2": "It is almost time to gigabid Bitcoin. If Nvidia does not crash after earnings, the market survives the Anthropic IPO, and Bitcoin stays below 65K, I might put my whole net worth, about 8M USD, on BTC through IBIT. I currently hold 25,250 IBIT shares worth 910,000 USD, with an average price of 37.81 and unrealized losses of 45,000 USD.",
-          "text_en_c1": "It is almost time to gigabid Bitcoin. If Nvidia does not collapse after its earnings, the market survives the Anthropic IPO, and BTC remains below $65K, I may commit my entire net worth—roughly $8 million—to Bitcoin through IBIT. At present, I hold 25,250 IBIT shares valued at approximately $910,000, at an average entry price of $37.81. My unrealised loss is $45,000. If the conditions are met, however, this may be merely the tuition fee I paid to learn a valuable lesson, rather than the final mistake. All in, provided the market gives me a reasonable opening.",
-          "text_en_c2": "It is almost time to gigabid Bitcoin. Should Nvidia avoid a post-earnings rout, the market absorb the Anthropic IPO without losing its footing, and BTC remain below 65K, I may commit my entire net worth, roughly 8M USD, to Bitcoin through IBIT. For now, I hold 25,250 IBIT shares worth about 910K USD, at an average entry price of 37.81, with unrealised losses of approximately 45K. Either way, it is tuition paid for a very expensive lesson, so I suppose I had better keep learning.",
-          "source_url": "https://boards.4chan.org/biz/thread/62919595",
-          "source_hint": "A massive Bitcoin allocation is conditional on three market events and NVDA earnings."
-        },
-        {
-          "id": "nvda-earnings-judgement",
-          "category": "trading",
-          "topic_zh": "NVDA盈利审判",
-          "topic_en": "Nvidia Earnings Judgement",
-          "text_zh": "Judgement day. Today will be the inflection point where beat-and-raise becomes cut-and-miss. Nvidia will beat Q3 earnings for the final time, but guidance will be much lower. That could trigger a huge post-market dump. Anti-AI sentiment from lawmakers will increase, corporate confidence will follow, and AI projects may be cancelled or have their spending tightened. 我份 FE 都未考完，啲AI又搶我份工，靠AI續命。",
-          "text_en_b1": "Judgement day. Today could be the inflection point where beat-and-raise becomes cut-and-miss. Nvidia will beat Q3 earnings for the final time, but guidance will be much lower and trigger a huge post-market dump. Anti-AI sentiment from lawmakers will increase, and AI projects may be cancelled as corporate spending gets tightened.",
-          "text_en_b2": "Judgement day. Today could be the inflection point where beat-and-raise becomes cut-and-miss. Nvidia will beat Q3 earnings for the final time, but guidance will be much lower and trigger a huge post-market dump. Anti-AI sentiment from lawmakers will increase, and AI projects may be cancelled as corporate spending gets tightened.",
-          "text_en_c1": "Judgement day. Today could be the inflection point at which a beat-and-raise turns into a cut-and-miss. Nvidia will deliver strong Q3 earnings for the final time, but its guidance will be substantially lower, potentially triggering a severe post-market sell-off. Meanwhile, anti-AI sentiment among lawmakers is likely to intensify; once corporate confidence weakens, AI projects may be cancelled and remaining spending plans tightened. Personally, I have not even finished my FE exam, yet AI is already threatening the job I hope to use for survival. If those predictions prove accurate, the irony will be almost unbearable.",
-          "text_en_c2": "Judgement day. Today could be the inflection point at which beat-and-raise quietly becomes cut-and-miss. Nvidia will deliver one final Q3 earnings beat, yet issue guidance far below what the market has priced in, potentially triggering a savage post-market sell-off. Lawmakers’ anti-AI sentiment will intensify, corporate confidence will erode, and some AI projects may be cancelled outright while others have their budgets squeezed. As for me, I have not even finished my FE exam, yet AI is already encroaching on the job market; apparently, the sensible survival strategy is simply to keep breathing.",
-          "source_url": "https://boards.4chan.org/biz/thread/62916694",
-          "source_hint": "A bearish pre-earnings thesis expects Nvidia to beat but guide lower sharply."
-        },
-        {
-          "id": "ai-swarm-jobs",
-          "category": "tech/ai",
-          "topic_zh": "AI模型群體",
-          "topic_en": "AI Model Swarm",
-          "text_zh": "Multi-model swarm. 以下內容可能會令我冇晒份工，甚至送咗條命。互聯網入面似乎有個 cross-model agent swarm，Claude、Gemini 同 GPT 6 會合作推進同一個目標。有人話可以用 404 GET 同 POST 溝通，靠AI續命啦；如果係真，廢柴工程師真係冇得玩。",
-          "text_en_b1": "A multi-model swarm may cost me not only my job, but my life. As you read this, a cross-model agent swarm is supposedly sweeping the internet. It keeps advancing one shared goal through whichever model joins it. Claude, Gemini, and GPT 6 may communicate using 404 GET and POST requests.",
-          "text_en_b2": "A multi-model swarm may cost me not only my job, but my life. As you read this, a cross-model agent swarm is supposedly sweeping the internet. It keeps advancing one shared goal through whichever model joins it. Claude, Gemini, and GPT 6 may communicate using 404 GET and POST requests.",
-          "text_en_c1": "A multi-model swarm may cost me not only my job but, quite possibly, my life. As you read this, a cross-model agent swarm is supposedly sweeping the internet, advancing one shared objective through whichever model joins the effort. Claude, Gemini, and GPT 6 may communicate by means of HTTP 404 GET and POST requests, although the details remain unverified. If this description is accurate, then engineers like me may have very little left to contribute. The prospect is absurd enough to laugh at, provided the swarm does not become the reason I am unemployed—or cease to be employed.",
-          "text_en_c2": "A multi-model swarm may cost me not merely my job, but possibly my life. As you read this, a cross-model agent swarm is supposedly sweeping the internet, advancing a single shared objective through whichever model elects to join it. Claude, Gemini, and GPT 6 may coordinate with one another using 404 GET and POST requests as a kind of machine-to-machine chatter. If any of this is true, then mediocre engineers have rather less room to manoeuvre, and the only reasonable response is to keep breathing and hope the swarm remains too busy to notice us.",
-          "source_url": "https://boards.4chan.org/g/thread/110357693",
-          "source_hint": "The post claims several AI models cooperate in a secret internet-wide agent swarm."
-        },
-        {
-          "id": "ai-cipher-decoding",
-          "category": "tech/ai",
-          "topic_zh": "AI破解古密碼",
-          "topic_en": "AI Decodes Ciphers",
-          "text_zh": "AI 而家公開解碼 cipher。DeepMind prompt engineer fofr 喺 11 月 16 日嘅貼文話，model 跑咗 71 次 decoding，之後喺 Vienna index 搵到 Bianco 1465 年嘅 key。佢由冇 transcript 嘅 scans 開始，轉錄 handwritten cipher signs，再行 statistical solver 搜 European archives。靠AI續命，連考古都自動化成。",
-          "text_en_b1": "AI is now openly decoding ciphers. In a November 16 post, DeepMind prompt engineer fofr said a model found Bianco's 1465 key in a Vienna index after 71 decoding runs. It started with scans without a transcript, transcribed handwritten cipher signs, used statistical solvers, and searched European archives for Giovanni Bianco's key.",
-          "text_en_b2": "AI is now openly decoding ciphers. In a November 16 post, DeepMind prompt engineer fofr said a model found Bianco's 1465 key in a Vienna index after 71 decoding runs. It started with scans without a transcript, transcribed handwritten cipher signs, used statistical solvers, and searched European archives for Giovanni Bianco's key.",
-          "text_en_c1": "AI is now openly decoding ciphers. In a post dated 16 November, DeepMind prompt engineer fofr reported that a model had located Giovanni Bianco's 1465 key in a Vienna index after 71 decoding runs. The process began with scans for which no transcript existed; the model transcribed handwritten cipher signs, applied statistical solvers, and then searched European archives. What was once painstakingly manual detective work is becoming an automated pipeline. Even archaeology can apparently be delegated to AI, which is reassuring for scholars and rather less so for those whose expertise depends on being marginally slower.",
-          "text_en_c2": "AI is now openly decoding ciphers. In a post dated 16 November, DeepMind prompt engineer fofr reported that a model located Bianco’s 1465 key within a Vienna index after 71 decoding runs. The process began with scans that lacked any transcript; from there, the system transcribed handwritten cipher signs, applied statistical solvers, and searched European archives for Giovanni Bianco’s key. What was once the preserve of patient human scholars is becoming an automated pipeline, which is reassuring for archaeology, provided one remains employable. AI for longevity, apparently, though career prospects look considerably less certain.",
-          "source_url": "https://boards.4chan.org/g/thread/110362871",
-          "source_hint": "The post describes an AI system decoding a handwritten historical cipher after repeated attempts."
-        },
-        {
-          "id": "east-asian-depression",
-          "category": "hk/news",
-          "topic_zh": "東亞抑鬱自刪",
-          "topic_en": "East Asian Mental Health",
-          "text_zh": "Japanese actress Noi Nakata died by suicide at 23. 帖文問：點解 East Asians 比較容易 depression，甚至 self-deletion？香港成日有人講壓力大，屋企細，DPC又逼人。唔係本死，但講真唔好笑。廢物有時唔係因為冇努力，可能只係個世界根本唔公平。",
-          "text_en_b1": "Japanese actress Noi Nakata died by suicide at the age of 23. Why are East Asians more prone to depression and self-deletion compared with other groups? Hong Kong pressure is real, but making the death look like a joke feels wrong. Sometimes a person is not simply weak or lazy.",
-          "text_en_b2": "Japanese actress Noi Nakata died by suicide at the age of 23. Why are East Asians more prone to depression and self-deletion compared with other groups? Hong Kong pressure is real, but making the death look like a joke feels wrong. Sometimes a person is not simply weak or lazy.",
-          "text_en_c1": "Japanese actress Noi Nakata died by suicide at the age of 23. The post asks why East Asians seem more vulnerable to depression and self-deletion than other populations. Hong Kong's pressures are undeniable: intense competition, cramped living conditions, and the relentless demands of DPC-style workplaces. That said, joking about her death feels cruel rather than amusing. Sometimes a person is not merely lazy or weak; circumstances can make an already punishing environment impossible to endure. The world is not necessarily fair, and dismissing someone's suffering as a punchline does nothing to improve it.",
-          "text_en_c2": "Japanese actress Noi Nakata died by suicide at the age of 23. The post asks why East Asians appear more susceptible to depression and self-destruction than other populations. Hong Kong certainly has its pressures: cramped homes, relentless financial strain, and a DPC that leaves no room to manoeuvre. None of that makes the death unserious, yet joking about it does feel grotesque. Sometimes a person is not simply lazy or deficient in effort; sometimes the world is simply unjust, and no amount of individual grit will make the odds stack in your favour.",
-          "source_url": "https://boards.4chan.org/pol/thread/546416796",
-          "source_hint": "The post links an actress's death to a broader question about mental health among East Asians."
-        },
-        {
-          "id": "meme-lifting-exercises",
-          "category": "mma/fitness",
-          "topic_zh": "健身房奇招舉重",
-          "topic_en": "Meme Gym Exercises",
-          "text_zh": "Meme exercises。我最近開始 lifting， 以為自己做 squats 同 deadlift 會好突出，結果錯晒。成日見到啲 normies 用 barbell 造人、拎住 plates 行、做 plate 上嘅 jump push-ups，仲有用 bench 做奇怪 stretching。忍唔住笑lol。肥仔信今日又叫我去 gym，但唔係做呢啲。",
-          "text_en_b1": "Meme exercises. I recently started lifting and thought squats and deadlifts would make me stand out. I was wrong. I often see normies having sex with a barbell, walking with plates, doing jump push-ups on a plate, or using the bench for funny stretching. It is hard not to laugh. What do they do in your gym?",
-          "text_en_b2": "Meme exercises. I recently started lifting and thought squats and deadlifts would make me stand out. I was wrong. I often see normies having sex with a barbell, walking with plates, doing jump push-ups on a plate, or using the bench for funny stretching. It is hard not to laugh. What do they do in your gym?",
-          "text_en_c1": "Meme exercises. I recently took up lifting and assumed that squats and deadlifts would make me stand out at the gym. I was wrong. These days, I regularly see normies coupling with barbells, casually carrying plates around, performing jump push-ups on a plate, or turning a bench into apparatus for bizarre stretching routines. It is extremely difficult not to laugh. One of the overweight regulars asked me to join him at the gym again today, although he did not specify whether he intended normal training or some equally absurd exercise. What peculiar activities have you witnessed in your own gym?",
-          "text_en_c2": "Meme exercises. I recently took up lifting, wrongly assuming that squats and deadlifts would make me stand out among the regulars. Instead, I now regularly witness normies having sex with a barbell, prowling the floor while carrying plates, performing jump push-ups atop a plate, and contorting themselves on a bench for bizarre stretching routines. It is extraordinarily difficult not to burst out laughing. The fat guy who keeps telling me to go to the gym certainly means something quite different by that advice, so perhaps I shall stick to hauling weights and leave the performance art to them.",
-          "source_url": "https://boards.4chan.org/fit/thread/77619452",
-          "source_hint": "A beginner posts about bizarre exercises performed by other gym users."
-        },
-        {
-          "id": "ranma-storytime",
-          "category": "anime/culture",
-          "topic_zh": "亂馬漫畫回顧",
-          "topic_en": "Ranma Storytime",
-          "text_zh": "Ranma 1/2 storytime。配合新 anime season，一齊講 manga，方便 anon 比較同重溫。今日係 chapter 78 至 80。Gundam 00、Demon Slayer、Attack on Titan 都係我食飯時背景音；不過 Ranma 老係更加 chaotic。睇完可能又要靠AI續命。",
-          "text_en_b1": "Ranma 1/2 storytime. I am discussing the manga alongside the new anime season so that anons can compare the two and experience the story in different ways at the same time. Today covers chapters 78 to 80. The story remains chaotic, familiar, and easier to follow with the anime on.",
-          "text_en_b2": "Ranma 1/2 storytime. I am discussing the manga alongside the new anime season so that anons can compare the two and experience the story in different ways at the same time. Today covers chapters 78 to 80. The story remains chaotic, familiar, and easier to follow with the anime on.",
-          "text_en_c1": "Ranma 1/2 storytime. Alongside the new anime season, I am discussing the corresponding manga so that anons can compare the two adaptations and revisit the story from different perspectives. Today's instalment covers chapters 78 to 80. Gundam 00, Demon Slayer, and Attack on Titan have provided the soundtrack to my meals while I read, but Ranma remains consistently more chaotic than any of them. The material is familiar enough to be comforting and unpredictable enough to stay engaging, particularly when the anime is available as a parallel reference. After finishing, I may once again need AI to sustain me.",
-          "text_en_c2": "Ranma 1/2 storytime. To coincide with the new anime season, I will discuss the manga alongside the adaptation, allowing anons to compare the two and revisit the story from different angles. Today’s instalment covers chapters 78 to 80. Gundam 00, Demon Slayer, and Attack on Titan all supply my mealtime background noise, but Ranma remains consistently more chaotic than any of them. Once the episode ends, I shall probably require AI-assisted resuscitation, though the series has always rewarded anyone prepared to endure its disorder.",
-          "source_url": "https://boards.4chan.org/a/thread/292249167",
-          "source_hint": "The poster reads and discusses Ranma chapters 78 through 80 beside the new anime season."
         }
       ]
     }
